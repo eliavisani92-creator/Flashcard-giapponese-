@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "cards": [
+  {
+   "id": "elia-kanji-一-いち / ひとつ",
+   "kanji": "一",
+   "lettura": "いち / ひとつ",
+   "significato": "uno",
+   "esempio": "一月 (いちがつ) gennaio — 一つ (ひとつ) una cosa",
+   "nota": "On nei composti, kun con つ",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-二-に / ふたつ",
+   "kanji": "二",
+   "lettura": "に / ふたつ",
+   "significato": "due",
+   "esempio": "二日 (ふつか) il 2 del mese",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-三-さん / みっつ",
+   "kanji": "三",
+   "lettura": "さん / みっつ",
+   "significato": "tre",
+   "esempio": "三日 (みっか) il 3 del mese",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-四-し / よん",
+   "kanji": "四",
+   "lettura": "し / よん",
+   "significato": "quattro",
+   "esempio": "四月 (しがつ) aprile",
+   "nota": "Nel parlato よん, nei mesi resta し",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-五-ご / いつつ",
+   "kanji": "五",
+   "lettura": "ご / いつつ",
+   "significato": "cinque",
+   "esempio": "五日 (いつか) il 5 del mese",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-六-ろく / むっつ",
+   "kanji": "六",
+   "lettura": "ろく / むっつ",
+   "significato": "sei",
+   "esempio": "六百 (ろっぴゃく) seicento",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-七-しち / なな",
+   "kanji": "七",
+   "lettura": "しち / なな",
+   "significato": "sette",
+   "esempio": "七月 (しちがつ) luglio",
+   "nota": "Nel parlato なな, nei mesi しち",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-八-はち / やっつ",
+   "kanji": "八",
+   "lettura": "はち / やっつ",
+   "significato": "otto",
+   "esempio": "八百 (はっぴゃく) ottocento",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-九-きゅう / ここのつ",
+   "kanji": "九",
+   "lettura": "きゅう / ここのつ",
+   "significato": "nove",
+   "esempio": "九月 (くがつ) settembre",
+   "nota": "Nel mese く, non きゅう",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-十-じゅう / とお",
+   "kanji": "十",
+   "lettura": "じゅう / とお",
+   "significato": "dieci",
+   "esempio": "十日 (とおか) il 10 del mese",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-百-ひゃく",
+   "kanji": "百",
+   "lettura": "ひゃく",
+   "significato": "cento",
+   "esempio": "三百 (さんびゃく) trecento",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-千-せん",
+   "kanji": "千",
+   "lettura": "せん",
+   "significato": "mille",
+   "esempio": "三千 (さんぜん) tremila",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-万-まん",
+   "kanji": "万",
+   "lettura": "まん",
+   "significato": "diecimila",
+   "esempio": "一万 (いちまん) diecimila",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-日-にち / ひ / か",
+   "kanji": "日",
+   "lettura": "にち / ひ / か",
+   "significato": "sole; giorno",
+   "esempio": "日本 (にほん) Giappone — 日曜日 (にちようび) domenica",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-月-げつ / がつ / つき",
+   "kanji": "月",
+   "lettura": "げつ / がつ / つき",
+   "significato": "luna; mese",
+   "esempio": "一月 (いちがつ) gennaio — 月曜日 (げつようび) lunedì",
+   "nota": "がつ nei mesi, げつ nei giorni della settimana, つき da solo",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-年-ねん",
+   "kanji": "年",
+   "lettura": "ねん",
+   "significato": "anno",
+   "esempio": "2026年 (にせんにじゅうろくねん) anno 2026",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-時-じ / とき",
+   "kanji": "時",
+   "lettura": "じ / とき",
+   "significato": "ora; tempo",
+   "esempio": "九時 (くじ) le nove",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-分-ふん / ぷん",
+   "kanji": "分",
+   "lettura": "ふん / ぷん",
+   "significato": "minuto",
+   "esempio": "一分 (いっぷん) un minuto — 五分 (ごふん) cinque minuti",
+   "nota": "Diventa ぷん dopo 1, 3, 4, 6, 8, 10",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-今-いま / こん",
+   "kanji": "今",
+   "lettura": "いま / こん",
+   "significato": "adesso",
+   "esempio": "今 (いま) adesso",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-午前-ごぜん",
+   "kanji": "午前",
+   "lettura": "ごぜん",
+   "significato": "mattina",
+   "esempio": "午前七時 (ごぜんしちじ) le 7 di mattina",
+   "nota": "Va prima dell'ora",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-午後-ごご",
+   "kanji": "午後",
+   "lettura": "ごご",
+   "significato": "pomeriggio",
+   "esempio": "午後九時 (ごごくじ) le 9 di sera",
+   "nota": "Va prima dell'ora",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-曜日-ようび",
+   "kanji": "曜日",
+   "lettura": "ようび",
+   "significato": "giorno della settimana",
+   "esempio": "日曜日 (にちようび) domenica",
+   "nota": "Il primo kanji usa la lettura on",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-火-か",
+   "kanji": "火",
+   "lettura": "か",
+   "significato": "fuoco; martedì",
+   "esempio": "火曜日 (かようび) martedì",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-水-すい",
+   "kanji": "水",
+   "lettura": "すい",
+   "significato": "acqua; mercoledì",
+   "esempio": "水曜日 (すいようび) mercoledì",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-木-もく",
+   "kanji": "木",
+   "lettura": "もく",
+   "significato": "legno; giovedì",
+   "esempio": "木曜日 (もくようび) giovedì",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-金-きん",
+   "kanji": "金",
+   "lettura": "きん",
+   "significato": "metallo; venerdì",
+   "esempio": "金曜日 (きんようび) venerdì",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-土-ど",
+   "kanji": "土",
+   "lettura": "ど",
+   "significato": "terra; sabato",
+   "esempio": "土曜日 (どようび) sabato",
+   "nota": "",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-一日-ついたち",
+   "kanji": "一日",
+   "lettura": "ついたち",
+   "significato": "il 1º del mese",
+   "esempio": "一日 (ついたち)",
+   "nota": "Irregolare: non いちにち",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-二十日-はつか",
+   "kanji": "二十日",
+   "lettura": "はつか",
+   "significato": "il 20 del mese",
+   "esempio": "二十日 (はつか)",
+   "nota": "Irregolare, da imparare a memoria",
+   "lezione": "lezione-5"
+  },
+  {
+   "id": "elia-kanji-人-ひと / じん / にん",
+   "kanji": "人",
+   "lettura": "ひと / じん / にん",
+   "significato": "persona",
+   "esempio": "日本人 (にほんじん) giapponese — 三人 (さんにん) tre persone",
+   "nota": "じん dopo un paese, にん per contare, ひと da solo",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-一人-ひとり",
+   "kanji": "一人",
+   "lettura": "ひとり",
+   "significato": "una persona",
+   "esempio": "一人 (ひとり)",
+   "nota": "Irregolare",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-二人-ふたり",
+   "kanji": "二人",
+   "lettura": "ふたり",
+   "significato": "due persone",
+   "esempio": "二人 (ふたり)",
+   "nota": "Irregolare",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-男-おとこ",
+   "kanji": "男",
+   "lettura": "おとこ",
+   "significato": "uomo",
+   "esempio": "男 (おとこ)",
+   "nota": "田 + 力: chi lavora il campo",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-女-おんな",
+   "kanji": "女",
+   "lettura": "おんな",
+   "significato": "donna",
+   "esempio": "女 (おんな)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-子-こ",
+   "kanji": "子",
+   "lettura": "こ",
+   "significato": "bambino",
+   "esempio": "女 + 子 = 好 (piacere)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-休-やすむ",
+   "kanji": "休",
+   "lettura": "やすむ",
+   "significato": "riposare",
+   "esempio": "休む (やすむ) riposare",
+   "nota": "亻 (persona) + 木 (albero): persona appoggiata all'albero",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-父-ちち / おとうさん",
+   "kanji": "父",
+   "lettura": "ちち / おとうさん",
+   "significato": "padre",
+   "esempio": "父 (ちち) — お父さん (おとうさん)",
+   "nota": "ちち per la mia famiglia, お父さん per quella altrui",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-母-はは / おかあさん",
+   "kanji": "母",
+   "lettura": "はは / おかあさん",
+   "significato": "madre",
+   "esempio": "母 (はは) — お母さん (おかあさん)",
+   "nota": "はは per la mia famiglia, お母さん per quella altrui",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-兄-あに / おにいさん",
+   "kanji": "兄",
+   "lettura": "あに / おにいさん",
+   "significato": "fratello maggiore",
+   "esempio": "兄 (あに) — お兄さん (おにいさん)",
+   "nota": "あに per la mia famiglia, お兄さん per quella altrui",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-姉-あね / おねえさん",
+   "kanji": "姉",
+   "lettura": "あね / おねえさん",
+   "significato": "sorella maggiore",
+   "esempio": "姉 (あね) — お姉さん (おねえさん)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-弟-おとうと",
+   "kanji": "弟",
+   "lettura": "おとうと",
+   "significato": "fratello minore",
+   "esempio": "弟 (おとうと)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-妹-いもうと",
+   "kanji": "妹",
+   "lettura": "いもうと",
+   "significato": "sorella minore",
+   "esempio": "妹 (いもうと)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-学-がく",
+   "kanji": "学",
+   "lettura": "がく",
+   "significato": "studiare",
+   "esempio": "学生 (がくせい) studente",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-学生-がくせい",
+   "kanji": "学生",
+   "lettura": "がくせい",
+   "significato": "studente",
+   "esempio": "学生 (がくせい)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-大学-だいがく",
+   "kanji": "大学",
+   "lettura": "だいがく",
+   "significato": "università",
+   "esempio": "大学 (だいがく)",
+   "nota": "",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-学校-がっこう",
+   "kanji": "学校",
+   "lettura": "がっこう",
+   "significato": "scuola",
+   "esempio": "学校 (がっこう)",
+   "nota": "がく + こう → がっこう: il く cade",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-先生-せんせい",
+   "kanji": "先生",
+   "lettura": "せんせい",
+   "significato": "insegnante",
+   "esempio": "先生 (せんせい)",
+   "nota": "先 (prima) + 生 (vita): chi è nato prima di te",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-駅-えき",
+   "kanji": "駅",
+   "lettura": "えき",
+   "significato": "stazione",
+   "esempio": "駅 (えき)",
+   "nota": "Contiene 馬 (cavallo)",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-店-みせ",
+   "kanji": "店",
+   "lettura": "みせ",
+   "significato": "negozio",
+   "esempio": "店 (みせ)",
+   "nota": "Sotto il tetto 广",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-国-くに",
+   "kanji": "国",
+   "lettura": "くに",
+   "significato": "paese",
+   "esempio": "国 (くに)",
+   "nota": "Chiuso dal recinto 囗",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-村-むら",
+   "kanji": "村",
+   "lettura": "むら",
+   "significato": "villaggio",
+   "esempio": "村 (むら)",
+   "nota": "Porta l'albero 木",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-社-しゃ",
+   "kanji": "社",
+   "lettura": "しゃ",
+   "significato": "santuario; azienda",
+   "esempio": "神社 (じんじゃ) santuario — 会社 (かいしゃ) azienda",
+   "nota": "Radicale dell'altare 礻",
+   "lezione": "lezione-6"
+  },
+  {
+   "id": "elia-kanji-本-ほん / もと",
+   "kanji": "本",
+   "lettura": "ほん / もと",
+   "significato": "libro; origine",
+   "esempio": "日本 (にほん) Giappone — 本 (ほん) libro",
+   "nota": "",
+   "lezione": "lezione-4"
+  },
+  {
+   "id": "elia-kanji-食-たべる / ショク",
+   "kanji": "食",
+   "lettura": "たべる / ショク",
+   "significato": "mangiare",
+   "esempio": "食べる (たべる) mangiare — 食事 (しょくじ) pasto",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-飲-のむ / イン",
+   "kanji": "飲",
+   "lettura": "のむ / イン",
+   "significato": "bere",
+   "esempio": "飲む (のむ) bere",
+   "nota": "Radicale 飠, forma compressa di 食",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-飯-めし / ハン",
+   "kanji": "飯",
+   "lettura": "めし / ハン",
+   "significato": "riso cotto; pasto",
+   "esempio": "ご飯 (ごはん) riso / pasto",
+   "nota": "Non è il riso crudo: quello è 米",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-米-こめ / ベイ",
+   "kanji": "米",
+   "lettura": "こめ / ベイ",
+   "significato": "riso crudo",
+   "esempio": "米国 (べいこく) America",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-肉-にく",
+   "kanji": "肉",
+   "lettura": "にく",
+   "significato": "carne",
+   "esempio": "牛肉 (ぎゅうにく) manzo — 豚肉 (ぶたにく) maiale — 鶏肉 (とりにく) pollo",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-魚-さかな / ギョ",
+   "kanji": "魚",
+   "lettura": "さかな / ギョ",
+   "significato": "pesce",
+   "esempio": "金魚 (きんぎょ) pesce rosso",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-茶-ちゃ / チャ",
+   "kanji": "茶",
+   "lettura": "ちゃ / チャ",
+   "significato": "tè",
+   "esempio": "お茶 (おちゃ) tè",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-電-でん",
+   "kanji": "電",
+   "lettura": "でん",
+   "significato": "elettricità",
+   "esempio": "電車 (でんしゃ) treno — 電話 (でんわ) telefono — 電気 (でんき) luce",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-車-くるま / しゃ",
+   "kanji": "車",
+   "lettura": "くるま / しゃ",
+   "significato": "auto; veicolo",
+   "esempio": "車 (くるま) auto — 自転車 (じてんしゃ) bicicletta",
+   "nota": "Da solo くるま, nei composti シャ",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-傘-かさ",
+   "kanji": "傘",
+   "lettura": "かさ",
+   "significato": "ombrello",
+   "esempio": "傘 (かさ)",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-机-つくえ",
+   "kanji": "机",
+   "lettura": "つくえ",
+   "significato": "scrivania",
+   "esempio": "机 (つくえ)",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-読-よむ / ドク",
+   "kanji": "読",
+   "lettura": "よむ / ドク",
+   "significato": "leggere",
+   "esempio": "読む (よむ) leggere — 読書 (どくしょ) lettura",
+   "nota": "Con okurigana kun, nei composti on",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-見る-みる",
+   "kanji": "見る",
+   "lettura": "みる",
+   "significato": "vedere",
+   "esempio": "見る (みる)",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-書く-かく",
+   "kanji": "書く",
+   "lettura": "かく",
+   "significato": "scrivere",
+   "esempio": "書く (かく)",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-買う-かう",
+   "kanji": "買う",
+   "lettura": "かう",
+   "significato": "comprare",
+   "esempio": "買う (かう)",
+   "nota": "",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-食べ物-たべもの",
+   "kanji": "食べ物",
+   "lettura": "たべもの",
+   "significato": "cibo",
+   "esempio": "食べ物 (たべもの)",
+   "nota": "Verbo + 物 = cosa da [verbo]",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-飲み物-のみもの",
+   "kanji": "飲み物",
+   "lettura": "のみもの",
+   "significato": "bevanda",
+   "esempio": "飲み物 (のみもの)",
+   "nota": "Verbo + 物 = cosa da [verbo]",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-買い物-かいもの",
+   "kanji": "買い物",
+   "lettura": "かいもの",
+   "significato": "spesa",
+   "esempio": "買い物 (かいもの)",
+   "nota": "Verbo + 物 = cosa da [verbo]",
+   "lezione": "lezione-7"
+  },
+  {
+   "id": "elia-kanji-物-もの",
+   "kanji": "物",
+   "lettura": "もの",
+   "significato": "cosa",
+   "esempio": "読み物 (よみもの) lettura",
+   "nota": "",
+   "lezione": "lezione-7"
+  }
+ ]
+}
