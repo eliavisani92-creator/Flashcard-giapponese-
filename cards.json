@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "2026-12-11",
  "cards": [
   {
@@ -14,7 +14,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "1",
+   "altri_esempi": "一番 (いちばん) il primo, il migliore — 一緒 (いっしょ) insieme — 一人 (ひとり) una persona",
+   "jlpt": "N5",
+   "trucco": "Un solo tratto orizzontale: il numero uno è una sola linea.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-二-に / ふたつ",
@@ -28,7 +34,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "二 — due",
+   "tratti": "2",
+   "altri_esempi": "二月 (にがつ) febbraio — 二人 (ふたり) due persone — 二つ (ふたつ) due cose",
+   "jlpt": "N5",
+   "trucco": "Due linee orizzontali: conti i tratti e hai il numero.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-三-さん / みっつ",
@@ -42,7 +54,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "3",
+   "altri_esempi": "三月 (さんがつ) marzo — 三つ (みっつ) tre cose — 三人 (さんにん) tre persone",
+   "jlpt": "N5",
+   "trucco": "Tre linee: come per 一 e 二, il numero è il numero di tratti.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-四-し / よん",
@@ -56,7 +74,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "囗 — recinto",
+   "tratti": "5",
+   "altri_esempi": "四時 (よじ) le quattro — 四月 (しがつ) aprile — 四つ (よっつ) quattro cose",
+   "jlpt": "N5",
+   "trucco": "Dentro il recinto 囗 c'è una forma chiusa come una scatola: quattro lati, quattro è il numero 'chiuso'.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-五-ご / いつつ",
@@ -70,7 +94,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "二 — due",
+   "tratti": "4",
+   "altri_esempi": "五月 (ごがつ) maggio — 五時 (ごじ) le cinque — 五つ (いつつ) cinque cose",
+   "jlpt": "N5",
+   "trucco": "Un incrocio di tratti: cinque come le cinque dita della mano che si incrociano.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-六-ろく / むっつ",
@@ -84,7 +114,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "八 — otto (divisione)",
+   "tratti": "4",
+   "altri_esempi": "六月 (ろくがつ) giugno — 六時 (ろくじ) le sei — 六つ (むっつ) sei cose",
+   "jlpt": "N5",
+   "trucco": "In alto un tetto (亠) sopra una persona (人): sei è il numero che 'sta sopra' gli altri della prima mano.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-七-しち / なな",
@@ -98,7 +134,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "2",
+   "altri_esempi": "七月 (しちがつ) luglio — 七時 (しちじ) le sette — 七つ (ななつ) sette cose",
+   "jlpt": "N5",
+   "trucco": "Un tratto orizzontale tagliato da uno verticale: si scrive in due tratti, come il nostro 7.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-八-はち / やっつ",
@@ -112,7 +154,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "八 — otto (divisione)",
+   "tratti": "2",
+   "altri_esempi": "八月 (はちがつ) agosto — 八時 (はちじ) le otto — 八つ (やっつ) otto cose",
+   "jlpt": "N5",
+   "trucco": "Due tratti che si allargano verso il basso, come un ventaglio che si apre: l'otto porta fortuna e si allarga.",
+   "simili": "入 (はいる, entrare): in 八 i due tratti si allontanano verso il basso, in 入 si avvicinano e si incrociano."
   },
   {
    "id": "elia-kanji-九-きゅう / ここのつ",
@@ -126,7 +174,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "丿 — tratto obliquo",
+   "tratti": "2",
+   "altri_esempi": "九時 (くじ) le nove — 九つ (ここのつ) nove cose — 九月 (くがつ) settembre",
+   "jlpt": "N5",
+   "trucco": "Un gancio che si chiude: il nove è l'ultimo numero a una cifra, si 'aggancia' alla fine.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-十-じゅう / とお",
@@ -140,7 +194,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "十 — dieci",
+   "tratti": "2",
+   "altri_esempi": "十月 (じゅうがつ) ottobre — 十時 (じゅうじ) le dieci — 十日 (とおか) il 10 del mese",
+   "jlpt": "N5",
+   "trucco": "Una croce: orizzontale più verticale. Dieci è il numero 'completo' che chiude la decina.",
+   "simili": "千 (せん, mille): uguale a 十 ma con un trattino in più in alto."
   },
   {
    "id": "elia-kanji-百-ひゃく",
@@ -154,7 +214,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "白 — bianco",
+   "tratti": "6",
+   "altri_esempi": "百円 (ひゃくえん) cento yen — 八百 (はっぴゃく) ottocento — 百万 (ひゃくまん) un milione",
+   "jlpt": "N5",
+   "trucco": "Sopra c'è 白 (bianco): cento è 'un bianco' seguito da un tratto — pensa a un foglio bianco con scritto 100.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-千-せん",
@@ -168,7 +234,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "十 — dieci",
+   "tratti": "3",
+   "altri_esempi": "千円 (せんえん) mille yen — 一千 (いっせん) mille — 千人 (せんにん) mille persone",
+   "jlpt": "N5",
+   "trucco": "È 十 (dieci) con un trattino in più in alto: dieci per dieci per dieci fa mille.",
+   "simili": "十 (じゅう, dieci): uguale a 千 ma senza il trattino in alto."
   },
   {
    "id": "elia-kanji-万-まん",
@@ -182,7 +254,13 @@
    "categorie": [
     "numeri"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "3",
+   "altri_esempi": "一万円 (いちまんえん) diecimila yen — 二万 (にまん) ventimila — 万年筆 (まんねんひつ) penna stilografica",
+   "jlpt": "N5",
+   "trucco": "Un tratto orizzontale, uno verticale e un gancio: diecimila è 'uno' con un uncino che pesca tanti zeri.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-日-にち / ひ / か",
@@ -197,7 +275,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "4",
+   "altri_esempi": "今日 (きょう) oggi — 明日 (あした) domani — 毎日 (まいにち) ogni giorno",
+   "jlpt": "N5",
+   "trucco": "Un rettangolo con un tratto al centro: il sole nel cielo, con il suo centro luminoso.",
+   "simili": "目 (め, occhio): 日 ha un solo tratto orizzontale al centro, 目 ne ha due — il sole ha un solo centro, l'occhio ha pupilla e ciglia."
   },
   {
    "id": "elia-kanji-月-げつ / がつ / つき",
@@ -212,7 +296,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "月 — luna",
+   "tratti": "4",
+   "altri_esempi": "月見 (つきみ) guardare la luna — 今月 (こんげつ) questo mese — 来月 (らいげつ) il mese prossimo",
+   "jlpt": "N5",
+   "trucco": "Sembra una luna crescente con due tratti dentro: la falce di luna.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-年-ねん",
@@ -226,7 +316,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "干 — secco",
+   "tratti": "6",
+   "altri_esempi": "今年 (ことし) quest'anno — 来年 (らいねん) l'anno prossimo — 去年 (きょねん) l'anno scorso",
+   "jlpt": "N5",
+   "trucco": "Sopra c'è il grano maturo (禾): l'anno è il ciclo del raccolto, da una mietitura all'altra.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-時-じ / とき",
@@ -240,7 +336,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "10",
+   "altri_esempi": "時間 (じかん) tempo, ore — 時計 (とけい) orologio — 時に (ときに) a volte",
+   "jlpt": "N5",
+   "trucco": "日 (sole) + 寺 (tempio): il sole segna il tempo, come la campana del tempio.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-分-ふん / ぷん",
@@ -254,7 +356,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "刀 — coltello",
+   "tratti": "4",
+   "altri_esempi": "分かる (わかる) capire — 十分 (じゅっぷん) dieci minuti, abbastanza — 半分 (はんぶん) metà",
+   "jlpt": "",
+   "trucco": "八 (dividere) + 刀 (coltello): tagliare con il coltello in parti uguali — i minuti dividono l'ora.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-今-いま / こん",
@@ -268,7 +376,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "4",
+   "altri_esempi": "今日 (きょう) oggi — 今週 (こんしゅう) questa settimana — 今晩 (こんばん) stasera",
+   "jlpt": "N5",
+   "trucco": "Un tetto (亼) sopra una persona (人): adesso sei qui, sotto questo tetto.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-午前-ごぜん",
@@ -282,7 +396,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": "午 — go, mezzogiorno + 前 — zen, prima/davanti → 'prima di mezzogiorno', la mattina"
+   "composizione": "午 — go, mezzogiorno + 前 — zen, prima/davanti → 'prima di mezzogiorno', la mattina",
+   "radicale": "午 — 十 (dieci) · 前 — 刀 (coltello)",
+   "tratti": "午 4 · 前 9",
+   "altri_esempi": "午前中 (ごぜんちゅう) durante la mattina — 午前九時 (ごぜんくじ) le nove di mattina",
+   "jlpt": "N5",
+   "trucco": "午前 è 'prima di mezzogiorno': 午 è mezzogiorno, 前 è 'prima' — la mattina sta prima.",
+   "simili": "午後 (ごご, pomeriggio): 午 è uguale, cambia solo il secondo kanji — 前 (prima) contro 後 (dopo)."
   },
   {
    "id": "elia-kanji-午後-ごご",
@@ -296,7 +416,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": "午 — go, mezzogiorno + 後 — go, dopo/dietro → 'dopo mezzogiorno', il pomeriggio"
+   "composizione": "午 — go, mezzogiorno + 後 — go, dopo/dietro → 'dopo mezzogiorno', il pomeriggio",
+   "radicale": "午 — 十 (dieci) · 後 — 彳 (camminare)",
+   "tratti": "午 4 · 後 9",
+   "altri_esempi": "午後三時 (ごごさんじ) le tre del pomeriggio — 午後から (ごごから) dal pomeriggio",
+   "jlpt": "N5",
+   "trucco": "午後 è 'dopo mezzogiorno': 後 è 'dopo', quello che viene dietro.",
+   "simili": "午前 (ごぜん, mattina): 午 è uguale, cambia solo il secondo kanji — 後 (dopo) contro 前 (prima)."
   },
   {
    "id": "elia-kanji-曜日-ようび",
@@ -310,7 +436,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": "曜 — you, astro (i sette astri) + 日 — bi, giorno → 'giorno dell'astro', il giorno della settimana"
+   "composizione": "曜 — you, astro (i sette astri) + 日 — bi, giorno → 'giorno dell'astro', il giorno della settimana",
+   "radicale": "曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "曜 18 · 日 4",
+   "altri_esempi": "月曜日 (げつようび) lunedì — 金曜日 (きんようび) venerdì — 何曜日 (なんようび) che giorno della settimana?",
+   "jlpt": "N4",
+   "trucco": "曜 contiene 日 (sole): ogni giorno della settimana è il giorno di un astro — sole, luna, Marte, Mercurio, Giove, Venere, Saturno.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-火-か",
@@ -325,7 +457,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "火 — fuoco",
+   "tratti": "4",
+   "altri_esempi": "火山 (かざん) vulcano — 花火 (はなび) fuochi d'artificio — 火事 (かじ) incendio",
+   "jlpt": "N5",
+   "trucco": "Quattro tratti come fiamme che si alzano: il fuoco ha due fiamme laterali e una centrale.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-水-すい",
@@ -340,7 +478,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "4",
+   "altri_esempi": "水道 (すいどう) acquedotto — お水 (おみず) acqua da bere — 水着 (みずぎ) costume da bagno",
+   "jlpt": "N5",
+   "trucco": "Un tratto centrale con due gocce ai lati: l'acqua scorre al centro e schizza di lato.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-木-もく",
@@ -355,7 +499,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "4",
+   "altri_esempi": "木曜日 (もくようび) giovedì — 木材 (もくざい) legname — 木村 (きむら) Kimura (cognome)",
+   "jlpt": "N5",
+   "trucco": "Un tronco verticale con rami in alto e radici in basso: l'albero intero in quattro tratti.",
+   "simili": "本 (ほん, libro / origine): è 木 con un trattino in più in basso, la radice dell'albero — il libro nasce dalla radice."
   },
   {
    "id": "elia-kanji-金-きん",
@@ -370,7 +520,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "金 — metallo (oro)",
+   "tratti": "8",
+   "altri_esempi": "お金 (おかね) soldi — 金曜日 (きんようび) venerdì — 金色 (きんいろ) color oro",
+   "jlpt": "N5",
+   "trucco": "In alto una persona (人) sotto un tetto, in basso il metallo: l'oro che l'uomo tiene in casa.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-土-ど",
@@ -385,7 +541,13 @@
     "tempo",
     "natura"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "土 — terra",
+   "tratti": "3",
+   "altri_esempi": "土地 (とち) terreno — 土曜日 (どようび) sabato — お土産 (おみやげ) souvenir",
+   "jlpt": "N5",
+   "trucco": "Un tratto orizzontale sopra uno verticale con base: un mucchio di terra con un bastoncino piantato.",
+   "simili": "士 (し, samurai): 土 ha il tratto orizzontale in alto più lungo, 士 ce l'ha più lungo in basso — la terra è larga sopra, il samurai è largo sotto."
   },
   {
    "id": "elia-kanji-一日-ついたち",
@@ -399,7 +561,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": "一 — tsui, uno + 日 — tachi, giorno → lettura irregolare 'tsuitachi' (da 'tsukitachi', il sorgere della luna): il 1º del mese"
+   "composizione": "一 — tsui, uno + 日 — tachi, giorno → lettura irregolare 'tsuitachi' (da 'tsukitachi', il sorgere della luna): il 1º del mese",
+   "radicale": "一 — 一 (uno) · 日 — 日 (sole)",
+   "tratti": "一 1 · 日 4",
+   "altri_esempi": "一日中 (いちにちじゅう) per tutto il giorno — 一月一日 (いちがつついたち) il 1º gennaio",
+   "jlpt": "N5",
+   "trucco": "Non si legge いちにち: è la lettura speciale ついたち, da 'tsukitachi' — il giorno in cui sorge la luna nuova.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-二十日-はつか",
@@ -413,7 +581,13 @@
    "categorie": [
     "tempo"
    ],
-   "composizione": "二 — ha, due + 十 — tsu, dieci + 日 — ka, giorno → lettura irregolare 'hatsuka' (da 'hatatsuka'): il 20 del mese"
+   "composizione": "二 — ha, due + 十 — tsu, dieci + 日 — ka, giorno → lettura irregolare 'hatsuka' (da 'hatatsuka'): il 20 del mese",
+   "radicale": "二 — 二 (due) · 十 — 十 (dieci) · 日 — 日 (sole)",
+   "tratti": "二 2 · 十 2 · 日 4",
+   "altri_esempi": "二十日 (はつか) il 20 del mese — 二十歳 (はたち) vent'anni",
+   "jlpt": "N5",
+   "trucco": "Anche qui lettura speciale: はつか, da 'hatatsuka'. Ricorda la coppia: 20 giorni = はつか, 20 anni = はたち.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-人-ひと / じん / にん",
@@ -427,7 +601,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "2",
+   "altri_esempi": "一人 (ひとり) una persona — 人々 (ひとびと) la gente — 外国人 (がいこくじん) straniero",
+   "jlpt": "N5",
+   "trucco": "Due tratti che si appoggiano l'uno all'altro come due gambe che camminano: una persona in piedi.",
+   "simili": "入 (はいる, entrare): in 人 il tratto di sinistra è più corto e i due tratti non si incrociano; in 入 il tratto di destra si allunga e si incrocia — la persona sta in piedi, l'entrata si infila dentro."
   },
   {
    "id": "elia-kanji-一人-ひとり",
@@ -441,7 +621,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": "一 — hito, uno + 人 — ri, persona → 'una persona' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)"
+   "composizione": "一 — hito, uno + 人 — ri, persona → 'una persona' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)",
+   "radicale": "一 — 一 (uno) · 人 — 人 (persona)",
+   "tratti": "一 1 · 人 2",
+   "altri_esempi": "一人で (ひとりで) da solo — 一人暮らし (ひとりぐらし) vivere da soli",
+   "jlpt": "N5",
+   "trucco": "人 da solo si legge ひと, ma in 一人 e 二人 diventa り: sono le uniche due parole con questa lettura.",
+   "simili": "二人 (ふたり, due persone): stessa struttura, cambia solo il numero — ひとり e ふたり sono una coppia da imparare insieme."
   },
   {
    "id": "elia-kanji-二人-ふたり",
@@ -455,7 +641,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": "二 — futa, due + 人 — ri, persona → 'due persone' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)"
+   "composizione": "二 — futa, due + 人 — ri, persona → 'due persone' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)",
+   "radicale": "二 — 二 (due) · 人 — 人 (persona)",
+   "tratti": "二 2 · 人 2",
+   "altri_esempi": "二人で (ふたりで) in due — 二人とも (ふたりとも) entrambi",
+   "jlpt": "N5",
+   "trucco": "Come 一人: la lettura り di 人 esiste solo in ひとり e ふたり.",
+   "simili": "一人 (ひとり, una persona): stessa struttura, cambia solo il numero."
   },
   {
    "id": "elia-kanji-男-おとこ",
@@ -464,12 +656,18 @@
    "romaji": "otoko",
    "significato": "uomo",
    "esempio": "男 (おとこ)",
-   "nota": "田 + 力: chi lavora il campo",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "田 — campo di riso",
+   "tratti": "7",
+   "altri_esempi": "男の子 (おとこのこ) ragazzo — 男の人 (おとこのひと) uomo — 男性 (だんせい) uomo (formale)",
+   "jlpt": "N5",
+   "trucco": "田 (campo di riso) sopra 力 (forza): l'uomo è chi lavora il campo con forza.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-女-おんな",
@@ -483,7 +681,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "3",
+   "altri_esempi": "女の子 (おんなのこ) ragazza — 女の人 (おんなのひと) donna — 女性 (じょせい) donna (formale)",
+   "jlpt": "N5",
+   "trucco": "Una donna seduta con le braccia incrociate: tre tratti, come una persona accovacciata.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-子-こ",
@@ -497,7 +701,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "子 — bambino",
+   "tratti": "3",
+   "altri_esempi": "子ども (こども) bambini — 息子 (むすこ) figlio — 女子 (じょし) ragazza (a scuola)",
+   "jlpt": "N5",
+   "trucco": "Un bambino con la testa grande e le braccia aperte: il tratto in alto è la testa, quelli in basso le braccia.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-休-やすむ",
@@ -506,12 +716,18 @@
    "romaji": "yasumu",
    "significato": "riposare",
    "esempio": "休む (やすむ) riposare",
-   "nota": "亻 (persona) + 木 (albero): persona appoggiata all'albero",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "6",
+   "altri_esempi": "休み (やすみ) riposo, vacanza — 休日 (きゅうじつ) giorno festivo — 夏休み (なつやすみ) vacanze estive",
+   "jlpt": "N5",
+   "trucco": "亻 (persona) appoggiata a 木 (albero): riposarsi all'ombra di un albero.",
+   "simili": "体 (からだ, corpo): stessa persona 亻 a sinistra, ma a destra c'è 本 (libro / origine) invece di 木 (albero) — ci si riposa all'albero, il corpo è la 'radice' della persona."
   },
   {
    "id": "elia-kanji-父-ちち / おとうさん",
@@ -525,7 +741,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "父 — padre",
+   "tratti": "4",
+   "altri_esempi": "お父さん (おとうさん) papà — 父親 (ちちおや) padre — 父母 (ふぼ) genitori",
+   "jlpt": "N5",
+   "trucco": "Un uomo con un bastone in mano (il tratto verticale): il padre con il suo bastone da lavoro.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-母-はは / おかあさん",
@@ -539,7 +761,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "母 — madre",
+   "tratti": "5",
+   "altri_esempi": "お母さん (おかあさん) mamma — 母親 (ははおや) madre — 母国 (ぼこく) madrepatria",
+   "jlpt": "N5",
+   "trucco": "Dentro c'è 子 (bambino) con due punti (i seni): la madre tiene il bambino al seno.",
+   "simili": "毎 (まい, ogni): uguale a 母 ma con un tratto in più in alto — la madre è una sola, 'ogni' ne ha uno in più."
   },
   {
    "id": "elia-kanji-兄-あに / おにいさん",
@@ -553,7 +781,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "儿 — gambe (uomo)",
+   "tratti": "5",
+   "altri_esempi": "お兄さん (おにいさん) fratello maggiore — 兄弟 (きょうだい) fratelli — 兄貴 (あにき) fratellone",
+   "jlpt": "N4",
+   "trucco": "In alto 口 (bocca), in basso 儿 (gambe): il fratello maggiore è quello che parla e sta in piedi per primo.",
+   "simili": "弟 (おとうと, fratello minore): 兄 ha 口 in alto, 弟 ha 弓 in basso — il maggiore parla, il minore tira con l'arco."
   },
   {
    "id": "elia-kanji-姉-あね / おねえさん",
@@ -567,7 +801,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "8",
+   "altri_esempi": "お姉さん (おねえさん) sorella maggiore — 姉妹 (しまい) sorelle — 姉さん (ねえさん) sorella",
+   "jlpt": "N4",
+   "trucco": "女 (donna) + 市 (mercato): la sorella maggiore è la donna che va al mercato.",
+   "simili": "妹 (いもうと, sorella minore): 姉 ha 市 a destra, 妹 ha 未 — la maggiore va al mercato, la minore non è ancora (未) cresciuta."
   },
   {
    "id": "elia-kanji-弟-おとうと",
@@ -581,7 +821,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "弓 — arco",
+   "tratti": "7",
+   "altri_esempi": "弟 (おとうと) fratello minore — 兄弟 (きょうだい) fratelli — 弟子 (でし) discepolo",
+   "jlpt": "N4",
+   "trucco": "弓 (arco) con due tratti in alto: il fratello minore tira con l'arco sotto il fratello maggiore.",
+   "simili": "兄 (あに, fratello maggiore): 弟 ha 弓 in basso, 兄 ha 口 in alto — il minore tira con l'arco, il maggiore parla."
   },
   {
    "id": "elia-kanji-妹-いもうと",
@@ -595,7 +841,13 @@
    "categorie": [
     "persone"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "8",
+   "altri_esempi": "妹 (いもうと) sorella minore — 姉妹 (しまい) sorelle — 妹さん (いもうとさん) sorellina",
+   "jlpt": "N4",
+   "trucco": "女 (donna) + 未 (non ancora): la sorella minore è la donna 'non ancora' cresciuta.",
+   "simili": "姉 (あね, sorella maggiore): 妹 ha 未 a destra, 姉 ha 市 — la minore non è ancora cresciuta, la maggiore va al mercato."
   },
   {
    "id": "elia-kanji-学-がく",
@@ -609,7 +861,13 @@
    "categorie": [
     "scuola"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "子 — bambino",
+   "tratti": "8",
+   "altri_esempi": "学校 (がっこう) scuola — 大学 (だいがく) università — 学ぶ (まなぶ) imparare",
+   "jlpt": "N5",
+   "trucco": "Un bambino (子) sotto un tetto che impara: a scuola il bambino sta sotto il tetto a studiare.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-学生-がくせい",
@@ -623,7 +881,13 @@
    "categorie": [
     "scuola"
    ],
-   "composizione": "学 — gaku, studiare + 生 — sei, vita → 'chi vive di studio', lo studente"
+   "composizione": "学 — gaku, studiare + 生 — sei, vita → 'chi vive di studio', lo studente",
+   "radicale": "学 — 子 (bambino) · 生 — 生 (vita)",
+   "tratti": "学 8 · 生 5",
+   "altri_esempi": "大学生 (だいがくせい) studente universitario — 留学生 (りゅうがくせい) studente straniero — 小学生 (しょうがくせい) alunno elementare",
+   "jlpt": "N5",
+   "trucco": "学 (studiare) + 生 (vita): chi vive di studio.",
+   "simili": "先生 (せんせい, insegnante): 学生 finisce con 生 come 先生, ma inizia con 学 invece di 先 — lo studente studia, l'insegnante è nato prima."
   },
   {
    "id": "elia-kanji-大学-だいがく",
@@ -637,7 +901,13 @@
    "categorie": [
     "scuola"
    ],
-   "composizione": "大 — dai, grande + 学 — gaku, studiare → 'grande studio', l'università"
+   "composizione": "大 — dai, grande + 学 — gaku, studiare → 'grande studio', l'università",
+   "radicale": "大 — 大 (grande) · 学 — 子 (bambino)",
+   "tratti": "大 3 · 学 8",
+   "altri_esempi": "大学院 (だいがくいん) corso di dottorato — 大学生 (だいがくせい) studente universitario — 大学受験 (だいがくじゅけん) esame di ammissione",
+   "jlpt": "N5",
+   "trucco": "大 (grande) + 学 (studiare): lo studio grande, quello dopo la scuola.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-学校-がっこう",
@@ -651,7 +921,13 @@
    "categorie": [
     "scuola"
    ],
-   "composizione": "学 — gaku, studiare + 校 — kou, scuola → 'luogo dello studio', la scuola"
+   "composizione": "学 — gaku, studiare + 校 — kou, scuola → 'luogo dello studio', la scuola",
+   "radicale": "学 — 子 (bambino) · 校 — 木 (albero)",
+   "tratti": "学 8 · 校 10",
+   "altri_esempi": "小学校 (しょうがっこう) scuola elementare — 中学校 (ちゅうがっこう) scuola media — 高校 (こうこう) liceo",
+   "jlpt": "N5",
+   "trucco": "学 (studiare) + 校 (scuola): il luogo dove si studia. Attenzione: がく + こう diventa がっこう, il く cade.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-先生-せんせい",
@@ -660,12 +936,18 @@
    "romaji": "sensei",
    "significato": "insegnante",
    "esempio": "先生 (せんせい)",
-   "nota": "先 (prima) + 生 (vita): chi è nato prima di te",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "scuola"
    ],
-   "composizione": "先 — sen, prima + 生 — sei, vita → 'chi è nato prima (di te)', l'insegnante"
+   "composizione": "先 — sen, prima + 生 — sei, vita → 'chi è nato prima (di te)', l'insegnante",
+   "radicale": "先 — 儿 (gambe) · 生 — 生 (vita)",
+   "tratti": "先 6 · 生 5",
+   "altri_esempi": "先生 (せんせい) insegnante, dottore — お先生 (おせんせい) maestro — 先生方 (せんせいがた) insegnanti",
+   "jlpt": "N5",
+   "trucco": "先 (prima) + 生 (vita): chi è nato prima di te.",
+   "simili": "学生 (がくせい, studente): 先生 inizia con 先 (prima), 学生 con 学 (studiare) — l'insegnante è nato prima, lo studente studia."
   },
   {
    "id": "elia-kanji-駅-えき",
@@ -674,12 +956,18 @@
    "romaji": "eki",
    "significato": "stazione",
    "esempio": "駅 (えき)",
-   "nota": "Contiene 馬 (cavallo)",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "馬 — cavallo",
+   "tratti": "14",
+   "altri_esempi": "駅前 (えきまえ) davanti alla stazione — 東京駅 (とうきょうえき) stazione di Tokyo — 駅員 (えきいん) impiegato della stazione",
+   "jlpt": "N4",
+   "trucco": "A destra c'è 馬 (cavallo): un tempo la stazione era la posta dei cavalli.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-店-みせ",
@@ -688,12 +976,18 @@
    "romaji": "mise",
    "significato": "negozio",
    "esempio": "店 (みせ)",
-   "nota": "Sotto il tetto 广",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "广 — tetto (pendio)",
+   "tratti": "8",
+   "altri_esempi": "お店 (おみせ) negozio — 店員 (てんいん) commesso — 喫茶店 (きっさてん) bar — 商店 (しょうてん) negozio",
+   "jlpt": "N4",
+   "trucco": "Sotto il tetto 广 c'è 占 (divinare): il negozio è sotto un tetto dove si 'indovina' cosa comprare.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-国-くに",
@@ -702,12 +996,18 @@
    "romaji": "kuni",
    "significato": "paese",
    "esempio": "国 (くに)",
-   "nota": "Chiuso dal recinto 囗",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "囗 — recinto",
+   "tratti": "8",
+   "altri_esempi": "外国 (がいこく) estero — 中国 (ちゅうごく) Cina — 国際 (こくさい) internazionale",
+   "jlpt": "N5",
+   "trucco": "Il recinto 囗 chiude 玉 (gioiello): il paese è il gioiello chiuso nel suo recinto.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-村-むら",
@@ -716,12 +1016,18 @@
    "romaji": "mura",
    "significato": "villaggio",
    "esempio": "村 (むら)",
-   "nota": "Porta l'albero 木",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "7",
+   "altri_esempi": "村人 (むらびと) abitante del villaggio — 村長 (そんちょう) sindaco del villaggio — 山村 (さんそん) villaggio di montagna",
+   "jlpt": "N2",
+   "trucco": "木 (albero) + 寸 (misura): il villaggio è dove gli alberi si misurano a mano.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-社-しゃ",
@@ -730,12 +1036,18 @@
    "romaji": "sha",
    "significato": "santuario; azienda",
    "esempio": "神社 (じんじゃ) santuario — 会社 (かいしゃ) azienda",
-   "nota": "Radicale dell'altare 礻",
+   "nota": "",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "示 — altare",
+   "tratti": "7",
+   "altri_esempi": "会社 (かいしゃ) azienda — 社会 (しゃかい) società — 神社 (じんじゃ) santuario",
+   "jlpt": "N4",
+   "trucco": "A sinistra 礻 (altare): il santuario è l'altare con la terra (土) — la società nasce attorno al santuario.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-本-ほん / もと",
@@ -749,7 +1061,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "5",
+   "altri_esempi": "本屋 (ほんや) libreria — 日本語 (にほんご) lingua giapponese — 本当 (ほんとう) davvero",
+   "jlpt": "N5",
+   "trucco": "È 木 (albero) con un trattino in basso: la radice dell'albero — il libro nasce dalla radice, dall'origine.",
+   "simili": "木 (もく, albero): 本 è 木 con un trattino in più in basso — l'albero è intero, il libro è la sua radice."
   },
   {
    "id": "elia-kanji-食-たべる / ショク",
@@ -763,7 +1081,13 @@
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "食 — mangiare",
+   "tratti": "9",
+   "altri_esempi": "食事 (しょくじ) pasto — 食べ物 (たべもの) cibo — 朝食 (ちょうしょく) colazione",
+   "jlpt": "N5",
+   "trucco": "In alto 人 (persona) con un cappello, in basso 良 (buono): la persona che mangia bene.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-飲-のむ / イン",
@@ -772,12 +1096,18 @@
    "romaji": "nomu / in",
    "significato": "bere",
    "esempio": "飲む (のむ) bere",
-   "nota": "Radicale 飠, forma compressa di 食",
+   "nota": "",
    "lezione": "lezione-7",
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "食 — mangiare",
+   "tratti": "12",
+   "altri_esempi": "飲み物 (のみもの) bevanda — 飲酒 (いんしゅ) bere alcolici — 飲む (のむ) bere",
+   "jlpt": "N4",
+   "trucco": "A sinistra 飠 (la forma compressa di 食, mangiare), a destra 欠 (sbadiglio): bere è mangiare con la bocca aperta.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-飯-めし / ハン",
@@ -791,7 +1121,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "食 — mangiare",
+   "tratti": "12",
+   "altri_esempi": "ご飯 (ごはん) riso, pasto — 朝ご飯 (あさごはん) colazione — 夕飯 (ゆうはん) cena",
+   "jlpt": "N4",
+   "trucco": "食 (mangiare) + 反 (voltare): il riso cotto è quello che si gira nella pentola.",
+   "simili": "米 (こめ, riso crudo): 飯 è il riso cotto (con il radicale 食), 米 è il riso crudo nel campo — cotto contro crudo."
   },
   {
    "id": "elia-kanji-米-こめ / ベイ",
@@ -805,7 +1141,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "米 — riso",
+   "tratti": "6",
+   "altri_esempi": "お米 (おこめ) riso — 米屋 (こめや) negozio di riso — 日米 (にちべい) Giappone-America",
+   "jlpt": "N3",
+   "trucco": "Un incrocio di tratti come spighe di riso che si aprono: il riso nel campo.",
+   "simili": "飯 (めし, riso cotto): 米 è il riso crudo (la pianta), 飯 è il riso cotto (con 食, mangiare) — crudo contro cotto."
   },
   {
    "id": "elia-kanji-肉-にく",
@@ -819,7 +1161,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "6",
+   "altri_esempi": "お肉 (おにく) carne — 肉屋 (にくや) macelleria — 牛肉 (ぎゅうにく) manzo",
+   "jlpt": "N4",
+   "trucco": "Dentro c'è 人 (persona) capovolta: la carne è il corpo della persona (o dell'animale).",
+   "simili": ""
   },
   {
    "id": "elia-kanji-魚-さかな / ギョ",
@@ -833,7 +1181,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "魚 — pesce",
+   "tratti": "11",
+   "altri_esempi": "魚屋 (さかなや) pescheria — 焼き魚 (やきざかな) pesce alla griglia — お魚 (おさかな) pesce",
+   "jlpt": "N4",
+   "trucco": "Si vede il pesce intero: testa a sinistra, corpo con le pinne, coda a destra.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-茶-ちゃ / チャ",
@@ -847,7 +1201,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "艸 — erba",
+   "tratti": "9",
+   "altri_esempi": "お茶 (おちゃ) tè — 緑茶 (りょくちゃ) tè verde — 紅茶 (こうちゃ) tè nero",
+   "jlpt": "N4",
+   "trucco": "In alto 艸 (erba): il tè è fatto di foglie, un'erba da bere. Sopra c'è anche 人 (persona) e 木 (albero): la persona sotto l'albero che beve il tè.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-電-でん",
@@ -861,7 +1221,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "13",
+   "altri_esempi": "電車 (でんしゃ) treno — 電話 (でんわ) telefono — 電気 (でんき) elettricità, luce",
+   "jlpt": "N5",
+   "trucco": "雨 (pioggia) sopra 田 (campo): il fulmine cade dal cielo sul campo — l'elettricità è il fulmine addomesticato.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-車-くるま / しゃ",
@@ -875,7 +1241,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "車 — carro (veicolo)",
+   "tratti": "7",
+   "altri_esempi": "電車 (でんしゃ) treno — 自転車 (じてんしゃ) bicicletta — 自動車 (じどうしゃ) automobile",
+   "jlpt": "N5",
+   "trucco": "Un carro visto dall'alto: due ruote (i due tratti verticali) e il carico al centro.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-傘-かさ",
@@ -889,7 +1261,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "12",
+   "altri_esempi": "雨傘 (あまがさ) ombrello per la pioggia — 日傘 (ひがさ) ombrellino parasole — 傘立て (かさたて) portaombrelli",
+   "jlpt": "N1",
+   "trucco": "Quattro persone (人) sotto un unico tetto: l'ombrello ripara tante persone insieme.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-机-つくえ",
@@ -903,7 +1281,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "6",
+   "altri_esempi": "机の上 (つくえのうえ) sopra la scrivania — 勉強机 (べんきょうづくえ) scrivania da studio — 机に向かう (つくえにむかう) mettersi alla scrivania",
+   "jlpt": "N2",
+   "trucco": "木 (legno) + 幾 (quasi): un tavolo di legno — la scrivania è fatta di legno.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-読-よむ / ドク",
@@ -917,7 +1301,13 @@
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "言 — parola",
+   "tratti": "14",
+   "altri_esempi": "読書 (どくしょ) lettura — 読み物 (よみもの) lettura (libro) — 読む (よむ) leggere",
+   "jlpt": "N5",
+   "trucco": "言 (parola) + 売 (vendere): leggere è 'vendere parole' — le parole del libro si vendono a chi le legge.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-見る-みる",
@@ -931,7 +1321,13 @@
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "見 — vedere",
+   "tratti": "7",
+   "altri_esempi": "見る (みる) vedere — 見物 (けんぶつ) visita turistica — 意見 (いけん) opinione",
+   "jlpt": "N5",
+   "trucco": "Un occhio (目) sopra due gambe (儿): vedere è l'occhio che cammina e guarda in giro.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-書く-かく",
@@ -945,7 +1341,13 @@
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "曰 — parlare",
+   "tratti": "10",
+   "altri_esempi": "書く (かく) scrivere — 図書館 (としょかん) biblioteca — 教科書 (きょうかしょ) libro di testo",
+   "jlpt": "N5",
+   "trucco": "Una mano che tiene la penna (聿) sopra il foglio: scrivere è la mano che segna il foglio.",
+   "simili": ""
   },
   {
    "id": "elia-kanji-買う-かう",
@@ -959,7 +1361,13 @@
    "categorie": [
     "verbi"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "貝 — conchiglia",
+   "tratti": "12",
+   "altri_esempi": "買う (かう) comprare — 買い物 (かいもの) spesa — 買い手 (かいて) acquirente",
+   "jlpt": "N4",
+   "trucco": "罒 (rete) sopra 貝 (conchiglia): un tempo le conchiglie erano monete — comprare è prendere la conchiglia nella rete.",
+   "simili": "売 (うる, vendere): quasi uguale a 買 ma senza 貝 in basso — comprare e vendere sono due facce della stessa moneta."
   },
   {
    "id": "elia-kanji-食べ物-たべもの",
@@ -973,7 +1381,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": "食 — tabe, mangiare + 物 — mono, cosa → 'cosa da mangiare', il cibo"
+   "composizione": "食 — tabe, mangiare + 物 — mono, cosa → 'cosa da mangiare', il cibo",
+   "radicale": "食 — 食 (mangiare) · 物 — 牛 (mucca)",
+   "tratti": "食 9 · 物 8",
+   "altri_esempi": "食べ放題 (たべほうだい) mangiare a volontà — 食べ過ぎ (たべすぎ) mangiare troppo",
+   "jlpt": "N4",
+   "trucco": "食 (mangiare) + 物 (cosa): la cosa da mangiare. Il trucco è la regola: verbo + 物 = la cosa da [verbo].",
+   "simili": "飲み物 (のみもの, bevanda) · 買い物 (かいもの, spesa): stessa struttura, cambia solo il verbo — mangiare, bere, comprare."
   },
   {
    "id": "elia-kanji-飲み物-のみもの",
@@ -987,7 +1401,13 @@
    "categorie": [
     "cibo"
    ],
-   "composizione": "飲 — nomi, bere + 物 — mono, cosa → 'cosa da bere', la bevanda"
+   "composizione": "飲 — nomi, bere + 物 — mono, cosa → 'cosa da bere', la bevanda",
+   "radicale": "飲 — 食 (mangiare) · 物 — 牛 (mucca)",
+   "tratti": "飲 12 · 物 8",
+   "altri_esempi": "飲み会 (のみかい) bevuta con amici — 飲み放題 (のみほうだい) bere a volontà",
+   "jlpt": "N4",
+   "trucco": "飲 (bere) + 物 (cosa): la cosa da bere. Stessa regola di 食べ物 e 買い物.",
+   "simili": "食べ物 (たべもの, cibo) · 買い物 (かいもの, spesa): stessa struttura, cambia solo il verbo."
   },
   {
    "id": "elia-kanji-買い物-かいもの",
@@ -1001,7 +1421,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": "買 — kai, comprare + 物 — mono, cosa → 'cosa da comprare', la spesa"
+   "composizione": "買 — kai, comprare + 物 — mono, cosa → 'cosa da comprare', la spesa",
+   "radicale": "買 — 貝 (conchiglia) · 物 — 牛 (mucca)",
+   "tratti": "買 12 · 物 8",
+   "altri_esempi": "買い物袋 (かいものぶくろ) busta della spesa — お買い物 (おかいもの) spesa (gentile)",
+   "jlpt": "N4",
+   "trucco": "買 (comprare) + 物 (cosa): la cosa da comprare. Stessa regola di 食べ物 e 飲み物.",
+   "simili": "食べ物 (たべもの, cibo) · 飲み物 (のみもの, bevanda): stessa struttura, cambia solo il verbo."
   },
   {
    "id": "elia-kanji-物-もの",
@@ -1015,7 +1441,13 @@
    "categorie": [
     "oggetti"
    ],
-   "composizione": ""
+   "composizione": "",
+   "radicale": "牛 — mucca",
+   "tratti": "8",
+   "altri_esempi": "食べ物 (たべもの) cibo — 飲み物 (のみもの) bevanda — 買い物 (かいもの) spesa",
+   "jlpt": "N4",
+   "trucco": "牛 (mucca) + 勿 (non): la 'cosa' è ciò che non è la mucca — un trucco buffo: 物 è tutto tranne la mucca.",
+   "simili": ""
   }
  ]
 }
