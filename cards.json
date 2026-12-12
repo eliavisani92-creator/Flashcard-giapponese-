@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "2026-12-12",
  "cards": [
   {
@@ -2188,6 +2188,1446 @@
    "jlpt": "N3",
    "trucco": "都 (capitale) + 市 (città): la città con la capitale dentro, la grande città. 東京 e 京都 contengono entrambe 都.",
    "simili": ""
+  },
+  {
+   "id": "elia-kanji-今日-きょう",
+   "kanji": "今日",
+   "lettura": "きょう",
+   "romaji": "kyou",
+   "significato": "oggi",
+   "esempio": "今日は土曜日です (きょうはどようびです) oggi è sabato — 今日は忙しい (きょうはいそがしい) oggi sono impegnato",
+   "nota": "Lettura irregolare: 今 (いま, ora) + 日 (ひ, giorno) non danno きょう, si impara a memoria",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — ima, ora + 日 — hi, giorno → 'il giorno di ora', oggi (lettura speciale きょう)",
+   "radicale": "今 — 人 (persona) · 日 — 日 (sole)",
+   "tratti": "今 4 · 日 4",
+   "altri_esempi": "今朝 (けさ) stamattina — 今晩 (こんばん) stasera — 今日中 (きょうじゅう) entro oggi",
+   "jlpt": "N5",
+   "trucco": "今 è 'ora' e 日 è 'giorno': il giorno di ora è oggi. Ma la lettura きょう è speciale, come un soprannome.",
+   "simili": "明日 (あした, domani) e 昨日 (きのう, ieri): la terna dei giorni vicini, tutti con lettura speciale da imparare insieme."
+  },
+  {
+   "id": "elia-kanji-明日-あした",
+   "kanji": "明日",
+   "lettura": "あした",
+   "romaji": "ashita",
+   "significato": "domani",
+   "esempio": "明日は日曜日です (あしたはにちようびです) domani è domenica — また明日 (またあした) a domani",
+   "nota": "明 è chiaro, luminoso: il giorno che viene si illumina. Lettura formale: みょうにち",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "明 — mei, chiaro + 日 — hi, giorno → 'il giorno luminoso che viene', domani",
+   "radicale": "明 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "明 8 · 日 4",
+   "altri_esempi": "明後日 (あさって) dopodomani — 明日中 (あしたじゅう) entro domani — 明るい (あかるい) luminoso",
+   "jlpt": "N5",
+   "trucco": "明 = sole (日) + luna (月): tanta luce. Il giorno pieno di luce che sta arrivando è domani.",
+   "simili": "昨日 (きのう, ieri) e 今日 (きょう, oggi): 明日 guarda avanti, 昨日 indietro."
+  },
+  {
+   "id": "elia-kanji-昨日-きのう",
+   "kanji": "昨日",
+   "lettura": "きのう",
+   "romaji": "kinou",
+   "significato": "ieri",
+   "esempio": "昨日は金曜日でした (きのうはきんようびでした) ieri era venerdì — 昨日の夜 (きのうのよる) ieri sera",
+   "nota": "昨 da solo significa già ieri, passato: lo ritrovi in 昨夜 (ゆうべ, ieri sera)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "昨 — saku, ieri + 日 — hi, giorno → 'il giorno di ieri', ieri",
+   "radicale": "昨 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "昨 9 · 日 4",
+   "altri_esempi": "昨夜 (ゆうべ) ieri sera — 一昨日 (おととい) l'altro ieri — 昨年 (さくねん) l'anno scorso (formale)",
+   "jlpt": "N5",
+   "trucco": "昨 ha il sole (日) a sinistra: è il sole già tramontato, il giorno passato.",
+   "simili": "明日 (あした, domani): ieri e domani si specchiano intorno a 今日 (きょう, oggi)."
+  },
+  {
+   "id": "elia-kanji-明後日-あさって",
+   "kanji": "明後日",
+   "lettura": "あさって",
+   "romaji": "asatte",
+   "significato": "dopodomani",
+   "esempio": "明後日は月曜日です (あさってはげつようびです) dopodomani è lunedì",
+   "nota": "明 (domani) + 後 (dopo) + 日 (giorno): il giorno dopo domani. Lettura speciale あさって",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "明 — mei, chiaro + 後 — go, dopo + 日 — hi, giorno → 'il giorno dopo domani'",
+   "radicale": "明 — 日 (sole) · 後 — 彳 (passo) · 日 — 日 (sole)",
+   "tratti": "明 8 · 後 9 · 日 4",
+   "altri_esempi": "明日 (あした) domani — 後で (あとで) dopo — 明後年 (みょうごねん) tra due anni",
+   "jlpt": "N4",
+   "trucco": "Dentro c'è 後, 'dopo': domani più dopo uguale dopodomani. La lettura あさって si impara come una parola unica.",
+   "simili": "一昨日 (おととい, l'altro ieri): stessa distanza da oggi, ma nel passato."
+  },
+  {
+   "id": "elia-kanji-一昨日-おととい",
+   "kanji": "一昨日",
+   "lettura": "おととい",
+   "romaji": "ototoi",
+   "significato": "l'altro ieri",
+   "esempio": "一昨日は木曜日でした (おとといはもくようびでした) l'altro ieri era giovedì",
+   "nota": "Un giorno (一) prima di ieri (昨日): due giorni fa. Lettura speciale おととい",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "一 — ichi, uno + 昨 — saku, ieri + 日 — hi, giorno → 'un giorno prima di ieri'",
+   "radicale": "一 — 一 (uno) · 昨 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "一 1 · 昨 9 · 日 4",
+   "altri_esempi": "昨日 (きのう) ieri — 一昨年 (おととし) due anni fa — 一昨夜 (いっさくや) l'altra sera",
+   "jlpt": "N4",
+   "trucco": "一 davanti a 昨日: fai un passo indietro da ieri e arrivi all'altro ieri.",
+   "simili": "明後日 (あさって, dopodomani): due giorni avanti; 一昨日 due giorni indietro."
+  },
+  {
+   "id": "elia-kanji-毎日-まいにち",
+   "kanji": "毎日",
+   "lettura": "まいにち",
+   "romaji": "mainichi",
+   "significato": "ogni giorno",
+   "esempio": "毎日日本語を勉強します (まいにちにほんごをべんきょうします) studio giapponese ogni giorno",
+   "nota": "毎 = ogni: 毎日 ogni giorno, 毎週 ogni settimana, 毎月 ogni mese, 毎年 ogni anno",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "毎 — mai, ogni + 日 — hi, giorno → 'ogni giorno'",
+   "radicale": "毎 — 毋 (divieto) · 日 — 日 (sole)",
+   "tratti": "毎 6 · 日 4",
+   "altri_esempi": "毎朝 (まいあさ) ogni mattina — 毎晩 (まいばん) ogni sera — 毎日毎日 (まいにちまいにち) tutti i santi giorni",
+   "jlpt": "N5",
+   "trucco": "毎 è il prefisso 'ogni': mettilo davanti a giorno, settimana, mese, anno e hai la ripetizione.",
+   "simili": "いつも (sempre): 毎日 conta i giorni uno a uno, いつも è sempre in generale."
+  },
+  {
+   "id": "elia-kanji-週末-しゅうまつ",
+   "kanji": "週末",
+   "lettura": "しゅうまつ",
+   "romaji": "shuumatsu",
+   "significato": "fine settimana, weekend",
+   "esempio": "週末は休みです (しゅうまつはやすみです) nel weekend sono libero — よい週末を (よいしゅうまつを) buon weekend",
+   "nota": "末 = fine: 週末 fine della settimana, 年末 fine dell'anno, 月末 fine del mese",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "週 — shuu, settimana + 末 — matsu, fine → 'la fine della settimana'",
+   "radicale": "週 — 辶 (cammino) · 末 — 木 (albero)",
+   "tratti": "週 11 · 末 5",
+   "altri_esempi": "年末 (ねんまつ) fine dell'anno — 月末 (げつまつ) fine del mese — 週末旅行 (しゅうまつりょこう) viaggio del weekend",
+   "jlpt": "N5",
+   "trucco": "末 è un albero (木) con il tratto lungo in alto: la cima, la fine. Fine della settimana: weekend.",
+   "simili": "平日 (へいじつ, giorno feriale): la settimana si divide in 平日 e 週末."
+  },
+  {
+   "id": "elia-kanji-平日-へいじつ",
+   "kanji": "平日",
+   "lettura": "へいじつ",
+   "romaji": "heijitsu",
+   "significato": "giorno feriale",
+   "esempio": "平日は仕事です (へいじつはしごとです) nei giorni feriali lavoro",
+   "nota": "I giorni normali di lavoro e scuola, dal lunedì al venerdì",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "平 — hei, piatto, normale + 日 — hi, giorno → 'giorno normale', feriale",
+   "radicale": "平 — 干 (scudo) · 日 — 日 (sole)",
+   "tratti": "平 5 · 日 4",
+   "altri_esempi": "平日料金 (へいじつりょうきん) tariffa feriale — 平和 (へいわ) pace — 平ら (たいら) piatto",
+   "jlpt": "N3",
+   "trucco": "平 è piatto e normale: il giorno piatto, senza festa, è il feriale.",
+   "simili": "週末 (しゅうまつ, weekend) e 祝日 (しゅくじつ, giorno festivo): 平日 è il giorno normale in mezzo."
+  },
+  {
+   "id": "elia-kanji-朝-あさ",
+   "kanji": "朝",
+   "lettura": "あさ",
+   "romaji": "asa",
+   "significato": "mattina",
+   "esempio": "朝ご飯 (あさごはん) colazione — 朝早く起きます (あさはやくおきます) mi alzo presto la mattina",
+   "nota": "今朝 (けさ) = stamattina; 毎朝 (まいあさ) = ogni mattina",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "月 — luna",
+   "tratti": "12",
+   "altri_esempi": "今朝 (けさ) stamattina — 毎朝 (まいあさ) ogni mattina — 朝日 (あさひ) sole del mattino",
+   "jlpt": "N5",
+   "trucco": "Dentro 朝 ci sono il sole (日) e la luna (月) insieme: il momento in cui la luna se ne va e il sole arriva, la mattina.",
+   "simili": "晩 (ばん, sera) e 夜 (よる, notte): 朝 apre la giornata, 晩 e 夜 la chiudono."
+  },
+  {
+   "id": "elia-kanji-昼-ひる",
+   "kanji": "昼",
+   "lettura": "ひる",
+   "romaji": "hiru",
+   "significato": "mezzogiorno, pomeriggio; pranzo",
+   "esempio": "昼ご飯 (ひるごはん) pranzo — 昼休み (ひるやすみ) pausa pranzo",
+   "nota": "昼 da solo è sia il mezzogiorno sia il pranzo; il contrario è 夜 (よる, notte)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "9",
+   "altri_esempi": "昼間 (ひるま) durante il giorno — 昼休み (ひるやすみ) pausa pranzo — 昼寝 (ひるね) pisolino",
+   "jlpt": "N5",
+   "trucco": "Il sole (日) sta in mezzo al kanji, alto nel cielo: è mezzogiorno.",
+   "simili": "夜 (よる, notte): 昼 e 夜 sono i due poli della giornata, giorno e notte."
+  },
+  {
+   "id": "elia-kanji-夕方-ゆうがた",
+   "kanji": "夕方",
+   "lettura": "ゆうがた",
+   "romaji": "yuugata",
+   "significato": "tardo pomeriggio, tramonto",
+   "esempio": "夕方に帰ります (ゆうがたにかえります) torno a casa nel tardo pomeriggio",
+   "nota": "夕 è la sera che cala: 夕方 è l'ora del tramonto, prima della notte",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "夕 — yuu, sera + 方 — kata, direzione, lato → 'il lato della sera', il tramonto",
+   "radicale": "夕 — 夕 (sera) · 方 — 方 (direzione)",
+   "tratti": "夕 3 · 方 4",
+   "altri_esempi": "夕日 (ゆうひ) sole al tramonto — 夕ご飯 (ゆうごはん) cena — 夕焼け (ゆうやけ) cielo rosso del tramonto",
+   "jlpt": "N5",
+   "trucco": "夕 è una falce di luna che spunta: quando la vedi nel cielo è il tardo pomeriggio.",
+   "simili": "朝 (あさ, mattina): 夕方 è la mattina al contrario, la luce che se ne va."
+  },
+  {
+   "id": "elia-kanji-晩-ばん",
+   "kanji": "晩",
+   "lettura": "ばん",
+   "romaji": "ban",
+   "significato": "sera",
+   "esempio": "晩ご飯 (ばんごはん) cena — 晩に勉強します (ばんにべんきょうします) la sera studio",
+   "nota": "晩 è la sera come momento in cui fai qualcosa: 晩に, 今晩 (こんばん, stasera), 毎晩 (まいばん, ogni sera)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "12",
+   "altri_esempi": "今晩 (こんばん) stasera — 毎晩 (まいばん) ogni sera — 晩ご飯 (ばんごはん) cena",
+   "jlpt": "N5",
+   "trucco": "Il sole (日) a sinistra sta calando dietro la parte destra del kanji: è sera.",
+   "simili": "夜 (よる, notte/sera): 晩 è la sera come orario (晩に studio), 夜 è la notte in generale. Per 'stasera' si dice 今晩 o 今夜."
+  },
+  {
+   "id": "elia-kanji-夜-よる",
+   "kanji": "夜",
+   "lettura": "よる",
+   "romaji": "yoru",
+   "significato": "notte, sera",
+   "esempio": "夜は寒い (よるはさむい) di notte fa freddo — 夜遅く (よるおそく) a notte fonda",
+   "nota": "今夜 (こんや) = questa sera/notte; 昨夜 (ゆうべ) = ieri sera; 真夜中 (まよなか) = mezzanotte",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "夕 — sera",
+   "tratti": "8",
+   "altri_esempi": "今夜 (こんや) stanotte — 昨夜 (ゆうべ) ieri sera — 夜中 (よなか) cuore della notte",
+   "jlpt": "N5",
+   "trucco": "Dentro 夜 c'è 夕, la falce di luna della sera: con la luna in cielo è notte.",
+   "simili": "晩 (ばん, sera): 夜 è la notte come periodo, 晩 è la sera come momento della giornata (晩ご飯, cena)."
+  },
+  {
+   "id": "elia-kanji-今週-こんしゅう",
+   "kanji": "今週",
+   "lettura": "こんしゅう",
+   "romaji": "konshuu",
+   "significato": "questa settimana",
+   "esempio": "今週は忙しい (こんしゅうはいそがしい) questa settimana sono impegnato",
+   "nota": "今 = questo: 今週 questa settimana, 今月 questo mese, 今年 quest'anno (lettura speciale ことし)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — kon, questo, ora + 週 — shuu, settimana → 'questa settimana'",
+   "radicale": "今 — 人 (persona) · 週 — 辶 (cammino)",
+   "tratti": "今 4 · 週 11",
+   "altri_esempi": "今月 (こんげつ) questo mese — 今朝 (けさ) stamattina — 今晩 (こんばん) stasera",
+   "jlpt": "N5",
+   "trucco": "今 davanti = 'questo': 今週, 今月, 今年. Un prefisso solo per tutto il presente.",
+   "simili": "来週 (らいしゅう, settimana prossima) e 先週 (せんしゅう, settimana scorsa): 今 presente, 来 futuro, 先 passato."
+  },
+  {
+   "id": "elia-kanji-来週-らいしゅう",
+   "kanji": "来週",
+   "lettura": "らいしゅう",
+   "romaji": "raishuu",
+   "significato": "la settimana prossima",
+   "esempio": "来週の月曜日 (らいしゅうのげつようび) lunedì prossimo",
+   "nota": "来 = venire, prossimo: 来週, 来月, 来年. Il futuro viene verso di te",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "来 — rai, venire + 週 — shuu, settimana → 'la settimana che viene'",
+   "radicale": "来 — 人 (persona) · 週 — 辶 (cammino)",
+   "tratti": "来 7 · 週 11",
+   "altri_esempi": "来月 (らいげつ) il mese prossimo — 来年 (らいねん) l'anno prossimo — 来る (くる) venire",
+   "jlpt": "N5",
+   "trucco": "来 significa 'venire': la settimana che viene verso di te è la prossima. Stesso 来 in 来月 e 来年.",
+   "simili": "先週 (せんしゅう, settimana scorsa): 来 viene dal futuro, 先 è già passato davanti a te."
+  },
+  {
+   "id": "elia-kanji-先週-せんしゅう",
+   "kanji": "先週",
+   "lettura": "せんしゅう",
+   "romaji": "senshuu",
+   "significato": "la settimana scorsa",
+   "esempio": "先週は忙しかった (せんしゅうはいそがしかった) la settimana scorsa ero impegnato",
+   "nota": "先 = prima, davanti: 先週, 先月. È lo stesso 先 di 先生 (せんせい, maestro, 'nato prima')",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "先 — sen, prima + 週 — shuu, settimana → 'la settimana prima'",
+   "radicale": "先 — 儿 (gambe) · 週 — 辶 (cammino)",
+   "tratti": "先 6 · 週 11",
+   "altri_esempi": "先月 (せんげつ) il mese scorso — 先生 (せんせい) maestro — 先に (さきに) prima, in anticipo",
+   "jlpt": "N5",
+   "trucco": "先 ha le gambette sotto: è chi va davanti, chi è già passato. La settimana già passata è la scorsa.",
+   "simili": "来週 (らいしゅう, settimana prossima) e 今週 (こんしゅう, questa settimana): 先 passato, 今 presente, 来 futuro."
+  },
+  {
+   "id": "elia-kanji-毎週-まいしゅう",
+   "kanji": "毎週",
+   "lettura": "まいしゅう",
+   "romaji": "maishuu",
+   "significato": "ogni settimana",
+   "esempio": "毎週日曜日に走ります (まいしゅうにちようびにはしります) corro ogni domenica",
+   "nota": "毎 = ogni: 毎週, 毎日, 毎月, 毎年",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "毎 — mai, ogni + 週 — shuu, settimana → 'ogni settimana'",
+   "radicale": "毎 — 毋 (divieto) · 週 — 辶 (cammino)",
+   "tratti": "毎 6 · 週 11",
+   "altri_esempi": "毎日 (まいにち) ogni giorno — 毎月 (まいつき) ogni mese — 毎年 (まいとし) ogni anno",
+   "jlpt": "N5",
+   "trucco": "毎 davanti ripete tutto: ogni settimana, ogni giorno, ogni mese, ogni anno.",
+   "simili": "いつも (sempre): 毎週 conta le settimane, いつも è il sempre generale."
+  },
+  {
+   "id": "elia-kanji-今月-こんげつ",
+   "kanji": "今月",
+   "lettura": "こんげつ",
+   "romaji": "kongetsu",
+   "significato": "questo mese",
+   "esempio": "今月は忙しい (こんげつはいそがしい) questo mese sono impegnato",
+   "nota": "月 qui si legge げつ (mese), non つき (luna)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — kon, questo + 月 — getsu, mese → 'questo mese'",
+   "radicale": "今 — 人 (persona) · 月 — 月 (luna)",
+   "tratti": "今 4 · 月 4",
+   "altri_esempi": "来月 (らいげつ) il mese prossimo — 先月 (せんげつ) il mese scorso — 月曜日 (げつようび) lunedì",
+   "jlpt": "N5",
+   "trucco": "今 = questo, 月 = mese: questo mese. La luna scandisce i mesi, per questo 月 vuol dire entrambe le cose.",
+   "simili": "来月 (らいげつ) e 先月 (せんげつ): stesso pattern di 今週・来週・先週, cambia solo l'unità."
+  },
+  {
+   "id": "elia-kanji-来月-らいげつ",
+   "kanji": "来月",
+   "lettura": "らいげつ",
+   "romaji": "raigetsu",
+   "significato": "il mese prossimo",
+   "esempio": "来月から勉強します (らいげつからべんきょうします) dal mese prossimo studio",
+   "nota": "来 = prossimo, come in 来週 e 来年",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "来 — rai, venire + 月 — getsu, mese → 'il mese che viene'",
+   "radicale": "来 — 人 (persona) · 月 — 月 (luna)",
+   "tratti": "来 7 · 月 4",
+   "altri_esempi": "来週 (らいしゅう) la settimana prossima — 来年 (らいねん) l'anno prossimo — 来る (くる) venire",
+   "jlpt": "N5",
+   "trucco": "Il mese che viene verso di te: 来月. Se sai 来週, sai già anche 来月 e 来年.",
+   "simili": "先月 (せんげつ, il mese scorso): 来 futuro, 先 passato."
+  },
+  {
+   "id": "elia-kanji-先月-せんげつ",
+   "kanji": "先月",
+   "lettura": "せんげつ",
+   "romaji": "sengetsu",
+   "significato": "il mese scorso",
+   "esempio": "先月は寒かった (せんげつはさむかった) il mese scorso faceva freddo",
+   "nota": "先 = prima, come in 先週 e 先生",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "先 — sen, prima + 月 — getsu, mese → 'il mese prima'",
+   "radicale": "先 — 儿 (gambe) · 月 — 月 (luna)",
+   "tratti": "先 6 · 月 4",
+   "altri_esempi": "先週 (せんしゅう) la settimana scorsa — 先生 (せんせい) maestro — 先に (さきに) prima",
+   "jlpt": "N5",
+   "trucco": "先 con le gambette è già passato davanti: il mese già passato è il mese scorso.",
+   "simili": "来月 (らいげつ, il mese prossimo) e 今月 (こんげつ, questo mese)."
+  },
+  {
+   "id": "elia-kanji-毎月-まいつき",
+   "kanji": "毎月",
+   "lettura": "まいつき",
+   "romaji": "maitsuki",
+   "significato": "ogni mese",
+   "esempio": "毎月お金を貯めます (まいつきおかねをためます) ogni mese metto da parte dei soldi",
+   "nota": "Si legge anche まいげつ; まいつき è la lettura più comune",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "毎 — mai, ogni + 月 — tsuki, mese → 'ogni mese'",
+   "radicale": "毎 — 毋 (divieto) · 月 — 月 (luna)",
+   "tratti": "毎 6 · 月 4",
+   "altri_esempi": "毎日 (まいにち) ogni giorno — 毎週 (まいしゅう) ogni settimana — 毎年 (まいとし) ogni anno",
+   "jlpt": "N5",
+   "trucco": "Ogni luna nuova, un mese nuovo: 毎月, ogni mese.",
+   "simili": "今月 (こんげつ, questo mese): 毎 ripete, 今 indica questo."
+  },
+  {
+   "id": "elia-kanji-今年-ことし",
+   "kanji": "今年",
+   "lettura": "ことし",
+   "romaji": "kotoshi",
+   "significato": "quest'anno",
+   "esempio": "今年は日本へ行きます (ことしはにほんへいきます) quest'anno vado in Giappone",
+   "nota": "Lettura speciale ことし: 今 + 年 non si legge こんねん. Da imparare a memoria",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — ima, ora + 年 — toshi, anno → 'l'anno di ora', quest'anno (lettura speciale ことし)",
+   "radicale": "今 — 人 (persona) · 年 — 干 (scudo)",
+   "tratti": "今 4 · 年 6",
+   "altri_esempi": "来年 (らいねん) l'anno prossimo — 去年 (きょねん) l'anno scorso — 今年中 (ことしじゅう) entro quest'anno",
+   "jlpt": "N5",
+   "trucco": "È l'eccezione della famiglia 今: 今週 e 今月 sono regolari, 今年 si legge ことし. Segnalo come speciale.",
+   "simili": "来年 (らいねん) e 去年 (きょねん): per gli anni il passato non usa 先 ma 去."
+  },
+  {
+   "id": "elia-kanji-来年-らいねん",
+   "kanji": "来年",
+   "lettura": "らいねん",
+   "romaji": "rainen",
+   "significato": "l'anno prossimo",
+   "esempio": "来年も日本語を勉強します (らいねんもにほんごをべんきょうします) anche l'anno prossimo studio giapponese",
+   "nota": "来 = prossimo: 来週, 来月, 来年, sempre lo stesso pattern",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "来 — rai, venire + 年 — nen, anno → 'l'anno che viene'",
+   "radicale": "来 — 人 (persona) · 年 — 干 (scudo)",
+   "tratti": "来 7 · 年 6",
+   "altri_esempi": "来週 (らいしゅう) la settimana prossima — 来月 (らいげつ) il mese prossimo — 新年 (しんねん) anno nuovo",
+   "jlpt": "N5",
+   "trucco": "L'anno che viene verso di te: 来年. Tre parole, un solo prefisso per il futuro.",
+   "simili": "去年 (きょねん, l'anno scorso): per gli anni il passato è 去, non 先."
+  },
+  {
+   "id": "elia-kanji-去年-きょねん",
+   "kanji": "去年",
+   "lettura": "きょねん",
+   "romaji": "kyonen",
+   "significato": "l'anno scorso",
+   "esempio": "去年は日本へ行きました (きょねんはにほんへいきました) l'anno scorso sono andato in Giappone",
+   "nota": "去 = andato via: l'anno che se n'è andato. Per settimane e mesi il passato usa 先 (先週, 先月), per gli anni 去",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "去 — kyo, andato via + 年 — nen, anno → 'l'anno andato via'",
+   "radicale": "去 — 厶 (privato) · 年 — 干 (scudo)",
+   "tratti": "去 5 · 年 6",
+   "altri_esempi": "昨年 (さくねん) l'anno scorso (formale) — 一昨年 (おととし) due anni fa — 去る (さる) andarsene",
+   "jlpt": "N5",
+   "trucco": "去 è andarsene: l'anno che se n'è andato è l'anno scorso. Attenzione: non si dice 先年.",
+   "simili": "先週 (せんしゅう) e 先月 (せんげつ) usano 先 per il passato; solo l'anno usa 去: 去年."
+  },
+  {
+   "id": "elia-kanji-毎年-まいとし",
+   "kanji": "毎年",
+   "lettura": "まいとし",
+   "romaji": "maitoshi",
+   "significato": "ogni anno",
+   "esempio": "毎年夏に旅行します (まいとしなつにりょこうします) ogni anno in estate viaggio",
+   "nota": "Si legge anche まいねん; まいとし è molto comune",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "毎 — mai, ogni + 年 — toshi, anno → 'ogni anno'",
+   "radicale": "毎 — 毋 (divieto) · 年 — 干 (scudo)",
+   "tratti": "毎 6 · 年 6",
+   "altri_esempi": "毎日 (まいにち) ogni giorno — 毎週 (まいしゅう) ogni settimana — 毎月 (まいつき) ogni mese",
+   "jlpt": "N5",
+   "trucco": "La famiglia 毎 completa: giorno, settimana, mese, anno. Un prefisso, quattro ripetizioni.",
+   "simili": "今年 (ことし, quest'anno): 毎 ripete gli anni, 今 indica questo."
+  },
+  {
+   "id": "elia-kanji-時間-じかん",
+   "kanji": "時間",
+   "lettura": "じかん",
+   "romaji": "jikan",
+   "significato": "tempo; ore di durata",
+   "esempio": "二時間勉強します (にじかんべんきょうします) studio per due ore — 時間がありますか (じかんがありますか) hai tempo?",
+   "nota": "時 = ora, 間 = intervallo: 時間 è il tempo che passa. 一時間 = un'ora di durata, non l'una",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "時 — ji, ora + 間 — kan, intervallo → 'l'intervallo delle ore', il tempo",
+   "radicale": "時 — 日 (sole) · 間 — 門 (porta)",
+   "tratti": "時 10 · 間 12",
+   "altri_esempi": "一時間 (いちじかん) un'ora — 時間割 (じかんわり) orario delle lezioni — 間に合う (まにあう) arrivare in tempo",
+   "jlpt": "N5",
+   "trucco": "間 è una porta (門) con il sole (日) in mezzo: la luce che passa tra le ante segna il tempo che scorre.",
+   "simili": "時 (じ, ora sul orologio: 三時 le tre) contro 時間 (durata: 三時間 tre ore). Stesso kanji, due lavori diversi."
+  },
+  {
+   "id": "elia-kanji-秒-びょう",
+   "kanji": "秒",
+   "lettura": "びょう",
+   "romaji": "byou",
+   "significato": "secondo",
+   "esempio": "十秒待ってください (じゅうびょうまってください) aspetta dieci secondi — 一秒 (いちびょう) un secondo",
+   "nota": "Contatore dei secondi: 一秒, 二秒... Come 分 (ふん) per i minuti",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "禾 — grano",
+   "tratti": "9",
+   "altri_esempi": "一秒 (いちびょう) un secondo — 秒速 (びょうそく) velocità al secondo — 分 (ふん) minuto",
+   "jlpt": "N3",
+   "trucco": "禾 (grano) + 少 (poco): una quantità piccolissima di tempo, un secondo.",
+   "simili": "分 (ふん, minuto): 秒 secondi, 分 minuti, 時間 ore di durata. La scala delle durate brevi."
+  },
+  {
+   "id": "elia-kanji-半-はん",
+   "kanji": "半",
+   "lettura": "はん",
+   "romaji": "han",
+   "significato": "metà; e mezzo",
+   "esempio": "三時半 (さんじはん) le tre e mezzo — 半分 (はんぶん) metà — 一年半 (いちねんはん) un anno e mezzo",
+   "nota": "Dopo l'ora: 〜時半 = e mezzo. 半分 = la metà di qualcosa",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "十 — dieci",
+   "tratti": "5",
+   "altri_esempi": "半分 (はんぶん) metà — 半日 (はんにち) mezza giornata — 一時間半 (いちじかんはん) un'ora e mezzo",
+   "jlpt": "N5",
+   "trucco": "半 è una cosa tagliata in due dal tratto verticale: metà. 三時半, le tre e mezza.",
+   "simili": "分 (ふん, minuto): 三時半 le tre e mezzo, 三時十分 le tre e dieci. 半 taglia l'ora in due."
+  },
+  {
+   "id": "elia-kanji-週間-しゅうかん",
+   "kanji": "週間",
+   "lettura": "しゅうかん",
+   "romaji": "shuukan",
+   "significato": "settimane di durata",
+   "esempio": "一週間 (いっしゅうかん) una settimana — 二週間旅行します (にしゅうかんりょこうします) viaggio per due settimane",
+   "nota": "間 trasforma l'unità in durata: 週間 settimane, 年間 anni. 一週間 si legge いっしゅうかん",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "週 — shuu, settimana + 間 — kan, intervallo → 'intervallo di settimane', durata in settimane",
+   "radicale": "週 — 辶 (cammino) · 間 — 門 (porta)",
+   "tratti": "週 11 · 間 12",
+   "altri_esempi": "一週間 (いっしゅうかん) una settimana — 三週間 (さんしゅうかん) tre settimane — 年間 (ねんかん) anni di durata",
+   "jlpt": "N4",
+   "trucco": "間 è l'intervallo: aggiungilo a settimana o anno e diventa una durata che puoi contare.",
+   "simili": "週 (しゅう, settimana sul calendario: 今週) contro 週間 (durata: 二週間). Come 時 contro 時間."
+  },
+  {
+   "id": "elia-kanji-か月-かげつ",
+   "kanji": "か月",
+   "lettura": "かげつ",
+   "romaji": "kagetsu",
+   "significato": "mesi di durata",
+   "esempio": "一か月 (いっかげつ) un mese — 三か月勉強しました (さんかげつべんきょうしました) ho studiato per tre mesi",
+   "nota": "Contatore dei mesi di durata: 一か月, 二か月... Si scrive anche ヶ月 o カ月",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "月 — luna",
+   "tratti": "4",
+   "altri_esempi": "一か月 (いっかげつ) un mese — 六か月 (ろっかげつ) sei mesi — か年 (かねん) anni di durata (formale)",
+   "jlpt": "N5",
+   "trucco": "か è il contatore e 月 è il mese: 一か月 un mese, 三か月 tre mesi. Come contare le lune.",
+   "simili": "月 (がつ, mese sul calendario: 一月 gennaio) contro か月 (durata: 一か月 un mese intero)."
+  },
+  {
+   "id": "elia-kanji-年間-ねんかん",
+   "kanji": "年間",
+   "lettura": "ねんかん",
+   "romaji": "nenkan",
+   "significato": "anni di durata; durante l'anno",
+   "esempio": "二年間日本にいました (にねんかんにほんにいました) sono stato in Giappone per due anni — 年間行事 (ねんかんぎょうじ) eventi dell'anno",
+   "nota": "間 = intervallo: 年間 anni di durata, 週間 settimane di durata",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "年 — nen, anno + 間 — kan, intervallo → 'intervallo di anni'",
+   "radicale": "年 — 干 (scudo) · 間 — 門 (porta)",
+   "tratti": "年 6 · 間 12",
+   "altri_esempi": "一年間 (いちねんかん) un anno intero — 週間 (しゅうかん) settimane di durata — 年間パス (ねんかんパス) abbonamento annuale",
+   "jlpt": "N4",
+   "trucco": "Anno più intervallo: gli anni contati come durata, 二年間 due anni.",
+   "simili": "年 (ねん/とし, anno sul calendario) contro 年間 (durata). Stessa logica di 週 e 週間."
+  },
+  {
+   "id": "elia-kanji-一日中-いちにちじゅう",
+   "kanji": "一日中",
+   "lettura": "いちにちじゅう",
+   "romaji": "ichinichijuu",
+   "significato": "tutto il giorno",
+   "esempio": "一日中勉強しました (いちにちじゅうべんきょうしました) ho studiato tutto il giorno",
+   "nota": "中 (じゅう) dopo un periodo = per tutto il periodo: 一日中, 一年中 (いちねんじゅう, tutto l'anno)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "一 — ichi, uno + 日 — nichi, giorno + 中 — juu, dentro, tutto → 'dentro un intero giorno'",
+   "radicale": "一 — 一 (uno) · 日 — 日 (sole) · 中 — 丨 (tratto verticale)",
+   "tratti": "一 1 · 日 4 · 中 4",
+   "altri_esempi": "一年中 (いちねんじゅう) tutto l'anno — 一晩中 (ひとばんじゅう) tutta la notte — 今日中 (きょうじゅう) entro oggi",
+   "jlpt": "N4",
+   "trucco": "中 è dentro: dentro un giorno intero, dal mattino alla sera, tutto il giorno.",
+   "simili": "毎日 (まいにち, ogni giorno): 一日中 è un giorno solo ma intero, 毎日 sono tutti i giorni."
+  },
+  {
+   "id": "elia-kanji-いつも-いつも",
+   "kanji": "いつも",
+   "lettura": "いつも",
+   "romaji": "itsumo",
+   "significato": "sempre",
+   "esempio": "いつも朝早く起きます (いつもあさはやくおきます) mi alzo sempre presto",
+   "nota": "Sempre, in ogni occasione. Con negazione: いつも〜ない = non sempre",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "いつでも (いつでも) in qualsiasi momento — いつか (いつか) un giorno, prima o poi — いつ (いつ) quando",
+   "jlpt": "N5",
+   "trucco": "いつ (quando) + も (anche): in qualsiasi quando, cioè sempre.",
+   "simili": "毎日 (まいにち, ogni giorno) e よく (spesso): いつも è il massimo della frequenza, 100%."
+  },
+  {
+   "id": "elia-kanji-よく-よく",
+   "kanji": "よく",
+   "lettura": "よく",
+   "romaji": "yoku",
+   "significato": "spesso; bene",
+   "esempio": "よく映画を見ます (よくえいがをみます) guardo spesso film — よく分かりました (よくわかりました) ho capito bene",
+   "nota": "Due usi: spesso (frequenza) e bene (よく分かった, ho capito bene)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "よくない (よくない) non buono — よく来たね (よくきたね) benvenuto, sei venuto! — いい (いい) buono",
+   "jlpt": "N5",
+   "trucco": "よく è il 'bene' che si ripete: fare spesso una cosa e farla bene stanno nella stessa parola.",
+   "simili": "いつも (sempre) e 時々 (ときどき, a volte): よく sta in mezzo, spesso ma non sempre."
+  },
+  {
+   "id": "elia-kanji-時々-ときどき",
+   "kanji": "時々",
+   "lettura": "ときどき",
+   "romaji": "tokidoki",
+   "significato": "a volte",
+   "esempio": "時々映画を見ます (ときどきえいがをみます) a volte guardo un film",
+   "nota": "々 ripete il kanji: 時々 = 時 + 時, tempo e tempo, ogni tanto",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "10",
+   "altri_esempi": "時々雨 (ときどきあめ) pioggia a tratti — たまに (たまに) ogni tanto — いつも (いつも) sempre",
+   "jlpt": "N5",
+   "trucco": "時 ripetuto due volte: un tempo sì e un tempo no, a volte.",
+   "simili": "たまに (ogni tanto, raramente): 時々 è più frequente di たまに. Scala: いつも > よく > 時々 > たまに > 全然〜ない."
+  },
+  {
+   "id": "elia-kanji-たまに-たまに",
+   "kanji": "たまに",
+   "lettura": "たまに",
+   "romaji": "tama ni",
+   "significato": "ogni tanto, raramente",
+   "esempio": "たまに外で食べます (たまにそとでたべます) ogni tanto mangio fuori",
+   "nota": "Più raro di 時々: succede, ma di rado",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "時々 (ときどき) a volte — たまたま (たまたま) per caso — あまり (あまり) non molto",
+   "jlpt": "N4",
+   "trucco": "たま è una palla rara che passa ogni tanto: la vedi passare di rado.",
+   "simili": "時々 (ときどき, a volte): たまに è il gradino sotto, quasi mai ma non mai."
+  },
+  {
+   "id": "elia-kanji-あまり-あまり",
+   "kanji": "あまり",
+   "lettura": "あまり",
+   "romaji": "amari",
+   "significato": "non molto (con negazione)",
+   "esempio": "あまり忙しくない (あまりいそがしくない) non sono molto impegnato — あまり食べません (あまりたべません) non mangio molto",
+   "nota": "Quasi sempre con la negazione: あまり〜ない = non molto, non tanto",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "あまりに (あまりに) troppo, eccessivamente — 余り (あまり) resto, avanzo — 全然 (ぜんぜん) per niente",
+   "jlpt": "N5",
+   "trucco": "あまり da solo è 'troppo, in eccesso'; con la negazione si rovescia: non molto.",
+   "simili": "全然 (ぜんぜん, per niente): あまり〜ない non molto, 全然〜ない proprio per niente. Due gradini della negazione."
+  },
+  {
+   "id": "elia-kanji-全然-ぜんぜん",
+   "kanji": "全然",
+   "lettura": "ぜんぜん",
+   "romaji": "zenzen",
+   "significato": "per niente (con negazione)",
+   "esempio": "全然分かりません (ぜんぜんわかりません) non capisco per niente — 全然大丈夫 (ぜんぜんだいじょうぶ) va benissimo (parlato)",
+   "nota": "Classico con la negazione: 全然〜ない = per niente. Nel parlato anche in positivo: 全然大丈夫",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "全 — zen, tutto + 然 — zen, così → 'del tutto così', per niente (con negazione)",
+   "radicale": "全 — 入 (entrare) · 然 — 灬 (fuoco)",
+   "tratti": "全 6 · 然 12",
+   "altri_esempi": "全然違う (ぜんぜんちがう) completamente diverso — 全部 (ぜんぶ) tutto — 全く (まったく) del tutto",
+   "jlpt": "N4",
+   "trucco": "全 è 'tutto': con la negazione diventa 'tutto niente', per niente.",
+   "simili": "あまり (non molto): 全然〜ない è lo zero assoluto, あまり〜ない lascia uno spiraglio."
+  },
+  {
+   "id": "elia-kanji-さっき-さっき",
+   "kanji": "さっき",
+   "lettura": "さっき",
+   "romaji": "sakki",
+   "significato": "poco fa",
+   "esempio": "さっき起きました (さっきおきました) mi sono alzato poco fa — さっきの話 (さっきのはなし) il discorso di poco fa",
+   "nota": "Il passato vicinissimo: minuti fa, non ore. Per 'prima' in generale: 前に (まえに)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "さっきまで (さっきまで) fino a poco fa — 先ほど (さきほど) poco fa (gentile) — すぐ (すぐ) subito",
+   "jlpt": "N4",
+   "trucco": "さっき suona rapido e corto come il tempo che indica: appena successo, poco fa.",
+   "simili": "すぐ (subito, futuro vicino): さっき è appena passato, すぐ sta per succedere."
+  },
+  {
+   "id": "elia-kanji-すぐ-すぐ",
+   "kanji": "すぐ",
+   "lettura": "すぐ",
+   "romaji": "sugu",
+   "significato": "subito",
+   "esempio": "すぐ行きます (すぐいきます) vado subito — すぐ近く (すぐちかく) vicinissimo",
+   "nota": "Subito nel tempo, ma anche 'proprio qui vicino' nello spazio",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "もうすぐ (もうすぐ) tra poco — すぐに (すぐに) immediatamente — さっき (さっき) poco fa",
+   "jlpt": "N5",
+   "trucco": "すぐ è dritto e diretto: subito, senza giri. Anche nello spazio: すぐ近く, proprio vicino.",
+   "simili": "もうすぐ (tra poco): すぐ è adesso-subito, もうすぐ è tra un po' ma presto."
+  },
+  {
+   "id": "elia-kanji-もうすぐ-もうすぐ",
+   "kanji": "もうすぐ",
+   "lettura": "もうすぐ",
+   "romaji": "mousugu",
+   "significato": "tra poco, presto",
+   "esempio": "もうすぐ夏です (もうすぐなつです) tra poco è estate — もうすぐ着きます (もうすぐつきます) arrivo tra poco",
+   "nota": "もう (già) + すぐ (subito): manca poco, sta per succedere",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "すぐ (すぐ) subito — もう (もう) già — そろそろ (そろそろ) è ora di...",
+   "jlpt": "N4",
+   "trucco": "もう più すぐ: già quasi subito, tra poco.",
+   "simili": "まだ (ancora, non ancora): もうすぐ guarda l'arrivo vicino, まだ aspetta ancora."
+  },
+  {
+   "id": "elia-kanji-まだ-まだ",
+   "kanji": "まだ",
+   "lettura": "まだ",
+   "romaji": "mada",
+   "significato": "ancora; non ancora",
+   "esempio": "まだ忙しい (まだいそがしい) sono ancora impegnato — まだ食べていません (まだたべていません) non ho ancora mangiato",
+   "nota": "Con affermazione = ancora; con negazione = non ancora. Coppia classica con もう (già)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "まだまだ (まだまだ) ancora molto, non ancora abbastanza — もう (もう) già — まだ早い (まだはやい) è ancora presto",
+   "jlpt": "N5",
+   "trucco": "まだ tiene la porta aperta: ancora in corso, o non ancora successo.",
+   "simili": "もう (già, ormai): まだ食べていない non ho ancora mangiato, もう食べた ho già mangiato. La coppia da imparare insieme."
+  },
+  {
+   "id": "elia-kanji-もう-もう",
+   "kanji": "もう",
+   "lettura": "もう",
+   "romaji": "mou",
+   "significato": "già, ormai",
+   "esempio": "もう食べました (もうたべました) ho già mangiato — もう遅い (もうおそい) è ormai tardi",
+   "nota": "Già successo o ormai così. Con negazione: もう〜ない = non più",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "もうすぐ (もうすぐ) tra poco — もう一度 (もういちど) ancora una volta — まだ (まだ) ancora",
+   "jlpt": "N5",
+   "trucco": "もう chiude la questione: già fatto, ormai è così.",
+   "simili": "まだ (ancora/non ancora): もう e まだ si rispondono, come già e non ancora in italiano."
+  },
+  {
+   "id": "elia-kanji-あとで-あとで",
+   "kanji": "あとで",
+   "lettura": "あとで",
+   "romaji": "ato de",
+   "significato": "dopo, più tardi",
+   "esempio": "あとで電話します (あとででんわします) ti chiamo dopo — あとでね (あとでね) a dopo",
+   "nota": "後 (あと) = dopo, dietro; あとで = più tardi. Si scrive anche 後で",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "後 (あと) dopo, dietro — その後 (そのあと) dopo di ciò — 明後日 (あさって) dopodomani",
+   "jlpt": "N5",
+   "trucco": "あと è ciò che sta dietro: lo fai dopo, più tardi.",
+   "simili": "これから (d'ora in poi): あとで è un momento dopo, これから è da adesso in avanti."
+  },
+  {
+   "id": "elia-kanji-これから-これから",
+   "kanji": "これから",
+   "lettura": "これから",
+   "romaji": "kore kara",
+   "significato": "d'ora in poi, da adesso",
+   "esempio": "これから勉強します (これからべんきょうします) da adesso studio — これからもよろしく (これからもよろしく) conto su di te anche d'ora in poi",
+   "nota": "これ (questo) + から (da): da questo momento in poi",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "これからも (これからも) anche in futuro — から (から) da, perché — 今から (いまから) da adesso",
+   "jlpt": "N4",
+   "trucco": "これ (questo) più から (da): da questo punto in poi, d'ora in poi.",
+   "simili": "あとで (dopo): これから apre il futuro da adesso, あとで rimanda a più tardi."
+  },
+  {
+   "id": "elia-kanji-季節-きせつ",
+   "kanji": "季節",
+   "lettura": "きせつ",
+   "romaji": "kisetsu",
+   "significato": "stagione",
+   "esempio": "日本の季節 (にほんのきせつ) le stagioni del Giappone — 季節の食べ物 (きせつのたべもの) cibo di stagione",
+   "nota": "Le quattro stagioni: 春 (はる), 夏 (なつ), 秋 (あき), 冬 (ふゆ)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "natura"
+   ],
+   "composizione": "季 — ki, stagione + 節 — setsu, nodo, periodo → 'il periodo della stagione'",
+   "radicale": "季 — 子 (bambino) · 節 — 竹 (bambù)",
+   "tratti": "季 8 · 節 13",
+   "altri_esempi": "四季 (しき) le quattro stagioni — 季節感 (きせつかん) senso della stagione — 雨季 (うき) stagione delle piogge",
+   "jlpt": "N4",
+   "trucco": "節 è il nodo del bambù: le stagioni sono i nodi dell'anno, i punti in cui il tempo cambia.",
+   "simili": "春・夏・秋・冬 (primavera, estate, autunno, inverno): 季節 è il nome generale, loro sono le quattro."
+  },
+  {
+   "id": "elia-kanji-春-はる",
+   "kanji": "春",
+   "lettura": "はる",
+   "romaji": "haru",
+   "significato": "primavera",
+   "esempio": "春は暖かい (はるはあたたかい) in primavera fa caldo — 春休み (はるやすみ) vacanze di primavera",
+   "nota": "La stagione dei ciliegi: 桜 (さくら) fiorisce in primavera",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "natura"
+   ],
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "9",
+   "altri_esempi": "春休み (はるやすみ) vacanze primaverili — 春一番 (はるいちばん) primo vento di primavera — 青春 (せいしゅん) giovinezza",
+   "jlpt": "N5",
+   "trucco": "Sotto c'è il sole (日) che torna a scaldare: la primavera risveglia tutto.",
+   "simili": "秋 (あき, autunno): 春 e 秋 sono le stagioni di mezzo, tiepide e opposte."
+  },
+  {
+   "id": "elia-kanji-夏-なつ",
+   "kanji": "夏",
+   "lettura": "なつ",
+   "romaji": "natsu",
+   "significato": "estate",
+   "esempio": "夏は暑い (なつはあつい) in estate fa caldo — 夏休み (なつやすみ) vacanze estive",
+   "nota": "夏休み sono le lunghe vacanze estive degli studenti",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "natura"
+   ],
+   "composizione": "",
+   "radicale": "夊 — passo",
+   "tratti": "10",
+   "altri_esempi": "夏休み (なつやすみ) vacanze estive — 夏祭り (なつまつり) festa estiva — 真夏 (まなつ) piena estate",
+   "jlpt": "N5",
+   "trucco": "夏 sembra una persona con un grande cappello da sole: è estate, ci si copre dal caldo.",
+   "simili": "冬 (ふゆ, inverno): 夏 e 冬, caldo e freddo, i due estremi dell'anno."
+  },
+  {
+   "id": "elia-kanji-秋-あき",
+   "kanji": "秋",
+   "lettura": "あき",
+   "romaji": "aki",
+   "significato": "autunno",
+   "esempio": "秋は涼しい (あきはすずしい) in autunno è fresco — 秋の味覚 (あきのみかく) sapori d'autunno",
+   "nota": "La stagione del raccolto e delle foglie rosse: 紅葉 (こうよう)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "natura"
+   ],
+   "composizione": "",
+   "radicale": "禾 — grano",
+   "tratti": "9",
+   "altri_esempi": "秋休み (あきやすみ) vacanze autunnali — 紅葉 (こうよう) foglie rosse — 秋風 (あきかぜ) vento d'autunno",
+   "jlpt": "N5",
+   "trucco": "禾 (grano) + 火 (fuoco): il grano maturo color fuoco, è tempo di raccolto, autunno.",
+   "simili": "春 (はる, primavera): 春 semina e fiorisce, 秋 raccoglie."
+  },
+  {
+   "id": "elia-kanji-冬-ふゆ",
+   "kanji": "冬",
+   "lettura": "ふゆ",
+   "romaji": "fuyu",
+   "significato": "inverno",
+   "esempio": "冬は寒い (ふゆはさむい) in inverno fa freddo — 冬休み (ふゆやすみ) vacanze invernali",
+   "nota": "Sotto 冬 ci sono due puntini: il ghiaccio (冫)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "natura"
+   ],
+   "composizione": "",
+   "radicale": "冫 — ghiaccio",
+   "tratti": "5",
+   "altri_esempi": "冬休み (ふゆやすみ) vacanze invernali — 真冬 (まふゆ) pieno inverno — 冬眠 (とうみん) letargo",
+   "jlpt": "N5",
+   "trucco": "I due puntini in basso sono il ghiaccio (冫): se c'è ghiaccio nel kanji, è inverno.",
+   "simili": "夏 (なつ, estate): 冬 freddo e ghiaccio, 夏 caldo e cappello da sole."
+  },
+  {
+   "id": "elia-kanji-月曜日-げつようび",
+   "kanji": "月曜日",
+   "lettura": "げつようび",
+   "romaji": "getsuyoubi",
+   "significato": "lunedì",
+   "esempio": "月曜日に仕事が始まります (げつようびにしごとがはじまります) lunedì ricomincia il lavoro",
+   "nota": "Elemento + 曜日: 月 (luna) + 曜日 = giorno della Luna. La settimana giapponese parte dalla Luna e finisce col Sole",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "月 — getsu, luna + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno della Luna'",
+   "radicale": "月 — 月 (luna) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "月 4 · 曜 18 · 日 4",
+   "altri_esempi": "何曜日 (なんようび) che giorno? — 毎週月曜日 (まいしゅうげつようび) ogni lunedì — 月 (つき) luna",
+   "jlpt": "N5",
+   "trucco": "Lunedì è il giorno della Luna anche in italiano: 月曜日, stessa idea, stessa luna.",
+   "simili": "日曜日 (にちようび, domenica, giorno del Sole): la settimana va dalla Luna al Sole."
+  },
+  {
+   "id": "elia-kanji-火曜日-かようび",
+   "kanji": "火曜日",
+   "lettura": "かようび",
+   "romaji": "kayoubi",
+   "significato": "martedì",
+   "esempio": "火曜日に日本語を勉強します (かようびににほんごをべんきょうします) martedì studio giapponese",
+   "nota": "火 = fuoco: il giorno del Fuoco. Ordine degli elementi: Luna, Fuoco, Acqua, Legno, Oro, Terra, Sole",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "火 — ka, fuoco + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Fuoco'",
+   "radicale": "火 — 火 (fuoco) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "火 4 · 曜 18 · 日 4",
+   "altri_esempi": "火 (ひ) fuoco — 火事 (かじ) incendio — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "火 sono le fiamme che salgono: martedì, giorno del Fuoco. Dopo la Luna del lunedì, il fuoco accende la settimana.",
+   "simili": "水曜日 (すいようび, mercoledì, Acqua): fuoco e acqua si susseguono, martedì e mercoledì."
+  },
+  {
+   "id": "elia-kanji-水曜日-すいようび",
+   "kanji": "水曜日",
+   "lettura": "すいようび",
+   "romaji": "suiyoubi",
+   "significato": "mercoledì",
+   "esempio": "水曜日は休みです (すいようびはやすみです) mercoledì sono libero",
+   "nota": "水 = acqua: il giorno dell'Acqua, a metà settimana",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "水 — sui, acqua + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno dell'Acqua'",
+   "radicale": "水 — 水 (acqua) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "水 4 · 曜 18 · 日 4",
+   "altri_esempi": "水 (みず) acqua — 水道 (すいどう) acquedotto — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "水 è un fiume con le gocce ai lati: mercoledì, giorno dell'Acqua, spegne il fuoco del martedì.",
+   "simili": "火曜日 (かようび, martedì, Fuoco): l'acqua viene dopo il fuoco e lo spegne."
+  },
+  {
+   "id": "elia-kanji-木曜日-もくようび",
+   "kanji": "木曜日",
+   "lettura": "もくようび",
+   "romaji": "mokuyoubi",
+   "significato": "giovedì",
+   "esempio": "木曜日に走ります (もくようびにはしります) giovedì corro",
+   "nota": "木 = albero, legno: il giorno del Legno",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "木 — moku, legno + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Legno'",
+   "radicale": "木 — 木 (albero) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "木 4 · 曜 18 · 日 4",
+   "altri_esempi": "木 (き) albero — 木材 (もくざい) legname — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "木 è un albero con tronco e rami: giovedì, giorno del Legno. L'acqua del mercoledì fa crescere l'albero.",
+   "simili": "金曜日 (きんようび, venerdì, Oro): dopo il legno viene l'oro, giovedì e venerdì."
+  },
+  {
+   "id": "elia-kanji-金曜日-きんようび",
+   "kanji": "金曜日",
+   "lettura": "きんようび",
+   "romaji": "kin'youbi",
+   "significato": "venerdì",
+   "esempio": "金曜日の夜 (きんようびのよる) venerdì sera — 金曜日は嬉しい (きんようびはうれしい) venerdì sono contento",
+   "nota": "金 = oro, metallo, soldi: il giorno dell'Oro, l'ultimo di lavoro",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "金 — kin, oro + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno dell'Oro'",
+   "radicale": "金 — 金 (oro) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "金 8 · 曜 18 · 日 4",
+   "altri_esempi": "金 (かね) soldi — お金 (おかね) denaro — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "金 è l'oro e anche i soldi: venerdì, giorno dell'Oro, il weekend si avvicina.",
+   "simili": "土曜日 (どようび, sabato, Terra): dall'oro alla terra, dal lavoro al riposo."
+  },
+  {
+   "id": "elia-kanji-土曜日-どようび",
+   "kanji": "土曜日",
+   "lettura": "どようび",
+   "romaji": "doyoubi",
+   "significato": "sabato",
+   "esempio": "土曜日は休みです (どようびはやすみです) sabato sono libero",
+   "nota": "土 = terra: il giorno della Terra, primo giorno del weekend",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "土 — do, terra + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno della Terra'",
+   "radicale": "土 — 土 (terra) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "土 3 · 曜 18 · 日 4",
+   "altri_esempi": "土 (つち) terra — 土産 (みやげ) souvenir — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "土 è una pianta che spunta dalla terra: sabato, giorno della Terra, si sta all'aria aperta.",
+   "simili": "日曜日 (にちようび, domenica, Sole): terra e sole chiudono la settimana nel weekend."
+  },
+  {
+   "id": "elia-kanji-日曜日-にちようび",
+   "kanji": "日曜日",
+   "lettura": "にちようび",
+   "romaji": "nichiyoubi",
+   "significato": "domenica",
+   "esempio": "日曜日は休みです (にちようびはやすみです) domenica sono libero",
+   "nota": "日 = sole: il giorno del Sole, come in inglese Sunday. La settimana finisce col Sole",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "日 — nichi, sole + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Sole'",
+   "radicale": "日 — 日 (sole) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "日 4 · 曜 18 · 日 4",
+   "altri_esempi": "日 (ひ) sole, giorno — 毎日 (まいにち) ogni giorno — 何曜日 (なんようび) che giorno?",
+   "jlpt": "N5",
+   "trucco": "Domenica è il giorno del Sole, come Sunday in inglese: 日曜日. La settimana parte dalla Luna e arriva al Sole.",
+   "simili": "月曜日 (げつようび, lunedì, Luna): Sole e Luna si guardano dai due capi della settimana."
+  },
+  {
+   "id": "elia-kanji-何曜日-なんようび",
+   "kanji": "何曜日",
+   "lettura": "なんようび",
+   "romaji": "nan'youbi",
+   "significato": "che giorno della settimana?",
+   "esempio": "今日は何曜日ですか (きょうはなんようびですか) che giorno è oggi? — 月曜日です (げつようびです) è lunedì",
+   "nota": "何 (なん) = che cosa: mettilo davanti a 曜日 e chiedi il giorno. Risposta: 〜曜日です",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "何 — nan, che cosa + 曜 — you, giorno della settimana + 日 — bi, giorno → 'che giorno della settimana?'",
+   "radicale": "何 — 人 (persona) · 曜 — 日 (sole) · 日 — 日 (sole)",
+   "tratti": "何 7 · 曜 18 · 日 4",
+   "altri_esempi": "何月 (なんがつ) che mese? — 何日 (なんにち) che giorno del mese? — 何時 (なんじ) che ora?",
+   "jlpt": "N5",
+   "trucco": "何 è la parola delle domande: 何曜日 che giorno, 何月 che mese, 何時 che ora. Un prefisso per chiedere tutto il tempo.",
+   "simili": "何日 (なんにち, che giorno del mese): 何曜日 chiede il giorno della settimana, 何日 la data."
+  },
+  {
+   "id": "elia-kanji-今朝-けさ",
+   "kanji": "今朝",
+   "lettura": "けさ",
+   "romaji": "kesa",
+   "significato": "stamattina",
+   "esempio": "今朝早く起きました (けさはやくおきました) stamattina mi sono alzato presto",
+   "nota": "今 (questo) + 朝 (mattina) ma lettura speciale けさ, non こんあさ",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — ima, ora + 朝 — asa, mattina → 'la mattina di ora', stamattina (lettura speciale けさ)",
+   "radicale": "今 — 人 (persona) · 朝 — 月 (luna)",
+   "tratti": "今 4 · 朝 12",
+   "altri_esempi": "今晩 (こんばん) stasera — 今夜 (こんや) stanotte — 毎朝 (まいあさ) ogni mattina",
+   "jlpt": "N5",
+   "trucco": "Come 今日 (きょう) e 今年 (ことし), anche 今朝 ha la lettura speciale: けさ. La famiglia 今 ama le eccezioni al mattino.",
+   "simili": "今晩 (こんばん, stasera) e 今夜 (こんや, stanotte): 今朝 apre la giornata, loro la chiudono."
+  },
+  {
+   "id": "elia-kanji-今晩-こんばん",
+   "kanji": "今晩",
+   "lettura": "こんばん",
+   "romaji": "konban",
+   "significato": "stasera",
+   "esempio": "今晩は (こんばんは) buonasera — 今晩映画を見ます (こんばんえいがをみます) stasera guardo un film",
+   "nota": "今晩は (こんばんは) è il saluto buonasera. 今晩 = questa sera come momento",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — kon, questo + 晩 — ban, sera → 'questa sera'",
+   "radicale": "今 — 人 (persona) · 晩 — 日 (sole)",
+   "tratti": "今 4 · 晩 12",
+   "altri_esempi": "今朝 (けさ) stamattina — 今夜 (こんや) stanotte — 毎晩 (まいばん) ogni sera",
+   "jlpt": "N5",
+   "trucco": "今 più 晩: questa sera. E こんばんは è già il saluto che conosci, buonasera.",
+   "simili": "今夜 (こんや, questa sera/notte): 今晩 è la sera come momento (cena, film), 今夜 si allunga nella notte."
+  },
+  {
+   "id": "elia-kanji-今夜-こんや",
+   "kanji": "今夜",
+   "lettura": "こんや",
+   "romaji": "kon'ya",
+   "significato": "questa sera, stanotte",
+   "esempio": "今夜は寒い (こんやはさむい) stanotte fa freddo — 今夜月がきれいです (こんやつきがきれいです) stanotte la luna è bella",
+   "nota": "今 + 夜 (notte): la notte di oggi, dalla sera a notte fonda",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "今 — kon, questo + 夜 — ya, notte → 'questa notte'",
+   "radicale": "今 — 人 (persona) · 夜 — 夕 (sera)",
+   "tratti": "今 4 · 夜 8",
+   "altri_esempi": "今晩 (こんばん) stasera — 昨夜 (ゆうべ) ieri sera — 夜中 (よなか) cuore della notte",
+   "jlpt": "N4",
+   "trucco": "今 più 夜: questa notte. Se 今晩 è la sera della cena, 今夜 è la notte della luna.",
+   "simili": "今晩 (こんばん, stasera): 今晩 momento serale, 今夜 tutta la notte che viene."
+  },
+  {
+   "id": "elia-kanji-昨夜-ゆうべ",
+   "kanji": "昨夜",
+   "lettura": "ゆうべ",
+   "romaji": "yuube",
+   "significato": "ieri sera",
+   "esempio": "昨夜映画を見ました (ゆうべえいがをみました) ieri sera ho visto un film",
+   "nota": "昨 (ieri) + 夜 (notte), lettura speciale ゆうべ; si legge anche さくや, più formale",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "昨 — saku, ieri + 夜 — ya, notte → 'la notte di ieri', ieri sera (lettura speciale ゆうべ)",
+   "radicale": "昨 — 日 (sole) · 夜 — 夕 (sera)",
+   "tratti": "昨 9 · 夜 8",
+   "altri_esempi": "昨日 (きのう) ieri — 今夜 (こんや) stanotte — 一昨夜 (いっさくや) l'altra sera",
+   "jlpt": "N4",
+   "trucco": "昨 è già ieri da solo: con 夜 diventa ieri sera, ma la lettura ゆうべ va imparata a memoria.",
+   "simili": "今夜 (こんや, stanotte): 昨夜 guarda indietro, 今夜 è la notte che viene."
+  },
+  {
+   "id": "elia-kanji-真夜中-まよなか",
+   "kanji": "真夜中",
+   "lettura": "まよなか",
+   "romaji": "mayonaka",
+   "significato": "mezzanotte, cuore della notte",
+   "esempio": "真夜中に起きました (まよなかにおきました) mi sono svegliato a mezzanotte",
+   "nota": "真 (vero) + 夜中 (cuore della notte): la notte più profonda, intorno a mezzanotte",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "真 — ma, vero + 夜 — yo, notte + 中 — naka, mezzo → 'il vero mezzo della notte'",
+   "radicale": "真 — 目 (occhio) · 夜 — 夕 (sera) · 中 — 丨 (tratto verticale)",
+   "tratti": "真 10 · 夜 8 · 中 4",
+   "altri_esempi": "夜中 (よなか) cuore della notte — 真夏 (まなつ) piena estate — 真冬 (まふゆ) pieno inverno",
+   "jlpt": "N4",
+   "trucco": "真 vuol dire vero, pieno: 真夜中 è la notte piena, 真夏 l'estate piena, 真冬 l'inverno pieno.",
+   "simili": "正午 (しょうご, mezzogiorno): 真夜中 e 正午 sono i due mezzi opposti, notte e giorno."
+  },
+  {
+   "id": "elia-kanji-正午-しょうご",
+   "kanji": "正午",
+   "lettura": "しょうご",
+   "romaji": "shougo",
+   "significato": "mezzogiorno in punto",
+   "esempio": "正午に昼ご飯を食べます (しょうごにひるごはんをたべます) a mezzogiorno pranzo",
+   "nota": "正 (esatto) + 午 (mezzogiorno): le 12:00 precise. 午前 = prima di mezzogiorno, 午後 = dopo",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "正 — shou, esatto + 午 — go, mezzogiorno → 'il mezzogiorno esatto'",
+   "radicale": "正 — 止 (fermarsi) · 午 — 十 (dieci)",
+   "tratti": "正 5 · 午 4",
+   "altri_esempi": "午前 (ごぜん) mattina, a.m. — 午後 (ごご) pomeriggio, p.m. — 正月 (しょうがつ) Capodanno",
+   "jlpt": "N4",
+   "trucco": "正 è 'esatto, giusto': 正午 è mezzogiorno in punto, l'ora esatta che divide 午前 e 午後.",
+   "simili": "真夜中 (まよなか, mezzanotte): 正午 divide il giorno, 真夜中 divide la notte."
+  },
+  {
+   "id": "elia-kanji-昼間-ひるま",
+   "kanji": "昼間",
+   "lettura": "ひるま",
+   "romaji": "hiruma",
+   "significato": "durante il giorno, di giorno",
+   "esempio": "昼間は暖かい (ひるまはあたたかい) di giorno fa caldo — 昼間働きます (ひるまはたらきます) lavoro di giorno",
+   "nota": "昼 (giorno) + 間 (intervallo): le ore di luce, contrapposte alla notte",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "昼 — hiru, giorno + 間 — ma, intervallo → 'l'intervallo del giorno', le ore di luce",
+   "radicale": "昼 — 日 (sole) · 間 — 門 (porta)",
+   "tratti": "昼 9 · 間 12",
+   "altri_esempi": "昼休み (ひるやすみ) pausa pranzo — 夜間 (やかん) di notte, notturno — 昼寝 (ひるね) pisolino",
+   "jlpt": "N4",
+   "trucco": "昼 più 間: l'intervallo di luce tra mattina e sera, il giorno pieno.",
+   "simili": "夜 (よる, notte): 昼間 è il regno del sole, 夜 quello della luna."
+  },
+  {
+   "id": "elia-kanji-昼休み-ひるやすみ",
+   "kanji": "昼休み",
+   "lettura": "ひるやすみ",
+   "romaji": "hiruyasumi",
+   "significato": "pausa pranzo",
+   "esempio": "昼休みに散歩します (ひるやすみにさんぽします) in pausa pranzo faccio una passeggiata",
+   "nota": "昼 (pranzo) + 休み (riposo): la pausa di metà giornata, a scuola e al lavoro",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "昼 — hiru, pranzo + 休 — yasu, riposare → 'il riposo del pranzo', pausa pranzo",
+   "radicale": "昼 — 日 (sole) · 休 — 人 (persona)",
+   "tratti": "昼 9 · 休 6",
+   "altri_esempi": "休み (やすみ) riposo, giorno libero — 昼ご飯 (ひるごはん) pranzo — 休憩 (きゅうけい) pausa",
+   "jlpt": "N5",
+   "trucco": "休 è una persona (人) appoggiata a un albero (木): riposo. A mezzogiorno diventa la pausa pranzo.",
+   "simili": "休み (やすみ, riposo/giorno libero): 昼休み è la pausa del giorno, 休み è il giorno libero intero."
+  },
+  {
+   "id": "elia-kanji-休み-やすみ",
+   "kanji": "休み",
+   "lettura": "やすみ",
+   "romaji": "yasumi",
+   "significato": "riposo, giorno libero, vacanza",
+   "esempio": "今日は休みです (きょうはやすみです) oggi sono libero — 夏休み (なつやすみ) vacanze estive",
+   "nota": "休み è il giorno libero; 休日 (きゅうじつ) è più formale, il giorno di riposo sul calendario",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo",
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "6",
+   "altri_esempi": "夏休み (なつやすみ) vacanze estive — 休日 (きゅうじつ) giorno di riposo — 休む (やすむ) riposarsi, assentarsi",
+   "jlpt": "N5",
+   "trucco": "休: una persona (人) appoggiata a un albero (木) all'ombra. Così si riposa.",
+   "simili": "休日 (きゅうじつ) e 祝日 (しゅくじつ): 休み è il tuo giorno libero, 休日 il riposo ufficiale, 祝日 la festa nazionale."
+  },
+  {
+   "id": "elia-kanji-休日-きゅうじつ",
+   "kanji": "休日",
+   "lettura": "きゅうじつ",
+   "romaji": "kyuujitsu",
+   "significato": "giorno di riposo",
+   "esempio": "休日は家で休みます (きゅうじつはいえでやすみます) nei giorni di riposo sto a casa",
+   "nota": "休 (riposo) + 日 (giorno): il giorno di riposo ufficiale, weekend e feste",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "休 — kyuu, riposo + 日 — jitsu, giorno → 'giorno di riposo'",
+   "radicale": "休 — 人 (persona) · 日 — 日 (sole)",
+   "tratti": "休 6 · 日 4",
+   "altri_esempi": "祝日 (しゅくじつ) giorno festivo — 連休 (れんきゅう) ponte — 休み (やすみ) giorno libero",
+   "jlpt": "N4",
+   "trucco": "休 più 日: il giorno dedicato al riposo, scritto sul calendario.",
+   "simili": "祝日 (しゅくじつ, festivo): ogni 祝日 è un 休日, ma il sabato è 休日 senza essere festa."
+  },
+  {
+   "id": "elia-kanji-祝日-しゅくじつ",
+   "kanji": "祝日",
+   "lettura": "しゅくじつ",
+   "romaji": "shukujitsu",
+   "significato": "giorno festivo",
+   "esempio": "今日は祝日です (きょうはしゅくじつです) oggi è un giorno festivo",
+   "nota": "祝 = celebrare: le feste nazionali giapponesi, come 元日 (がんじつ, Capodanno)",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "祝 — shuku, celebrare + 日 — jitsu, giorno → 'giorno da celebrare', festa",
+   "radicale": "祝 — 示 (altare) · 日 — 日 (sole)",
+   "tratti": "祝 9 · 日 4",
+   "altri_esempi": "祝う (いわう) celebrare, fare gli auguri — 連休 (れんきゅう) ponte — 休日 (きゅうじつ) giorno di riposo",
+   "jlpt": "N4",
+   "trucco": "祝 ha l'altare (礻) a sinistra: un giorno da celebrare, una festa.",
+   "simili": "休日 (きゅうじつ, giorno di riposo): 祝日 è la festa nazionale, 休日 è qualsiasi giorno libero ufficiale."
+  },
+  {
+   "id": "elia-kanji-連休-れんきゅう",
+   "kanji": "連休",
+   "lettura": "れんきゅう",
+   "romaji": "renkyuu",
+   "significato": "ponte, festività consecutive",
+   "esempio": "連休に旅行します (れんきゅうにりょこうします) durante il ponte viaggio",
+   "nota": "連 (collegato, in fila) + 休 (riposo): più giorni liberi di fila, come la Golden Week",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "連 — ren, in fila + 休 — kyuu, riposo → 'riposi in fila', il ponte",
+   "radicale": "連 — 辶 (cammino) · 休 — 人 (persona)",
+   "tratti": "連 10 · 休 6",
+   "altri_esempi": "ゴールデンウィーク (ゴールデンウィーク) Golden Week — 休日 (きゅうじつ) giorno di riposo — 連休明け (れんきゅうあけ) dopo il ponte",
+   "jlpt": "N3",
+   "trucco": "連 è 'in fila, collegato': giorni di riposo collegati in fila fanno il ponte.",
+   "simili": "週末 (しゅうまつ, weekend): il 連休 è un weekend allungato dalle feste."
+  },
+  {
+   "id": "elia-kanji-年末-ねんまつ",
+   "kanji": "年末",
+   "lettura": "ねんまつ",
+   "romaji": "nenmatsu",
+   "significato": "fine dell'anno",
+   "esempio": "年末は忙しい (ねんまつはいそがしい) a fine anno sono impegnato — 年末年始 (ねんまつねんし) periodo di Capodanno",
+   "nota": "末 = fine: 年末 fine dell'anno, 週末 fine della settimana, 月末 fine del mese",
+   "lezione": "periodi",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "年 — nen, anno + 末 — matsu, fine → 'la fine dell'anno'",
+   "radicale": "年 — 干 (scudo) · 末 — 木 (albero)",
+   "tratti": "年 6 · 末 5",
+   "altri_esempi": "週末 (しゅうまつ) weekend — 月末 (げつまつ) fine del mese — 年始 (ねんし) inizio dell'anno",
+   "jlpt": "N3",
+   "trucco": "末 è la cima dell'albero, la fine: fine dell'anno, fine della settimana, fine del mese. Un kanji, tre fini.",
+   "simili": "週末 (しゅうまつ, weekend): 末 chiude settimana, mese e anno allo stesso modo."
   }
  ]
 }
