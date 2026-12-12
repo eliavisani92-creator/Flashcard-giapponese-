@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated": "2026-12-11",
+ "version": 5,
+ "updated": "2026-12-12",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -1448,6 +1448,726 @@
    "jlpt": "N4",
    "trucco": "牛 (mucca) + 勿 (non): la 'cosa' è ciò che non è la mucca — un trucco buffo: 物 è tutto tranne la mucca.",
    "simili": ""
+  },
+  {
+   "id": "elia-kanji-柄-がら",
+   "kanji": "柄",
+   "lettura": "がら",
+   "romaji": "gara",
+   "significato": "motivo, disegno (di un tessuto)",
+   "esempio": "花柄 (はながら) motivo a fiori — 柄のシャツ (がらのシャツ) camicia a fantasia",
+   "nota": "Esiste anche il suffisso 〜ながら (mentre si fa): non confonderlo con questa parola",
+   "lezione": "extra",
+   "categorie": [
+    "oggetti"
+   ],
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "9",
+   "altri_esempi": "無地 (むじ) tinta unita — 柄物 (がらもの) tessuto a fantasia — 人柄 (ひとがら) carattere di una persona",
+   "jlpt": "N1",
+   "trucco": "木 (legno) + 丙: il disegno sul legno, come le venature — la fantasia di un tessuto è il suo disegno naturale.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-やって-やって",
+   "kanji": "やって",
+   "lettura": "やって",
+   "romaji": "yatte",
+   "significato": "forma in -te di やる (fare)",
+   "esempio": "やってみたい (やってみたい) voglio provare a farlo — やってみる (やってみる) provare a fare",
+   "nota": "Con みたい significa voler provare: è la coppia che trovi in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "verbi"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "やる (やる) fare — やり直す (やりなおす) rifare da capo — やっぱり (やっぱり) come pensavo, dopotutto",
+   "jlpt": "N5",
+   "trucco": "やる → やって: il る cade e arriva il piccolo っ, come in 持つ → 持って.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-みたい-みたい",
+   "kanji": "みたい",
+   "lettura": "みたい",
+   "romaji": "mitai",
+   "significato": "voler provare a fare (〜てみたい); sembrare, come (〜みたい)",
+   "esempio": "日本に行ってみたい (にほんにいってみたい) voglio provare ad andare in Giappone — 子どもみたい (こどもみたい) come un bambino",
+   "nota": "Dopo la forma -te significa voler provare; dopo un nome significa sembrare, come",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "食べてみたい (たべてみたい) voglio provare a mangiarlo — 夢みたい (ゆめみたい) come un sogno — 〜みたいな (みたいな) del tipo...",
+   "jlpt": "N4",
+   "trucco": "Viene da 見る (vedere): vorrei vedere come va, quindi voler provare. E se una cosa si vede come un'altra, sembra quella.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-得意-とくい",
+   "kanji": "得意",
+   "lettura": "とくい",
+   "romaji": "tokui",
+   "significato": "bravo in qualcosa; punto di forza",
+   "esempio": "日本語が得意です (にほんごがとくいです) sono bravo in giapponese — 得意な科目 (とくいなかもく) materia forte",
+   "nota": "Si costruisce con が: 〜が得意. Il contrario è 苦手 (にがて), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "得 — toku, ottenere + 意 — i, pensiero → il pensiero che ottiene risultati: ciò in cui sei bravo",
+   "radicale": "得 — 彳 (camminare) · 意 — 心 (cuore)",
+   "tratti": "得 11 · 意 13",
+   "altri_esempi": "得意顔 (とくいがお) faccia orgogliosa — 得 (とく) vantaggio, guadagno — 意味 (いみ) significato",
+   "jlpt": "N3",
+   "trucco": "得 (ottenere) + 意 (pensiero): la cosa che ottieni con il pensiero, il tuo punto forte.",
+   "simili": "苦手 (にがて, debole in qualcosa): 得意 è il punto di forza, 苦手 è il punto debole — coppia da imparare insieme."
+  },
+  {
+   "id": "elia-kanji-最近-さいきん",
+   "kanji": "最近",
+   "lettura": "さいきん",
+   "romaji": "saikin",
+   "significato": "ultimamente, di recente",
+   "esempio": "最近忙しい (さいきんいそがしい) ultimamente sono impegnato — 最近のニュース (さいきんのニュース) le notizie recenti",
+   "nota": "Vicino a このごろ (ultimamente), anche lui in questa lista: 最近 è più comune",
+   "lezione": "extra",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "最 — sai, il più + 近 — kin, vicino → il più vicino nel tempo: di recente",
+   "radicale": "最 — 曰 (parlare) · 近 — 辶 (camminare)",
+   "tratti": "最 12 · 近 7",
+   "altri_esempi": "最後 (さいご) ultimo, alla fine — 近い (ちかい) vicino — 近く (ちかく) nelle vicinanze",
+   "jlpt": "N4",
+   "trucco": "最 (il più) + 近 (vicino): il momento più vicino a adesso, cioè di recente.",
+   "simili": "このごろ (ultimamente): quasi sinonimo, ma 最近 è più usato e va bene anche per un passato un poco più lontano."
+  },
+  {
+   "id": "elia-kanji-しばらく-しばらく",
+   "kanji": "しばらく",
+   "lettura": "しばらく",
+   "romaji": "shibaraku",
+   "significato": "per un po'; da un po'",
+   "esempio": "しばらくですね (しばらくですね) è da un po' che non ci si vede — しばらく待って (しばらくまって) aspetta un po'",
+   "nota": "しばらくですね è il saluto classico quando rivedi qualcuno dopo tanto tempo",
+   "lezione": "extra",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "しばらくぶり (しばらくぶり) dopo tanto tempo — しばらくして (しばらくして) dopo un po'",
+   "jlpt": "N3",
+   "trucco": "Quattro sillabe lente, shi-ba-ra-ku: come il tempo che passa piano mentre aspetti.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-なのに-なのに",
+   "kanji": "なのに",
+   "lettura": "なのに",
+   "romaji": "nanoni",
+   "significato": "eppure, nonostante",
+   "esempio": "雨なのに出かけた (あめなのにでかけた) pioveva, eppure sono uscito — 元気なのに休んだ (げんきなのにやすんだ) stava bene, eppure è rimasto a casa",
+   "nota": "Dopo nomi e aggettivi in -na si usa なのに; dopo verbi e aggettivi in -i, solo のに",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "なのに (なのに) eppure — のに (のに) nonostante — それなのに (それなのに) eppure, nonostante ciò",
+   "jlpt": "N4",
+   "trucco": "な + のに: la な è la colla che attacca il nome alla sorpresa dell'eppure.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-のとき-のとき",
+   "kanji": "のとき",
+   "lettura": "のとき",
+   "romaji": "no toki",
+   "significato": "quando... (al tempo di)",
+   "esempio": "子どものとき (こどものとき) quando ero bambino — 雨のとき (あめのとき) quando piove",
+   "nota": "時 da solo si legge とき: è il kanji di 時間 (じかん) e 時計 (とけい)",
+   "lezione": "extra",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "そのとき (そのとき) in quel momento — いつも (いつも) sempre — ときどき (ときどき) a volte",
+   "jlpt": "N5",
+   "trucco": "の collega il nome al momento: il tempo del bambino = quando ero bambino.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-高校-こうこう",
+   "kanji": "高校",
+   "lettura": "こうこう",
+   "romaji": "koukou",
+   "significato": "liceo, scuola superiore",
+   "esempio": "高校生 (こうこうせい) studente di liceo — 高校を卒業した (こうこうをそつぎょうした) ho finito il liceo",
+   "nota": "Abbreviazione di 高等学校 (こうとうがっこう)",
+   "lezione": "extra",
+   "categorie": [
+    "scuola"
+   ],
+   "composizione": "高 — kou, alto + 校 — kou, scuola → la scuola alta: il liceo",
+   "radicale": "高 — 高 (alto) · 校 — 木 (albero)",
+   "tratti": "高 10 · 校 10",
+   "altri_esempi": "小学校 (しょうがっこう) scuola elementare — 中学校 (ちゅうがっこう) scuola media — 高い (たかい) alto, caro",
+   "jlpt": "N4",
+   "trucco": "高 (alto) + 校 (scuola): la scuola alta, quella dopo le medie. E si legge こうこう, due volte lo stesso suono.",
+   "simili": "学校 (がっこう, scuola): 高校 è solo il liceo; 学校 è la scuola in generale."
+  },
+  {
+   "id": "elia-kanji-原因-げんいん",
+   "kanji": "原因",
+   "lettura": "げんいん",
+   "romaji": "gen'in",
+   "significato": "causa, motivo",
+   "esempio": "原因を調べる (げんいんをしらべる) indagare la causa — 事故の原因 (じこのげんいん) la causa dell'incidente",
+   "nota": "È la causa di qualcosa, spesso un problema, non il motivo di una scelta",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "原 — gen, origine + 因 — in, causa → origine e causa: il perché di un problema",
+   "radicale": "原 — 厂 (pendio) · 因 — 囗 (recinto)",
+   "tratti": "原 10 · 因 6",
+   "altri_esempi": "理由 (りゆう) motivo, ragione — 原因不明 (げんいんふめい) causa sconosciuta — 原料 (げんりょう) materia prima",
+   "jlpt": "N3",
+   "trucco": "原 (origine) + 因 (causa): due kanji che dicono quasi la stessa cosa — la causa è origine del problema.",
+   "simili": "理由 (りゆう, motivo): 理由 è il motivo di una scelta o di un'azione; 原因 è la causa di un fatto, spesso negativo."
+  },
+  {
+   "id": "elia-kanji-きっと-きっと",
+   "kanji": "きっと",
+   "lettura": "きっと",
+   "romaji": "kitto",
+   "significato": "sicuramente, di certo",
+   "esempio": "きっと大丈夫 (きっとだいじょうぶ) andrà sicuramente bene — きっと来る (きっときる) verrà di certo",
+   "nota": "È una convinzione forte di chi parla, non una regola: per 'senza eccezione' si usa 必ず",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "きっと (きっと) di certo — 必ず (かならず) senza fallo — たぶん (たぶん) probabilmente",
+   "jlpt": "N4",
+   "trucco": "Il piccolo っ nel mezzo dà la spinta: kit-to, detto con decisione — sono convinto.",
+   "simili": "必ず (かならず, senza fallo): きっと è la tua convinzione, 必ず è una regola senza eccezioni."
+  },
+  {
+   "id": "elia-kanji-残穢-ざんえ",
+   "kanji": "残穢",
+   "lettura": "ざんえ",
+   "romaji": "zan'e",
+   "significato": "residuo impuro; maledizione che resta in un luogo",
+   "esempio": "残穢 (ざんえ) titolo del romanzo e film horror — 穢れ (けがれ) impurità",
+   "nota": "Titolo del famoso romanzo e film horror giapponese del 2016: il residuo di una maledizione che resta in una casa",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "残 — zan, restare + 穢 — e, impuro → impurità che resta: la maledizione che rimane in un luogo",
+   "radicale": "残 — 歹 (ossa) · 穢 — 禾 (grano)",
+   "tratti": "残 10 · 穢 18",
+   "altri_esempi": "残る (のこる) restare, rimanere — 残り (のこり) il resto — 穢れ (けがれ) impurità",
+   "jlpt": "",
+   "trucco": "残 (restare) + 穢 (impuro): ciò che resta di impuro in una casa — il cuore del film 残穢.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-必ず-かならず",
+   "kanji": "必ず",
+   "lettura": "かならず",
+   "romaji": "kanarazu",
+   "significato": "senza fallo, sicuramente",
+   "esempio": "必ず来てください (かならずきてください) vieni senza fallo — 必ず勝つ (かならずかつ) vincere di sicuro",
+   "nota": "È un obbligo o una certezza senza eccezioni; きっと è solo una convinzione",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "心 — cuore",
+   "tratti": "5",
+   "altri_esempi": "必要 (ひつよう) necessario — 必死 (ひっし) disperato, a tutti i costi — 必ずしも (かならずしも) non necessariamente",
+   "jlpt": "N4",
+   "trucco": "必 è 心 (cuore) trafitto da un tratto: il cuore trafitto non può scappare — senza fallo.",
+   "simili": "きっと (di certo): 必ず è la regola senza eccezioni, きっと è la convinzione di chi parla."
+  },
+  {
+   "id": "elia-kanji-他-ほか",
+   "kanji": "他",
+   "lettura": "ほか",
+   "romaji": "hoka",
+   "significato": "altro; oltre a (〜のほか)",
+   "esempio": "他の人 (ほかのひと) un'altra persona — そのほか (そのほか) oltre a questo",
+   "nota": "〜のほか significa oltre a, a parte; 他の significa altro",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "5",
+   "altri_esempi": "他に (ほかに) in più, altro — 外国 (がいこく) estero — その他 (そのた) e altri, eccetera",
+   "jlpt": "N4",
+   "trucco": "亻 (persona) + 也: l'altra persona — 他 è chi sta dall'altra parte.",
+   "simili": "外 (そと, fuori): 外 si legge anche ほか in qualche parola, ma per 'altro' si scrive 他."
+  },
+  {
+   "id": "elia-kanji-仕事-しごと",
+   "kanji": "仕事",
+   "lettura": "しごと",
+   "romaji": "shigoto",
+   "significato": "lavoro",
+   "esempio": "仕事が忙しい (しごとがいそがしい) il lavoro è impegnativo — 仕事を探す (しごとをさがす) cercare lavoro",
+   "nota": "È il lavoro come impiego; 働く (はたらく) è il verbo lavorare",
+   "lezione": "extra",
+   "categorie": [
+    "persone"
+   ],
+   "composizione": "仕 — shi, servire + 事 — goto, cosa → servire le cose da fare: il lavoro",
+   "radicale": "仕 — 人 (persona) · 事 — 亅 (gancio)",
+   "tratti": "仕 5 · 事 8",
+   "altri_esempi": "仕事場 (しごとば) posto di lavoro — 会社員 (かいしゃいん) impiegato — 働く (はたらく) lavorare",
+   "jlpt": "N5",
+   "trucco": "仕 (servire) + 事 (cosa): il lavoro è servire le cose da fare. E 事 si legge ごと, con la voce che si sporca (rendaku).",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-海外-かいがい",
+   "kanji": "海外",
+   "lettura": "かいがい",
+   "romaji": "kaigai",
+   "significato": "estero, oltremare",
+   "esempio": "海外旅行 (かいがいりょこう) viaggio all'estero — 海外に住む (かいがいにすむ) vivere all'estero",
+   "nota": "Letteralmente 'oltre il mare': per un'isola come il Giappone, l'estero è oltre il mare",
+   "lezione": "extra",
+   "categorie": [
+    "luoghi"
+   ],
+   "composizione": "海 — kai, mare + 外 — gai, fuori → fuori dal mare: l'estero",
+   "radicale": "海 — 水 (acqua) · 外 — 夕 (sera)",
+   "tratti": "海 9 · 外 5",
+   "altri_esempi": "外国 (がいこく) paese straniero — 海 (うみ) mare — 外 (そと) fuori",
+   "jlpt": "N4",
+   "trucco": "海 (mare) + 外 (fuori): per il Giappone, l'estero è letteralmente oltre il mare.",
+   "simili": "外国 (がいこく, paese straniero): 海外 è l'estero in generale, 外国 è un paese straniero specifico."
+  },
+  {
+   "id": "elia-kanji-大事-だいじ",
+   "kanji": "大事",
+   "lettura": "だいじ",
+   "romaji": "daiji",
+   "significato": "importante, prezioso",
+   "esempio": "大事なもの (だいじなもの) una cosa importante — 体を大事に (からだをだいじに) abbi cura di te",
+   "nota": "〜を大事にする significa avere cura di, tenere a; vicino a 大切 (たいせつ), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "大 — dai, grande + 事 — ji, cosa → grande cosa: ciò che conta",
+   "radicale": "大 — 大 (grande) · 事 — 亅 (gancio)",
+   "tratti": "大 3 · 事 8",
+   "altri_esempi": "大事にする (だいじにする) avere cura di — 大切 (たいせつ) prezioso — 大丈夫 (だいじょうぶ) va bene, ok",
+   "jlpt": "N3",
+   "trucco": "大 (grande) + 事 (cosa): una grande cosa è una cosa importante.",
+   "simili": "大切 (たいせつ, prezioso): quasi sinonimi; 大切 suona più affettivo, per persone e ricordi, 大事 più pratico, per le cose che contano."
+  },
+  {
+   "id": "elia-kanji-持って-もって",
+   "kanji": "持って",
+   "lettura": "もって",
+   "romaji": "motte",
+   "significato": "forma in -te di 持つ (tenere in mano, portare)",
+   "esempio": "持って行く (もっていく) portare via — 持って来る (もってくる) portare qui",
+   "nota": "持って行く è portare andando, 持って来る è portare venendo: la direzione cambia tutto",
+   "lezione": "extra",
+   "categorie": [
+    "verbi"
+   ],
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "9",
+   "altri_esempi": "持つ (もつ) tenere, avere — お金を持つ (おかねをもつ) avere soldi — 持ち物 (もちもの) effetti personali",
+   "jlpt": "N4",
+   "trucco": "扌 (mano) + 寺 (tempio): la mano che tiene qualcosa. 持つ → 持って, come やる → やって.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-複雑-ふくざつ",
+   "kanji": "複雑",
+   "lettura": "ふくざつ",
+   "romaji": "fukuzatsu",
+   "significato": "complicato, complesso",
+   "esempio": "複雑な問題 (ふくざつなもんだい) un problema complicato — 話が複雑 (はなしがふくざつ) la storia è complicata",
+   "nota": "È un aggettivo in -na: 複雑な + nome",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "複 — fuku, doppio + 雑 — zatsu, misto → doppio e misto: complicato",
+   "radicale": "複 — 衣 (vestito) · 雑 — 隹 (uccello)",
+   "tratti": "複 14 · 雑 14",
+   "altri_esempi": "雑誌 (ざっし) rivista — 簡単 (かんたん) semplice — 複数 (ふくすう) plurale, più di uno",
+   "jlpt": "N3",
+   "trucco": "複 (doppio) + 雑 (misto): quando le cose si raddoppiano e si mescolano, diventa complicato. Il contrario è 簡単 (semplice).",
+   "simili": "簡単 (かんたん, semplice): il contrario perfetto di 複雑, semplice contro complicato."
+  },
+  {
+   "id": "elia-kanji-きつい-きつい",
+   "kanji": "きつい",
+   "lettura": "きつい",
+   "romaji": "kitsui",
+   "significato": "duro, faticoso; stretto (vestiti)",
+   "esempio": "仕事がきつい (しごとがきつい) il lavoro è duro — 靴がきつい (くつがきつい) le scarpe sono strette",
+   "nota": "Due sensi: faticoso (lavoro, salita) e stretto (vestiti, scarpe). Vicino a つらい (doloroso), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "きつい坂 (きついさか) salita dura — きつく (きつく) strettamente, severamente — つらい (つらい) doloroso",
+   "jlpt": "",
+   "trucco": "Pensa a una scarpa stretta: ki-tsu-i, ti stringe il piede — e una giornata dura ti stringe allo stesso modo.",
+   "simili": "つらい (doloroso, penoso): きつい è la fatica fisica o lo stretto; つらい è il dolore, anche emotivo."
+  },
+  {
+   "id": "elia-kanji-何も-なにも",
+   "kanji": "何も",
+   "lettura": "なにも",
+   "romaji": "nanimo",
+   "significato": "niente, nulla (sempre con negazione)",
+   "esempio": "何もない (なにもない) non c'è niente — 何も食べない (なにもたべない) non mangio niente",
+   "nota": "Va sempre con il verbo negativo: 何も〜ない significa non... niente",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "7",
+   "altri_esempi": "何か (なにか) qualcosa — 誰も (だれも) nessuno — 何でも (なんでも) qualsiasi cosa",
+   "jlpt": "N5",
+   "trucco": "何 (che cosa) + も: anche che cosa... e poi la negazione cancella tutto: niente.",
+   "simili": "何か (なにか, qualcosa): 何か è 'qualcosa' in frase positiva, 何も〜ない è 'niente' in frase negativa."
+  },
+  {
+   "id": "elia-kanji-柔らかい-やわらかい",
+   "kanji": "柔らかい",
+   "lettura": "やわらかい",
+   "romaji": "yawarakai",
+   "significato": "morbido, soffice",
+   "esempio": "柔らかいパン (やわらかいパン) pane morbido — 柔らかい布 (やわらかいぬの) stoffa morbida",
+   "nota": "Il contrario è 硬い (かたい, duro), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "9",
+   "altri_esempi": "柔道 (じゅうどう) judo — 柔らかく (やわらかく) morbidamente — 硬い (かたい) duro",
+   "jlpt": "N3",
+   "trucco": "柔 contiene 木 (albero), ma è l'albero che si piega senza spezzarsi: morbido e flessibile, come nel judo, la via della morbidezza.",
+   "simili": "硬い (かたい, duro): coppia di opposti, 柔らかい morbido e 硬い duro."
+  },
+  {
+   "id": "elia-kanji-違う-ちがう",
+   "kanji": "違う",
+   "lettura": "ちがう",
+   "romaji": "chigau",
+   "significato": "essere diverso; essere sbagliato",
+   "esempio": "答えが違う (こたえがちがう) la risposta è sbagliata — 意見が違う (いけんがちがう) le opinioni sono diverse",
+   "nota": "Detto da solo, 違う！ significa no, non è così! Il contrario è 同じ (おなじ), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "verbi"
+   ],
+   "composizione": "",
+   "radicale": "辶 — camminare",
+   "tratti": "13",
+   "altri_esempi": "違い (ちがい) differenza — 間違い (まちがい) errore — 同じ (おなじ) stesso",
+   "jlpt": "N5",
+   "trucco": "辶 (camminare) + 韋: camminare in un'altra direzione — diverso, e quindi sbagliato.",
+   "simili": "同じ (おなじ, stesso): coppia di opposti, 違う diverso e sbagliato, 同じ uguale."
+  },
+  {
+   "id": "elia-kanji-商品-しょうひん",
+   "kanji": "商品",
+   "lettura": "しょうひん",
+   "romaji": "shouhin",
+   "significato": "prodotto, merce",
+   "esempio": "商品を買う (しょうひんをかう) comprare un prodotto — 新商品 (しんしょうひん) nuovo prodotto",
+   "nota": "È la merce in vendita in un negozio; 店 (みせ) è il negozio",
+   "lezione": "extra",
+   "categorie": [
+    "oggetti"
+   ],
+   "composizione": "商 — shou, commercio + 品 — hin, articolo → articolo di commercio: il prodotto",
+   "radicale": "商 — 口 (bocca) · 品 — 口 (bocca)",
+   "tratti": "商 11 · 品 9",
+   "altri_esempi": "商店 (しょうてん) negozio — 品物 (しなもの) merce, articolo — 買い物 (かいもの) spesa",
+   "jlpt": "N4",
+   "trucco": "商 (commercio) + 品 (articolo): articolo del commercio. 品 sono tre bocche, 口口口: tanti articoli da vendere.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-おすすめ-おすすめ",
+   "kanji": "おすすめ",
+   "lettura": "おすすめ",
+   "romaji": "osusume",
+   "significato": "raccomandazione, consigliato",
+   "esempio": "おすすめです (おすすめです) te lo consiglio — おすすめの店 (おすすめのみせ) il negozio che consiglio",
+   "nota": "おすすめです è la frase pronta per consigliare qualcosa a qualcuno",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "勧める (すすめる) consigliare — おすすめメニュー (おすすめメニュー) piatto consigliato — 人気 (にんき) popolare",
+   "jlpt": "N4",
+   "trucco": "Viene da 勧める (consigliare) con il gentile お davanti: il mio consiglio per te.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-だけ-だけ",
+   "kanji": "だけ",
+   "lettura": "だけ",
+   "romaji": "dake",
+   "significato": "soltanto, solo",
+   "esempio": "これだけ (これだけ) solo questo — 一つだけ (ひとつだけ) uno soltanto",
+   "nota": "Va dopo la parola che limita; con できる fa できるだけ (il più possibile), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "できるだけ (できるだけ) il più possibile — それだけ (それだけ) solo quello, tutto qui — だけど (だけど) però, ma",
+   "jlpt": "N5",
+   "trucco": "だけ chiude la porta a tutto il resto: solo questo, nient'altro.",
+   "simili": "しか〜ない (solo, con negazione): だけ è neutro, solo questo; しか〜ない suona come 'nient'altro che', con un poco di rimpianto."
+  },
+  {
+   "id": "elia-kanji-苦手-にがて",
+   "kanji": "苦手",
+   "lettura": "にがて",
+   "romaji": "nigate",
+   "significato": "debole in qualcosa; non sopportare",
+   "esempio": "数学が苦手です (すうがくがにがてです) sono debole in matematica — 虫が苦手 (むしがにがて) non sopporto gli insetti",
+   "nota": "Si costruisce con が, come 得意: 〜が苦手. È il suo contrario",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "苦 — niga, amaro + 手 — te, mano → mano amara: ciò che non ti riesce",
+   "radicale": "苦 — 艸 (erba) · 手 — 手 (mano)",
+   "tratti": "苦 8 · 手 4",
+   "altri_esempi": "苦い (にがい) amaro — 苦手な人 (にがてなひと) persona che non sopporti — 得意 (とくい) punto di forza",
+   "jlpt": "N3",
+   "trucco": "苦 (amaro) + 手 (mano): la mano amara, quella che non sa fare la cosa — il tuo punto debole.",
+   "simili": "得意 (とくい, bravo in qualcosa): 苦手 è il punto debole, 得意 il punto di forza — coppia da imparare insieme."
+  },
+  {
+   "id": "elia-kanji-ずっと-ずっと",
+   "kanji": "ずっと",
+   "lettura": "ずっと",
+   "romaji": "zutto",
+   "significato": "per tutto il tempo; molto più",
+   "esempio": "ずっと待っていた (ずっとまっていた) ho aspettato tutto il tempo — ずっと前 (ずっとまえ) molto tempo fa",
+   "nota": "Con i comparativi significa molto più: ずっと大きい è molto più grande",
+   "lezione": "extra",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ずっと前 (ずっとまえ) molto tempo fa — ずっと大きい (ずっとおおきい) molto più grande — ずっと一緒 (ずっといっしょ) sempre insieme",
+   "jlpt": "N4",
+   "trucco": "Il suono lungo zut-to dura nel tempo, come il significato: per tutto il tempo, senza interruzione.",
+   "simili": "やっと (finalmente): suonano simili, ma ずっと è la durata e やっと è il traguardo dopo l'attesa."
+  },
+  {
+   "id": "elia-kanji-やっと-やっと",
+   "kanji": "やっと",
+   "lettura": "やっと",
+   "romaji": "yatto",
+   "significato": "finalmente",
+   "esempio": "やっと終わった (やっとおわった) finalmente è finito — やっと着いた (やっとついた) finalmente siamo arrivati",
+   "nota": "È il finalmente dopo una lunga attesa o fatica, con sollievo",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "やっと (やっと) finalmente — ついに (ついに) alla fine, infine — ずっと (ずっと) per tutto il tempo",
+   "jlpt": "N4",
+   "trucco": "Yat-to: il sospiro di sollievo quando ce la fai dopo tanta fatica.",
+   "simili": "ずっと (per tutto il tempo): やっと è il traguardo, ずっと è la durata dell'attesa."
+  },
+  {
+   "id": "elia-kanji-ぜひ-ぜひ",
+   "kanji": "ぜひ",
+   "lettura": "ぜひ",
+   "romaji": "zehi",
+   "significato": "assolutamente, mi raccomando",
+   "esempio": "ぜひ来てください (ぜひきてください) vieni assolutamente — ぜひ食べてみて (ぜひたべてみて) provalo assolutamente",
+   "nota": "Rinforza un invito o una richiesta: mi raccomando, fallo",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ぜひとも (ぜひとも) assolutamente, a tutti i costi — どうぞ (どうぞ) prego, accomodati — 必ず (かならず) senza fallo",
+   "jlpt": "N4",
+   "trucco": "Si scrive 是非 (giusto e sbagliato): a ogni costo, giusto o sbagliato — assolutamente.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-できるだけ-できるだけ",
+   "kanji": "できるだけ",
+   "lettura": "できるだけ",
+   "romaji": "dekiru dake",
+   "significato": "il più possibile",
+   "esempio": "できるだけ早く (できるだけはやく) il prima possibile — できるだけ頑張る (できるだけがんばる) impegnarsi il più possibile",
+   "nota": "È できる (potere) + だけ (solo): solo quanto si può, cioè il più possibile",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "できる (できる) potere, riuscire — だけ (だけ) soltanto — できるだけ早く (できるだけはやく) il prima possibile",
+   "jlpt": "N4",
+   "trucco": "できる (riesco) + だけ (solo): solo quanto riesco, cioè il massimo possibile.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-大切-たいせつ",
+   "kanji": "大切",
+   "lettura": "たいせつ",
+   "romaji": "taisetsu",
+   "significato": "prezioso, importante",
+   "esempio": "大切な人 (たいせつなひと) una persona cara — 大切にする (たいせつにする) avere a cuore",
+   "nota": "Vicino a 大事 (だいじ): 大切 è più affettivo, per persone e ricordi",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "大 — tai, grande + 切 — setsu, intenso → grande intensità: prezioso",
+   "radicale": "大 — 大 (grande) · 切 — 刀 (coltello)",
+   "tratti": "大 3 · 切 4",
+   "altri_esempi": "大切にする (たいせつにする) avere a cuore — 切る (きる) tagliare — 大事 (だいじ) importante",
+   "jlpt": "N4",
+   "trucco": "大切 è la coppia affettiva di 大事: stessa 大, ma 切 (tagliare) — ciò che ti taglia il cuore se lo perdi.",
+   "simili": "大事 (だいじ, importante): quasi sinonimi; 大切 è più affettivo, per persone e ricordi, 大事 più pratico, per le cose che contano."
+  },
+  {
+   "id": "elia-kanji-硬い-かたい",
+   "kanji": "硬い",
+   "lettura": "かたい",
+   "romaji": "katai",
+   "significato": "duro, rigido",
+   "esempio": "硬いパン (かたいパン) pane duro — 頭が硬い (あたまがかたい) testa dura, rigido",
+   "nota": "Il contrario è 柔らかい (やわらかい, morbido), anche lui in questa lista",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "石 — pietra",
+   "tratti": "12",
+   "altri_esempi": "硬貨 (こうか) moneta — 硬い表情 (かたいひょうじょう) espressione rigida — 柔らかい (やわらかい) morbido",
+   "jlpt": "N3",
+   "trucco": "石 (pietra) + 更: duro come la pietra. Se c'è la pietra nel kanji, è duro.",
+   "simili": "固い (かたい, solido): stessa lettura かたい; 硬い è la durezza al tatto, 固い è la solidità, anche di una promessa. Il contrario è 柔らかい (やわらかい, morbido)."
+  },
+  {
+   "id": "elia-kanji-同じ-おなじ",
+   "kanji": "同じ",
+   "lettura": "おなじ",
+   "romaji": "onaji",
+   "significato": "stesso, uguale",
+   "esempio": "同じ本 (おなじほん) lo stesso libro — 私も同じです (わたしもおなじです) anch'io, lo stesso",
+   "nota": "Davanti a un nome va senza な: 同じ本, non 同じな本. Il contrario è 違う (ちがう)",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "6",
+   "altri_esempi": "同じく (おなじく) allo stesso modo — 同時 (どうじ) allo stesso tempo — 違う (ちがう) diverso",
+   "jlpt": "N5",
+   "trucco": "同 è una bocca (口) sotto lo stesso tetto: due persone che dicono la stessa cosa sotto lo stesso tetto.",
+   "simili": "違う (ちがう, diverso): coppia di opposti, 同じ uguale e 違う diverso o sbagliato."
+  },
+  {
+   "id": "elia-kanji-つらい-つらい",
+   "kanji": "つらい",
+   "lettura": "つらい",
+   "romaji": "tsurai",
+   "significato": "doloroso, penoso",
+   "esempio": "つらい仕事 (つらいしごと) un lavoro penoso — 別れはつらい (わかれはつらい) l'addio è doloroso",
+   "nota": "È il dolore fisico o emotivo; きつい è più la fatica o lo stretto",
+   "lezione": "extra",
+   "categorie": [
+    "espressioni"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "つらくて (つらくて) con dolore — 辛い (からい) piccante — きつい (きつい) duro, stretto",
+   "jlpt": "N3",
+   "trucco": "Si scrive 辛い, lo stesso kanji di からい (piccante): il dolore brucia come il peperoncino.",
+   "simili": "きつい (duro, faticoso): つらい è il dolore, anche emotivo, きつい è la fatica o lo stretto. Attenzione anche a 辛い (からい, piccante): stesso kanji, lettura diversa."
+  },
+  {
+   "id": "elia-kanji-このごろ-このごろ",
+   "kanji": "このごろ",
+   "lettura": "このごろ",
+   "romaji": "konogoro",
+   "significato": "ultimamente",
+   "esempio": "このごろ忙しい (このごろいそがしい) ultimamente sono impegnato — このごろ寒い (このごろさむい) ultimamente fa freddo",
+   "nota": "Quasi sinonimo di 最近 (さいきん), anche lui in questa lista: 最近 è più comune",
+   "lezione": "extra",
+   "categorie": [
+    "tempo"
+   ],
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "最近 (さいきん) ultimamente — ごろ (ごろ) circa, per le ore — この間 (このあいだ) l'altro giorno",
+   "jlpt": "N4",
+   "trucco": "この (questo) + ごろ (periodo circa): in questo periodo, ultimamente.",
+   "simili": "最近 (さいきん, ultimamente): quasi sinonimi; 最近 è più usato e copre anche un passato un poco più lontano."
   }
  ]
 }
