@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-12",
  "cards": [
   {
@@ -2168,6 +2168,26 @@
    "jlpt": "N4",
    "trucco": "この (questo) + ごろ (periodo circa): in questo periodo, ultimamente.",
    "simili": "最近 (さいきん, ultimamente): quasi sinonimi; 最近 è più usato e copre anche un passato un poco più lontano."
+  },
+  {
+   "id": "elia-kanji-都市-とし",
+   "kanji": "都市",
+   "lettura": "とし",
+   "romaji": "toshi",
+   "significato": "città",
+   "esempio": "大きな都市 (おおきな とし) una grande città — 東京は大きな都市です (とうきょうは おおきな としです) Tokyo è una grande città",
+   "nota": "Città in generale; per una città specifica si usa il nome. 都 è anche in 東京 (とうきょう) e 京都 (きょうと)",
+   "lezione": "extra",
+   "categorie": [
+    "luoghi"
+   ],
+   "composizione": "都 — to, capitale + 市 — shi, città → 'città capitale', la città",
+   "radicale": "都 — 邑 (città) · 市 — 巾 (tessuto)",
+   "tratti": "都 11 · 市 5",
+   "altri_esempi": "東京都 (とうきょうと) la metropoli di Tokyo — 京都 (きょうと) Kyoto — 市内 (しない) centro città",
+   "jlpt": "N3",
+   "trucco": "都 (capitale) + 市 (città): la città con la capitale dentro, la grande città. 東京 e 京都 contengono entrambe 都.",
+   "simili": ""
   }
  ]
 }
