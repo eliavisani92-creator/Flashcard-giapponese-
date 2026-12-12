@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "updated": "2026-12-12",
  "cards": [
   {
@@ -772,7 +772,7 @@
    "romaji": "chichi / otousan",
    "significato": "padre",
    "esempio": "父 (ちち) — お父さん (おとうさん)",
-   "nota": "ちち per la mia famiglia, お父さん per quella altrui",
+   "nota": "ちち per parlare del mio con altri; お父さん per il padre degli altri e per chiamarlo",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -784,7 +784,7 @@
    "altri_esempi": "お父さん (おとうさん) papà — 父親 (ちちおや) padre — 父母 (ふぼ) genitori",
    "jlpt": "N5",
    "trucco": "Un uomo con un bastone in mano (il tratto verticale): il padre con il suo bastone da lavoro.",
-   "simili": ""
+   "simili": "お父さん (おとうさん, padre degli altri/papà): 父 da solo è mio padre detto in modo umile, con お〜さん diventa rispettoso."
   },
   {
    "id": "elia-kanji-母-はは / おかあさん",
@@ -793,7 +793,7 @@
    "romaji": "haha / okaasan",
    "significato": "madre",
    "esempio": "母 (はは) — お母さん (おかあさん)",
-   "nota": "はは per la mia famiglia, お母さん per quella altrui",
+   "nota": "はは per parlare della mia con altri; お母さん per la madre degli altri e per chiamarla",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -814,7 +814,7 @@
    "romaji": "ani / oniisan",
    "significato": "fratello maggiore",
    "esempio": "兄 (あに) — お兄さん (おにいさん)",
-   "nota": "あに per la mia famiglia, お兄さん per quella altrui",
+   "nota": "あに per parlare del mio con altri; お兄さん per il fratello maggiore degli altri e per chiamarlo",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -835,7 +835,7 @@
    "romaji": "ane / oneesan",
    "significato": "sorella maggiore",
    "esempio": "姉 (あね) — お姉さん (おねえさん)",
-   "nota": "",
+   "nota": "あね per parlare della mia con altri; お姉さん per la sorella maggiore degli altri e per chiamarla",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -856,7 +856,7 @@
    "romaji": "otouto",
    "significato": "fratello minore",
    "esempio": "弟 (おとうと)",
-   "nota": "",
+   "nota": "おとうと per il mio; per quello degli altri si aggiunge さん: 弟さん",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -877,7 +877,7 @@
    "romaji": "imouto",
    "significato": "sorella minore",
    "esempio": "妹 (いもうと)",
-   "nota": "",
+   "nota": "いもうと per la mia; per quella degli altri si aggiunge さん: 妹さん",
    "lezione": "lezione-6",
    "categorie": [
     "persone"
@@ -3808,6 +3808,1413 @@
    "jlpt": "N3",
    "trucco": "末 è la cima dell'albero, la fine: fine dell'anno, fine della settimana, fine del mese. Un kanji, tre fini.",
    "simili": "週末 (しゅうまつ, weekend): 末 chiude settimana, mese e anno allo stesso modo."
+  },
+  {
+   "id": "elia-kanji-頭-あたま",
+   "kanji": "頭",
+   "lettura": "あたま",
+   "romaji": "atama",
+   "significato": "testa",
+   "esempio": "頭が痛い (あたまがいたい) mi fa male la testa — 頭がいい (あたまがいい) essere intelligente",
+   "nota": "頭がいい letteralmente \"la testa è buona\" = intelligente; 頭が痛い = mal di testa",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "頁 — testa",
+   "tratti": "16",
+   "altri_esempi": "頭痛 (ずつう) mal di testa — 先頭 (せんとう) testa, primo posto — 頭上 (ずじょう) sopra la testa",
+   "jlpt": "N5",
+   "trucco": "頁 è il radicale della testa e del viso: lo ritrovi in 顔 (viso), 額 (fronte), 頬 (guancia).",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-顔-かお",
+   "kanji": "顔",
+   "lettura": "かお",
+   "romaji": "kao",
+   "significato": "viso, faccia",
+   "esempio": "顔を洗う (かおをあらう) lavarsi la faccia — 笑顔 (えがお) viso sorridente",
+   "nota": "La faccia intera; per le parti singole ci sono 目・耳・鼻・口",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "頁 — testa",
+   "tratti": "18",
+   "altri_esempi": "笑顔 (えがお) sorriso, viso sorridente — 顔色 (かおいろ) colorito del viso — 顔見知り (かおみしり) faccia conosciuta",
+   "jlpt": "N4",
+   "trucco": "頁 (testa) a destra: il viso è la parte della testa che si mostra agli altri.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-目-め",
+   "kanji": "目",
+   "lettura": "め",
+   "romaji": "me",
+   "significato": "occhio",
+   "esempio": "目が悪い (めがわるい) vedere male, avere la vista debole — 目を開ける (めをあける) aprire gli occhi",
+   "nota": "目が悪い = vista debole; 目がいい = vista buona",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "目 — occhio",
+   "tratti": "5",
+   "altri_esempi": "目薬 (めぐすり) collirio — 目的 (もくてき) scopo, obiettivo — 目立つ (めだつ) dare nell'occhio",
+   "jlpt": "N5",
+   "trucco": "Un rettangolo con due tratti dentro: l'occhio con pupilla e ciglia.",
+   "simili": "日 (ひ, sole/giorno): 目 ha due tratti orizzontali dentro, 日 ne ha uno solo — l'occhio ha pupilla e ciglia, il sole un solo centro."
+  },
+  {
+   "id": "elia-kanji-耳-みみ",
+   "kanji": "耳",
+   "lettura": "みみ",
+   "romaji": "mimi",
+   "significato": "orecchio",
+   "esempio": "耳が痛い (みみがいたい) mi fa male l'orecchio — 耳が聞こえない (みみがきこえない) non sentire bene",
+   "nota": "耳が遠い (みみがとおい) = essere duro d'orecchio",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "耳 — orecchio",
+   "tratti": "6",
+   "altri_esempi": "耳鼻科 (じびか) otorino — 耳元 (みみもと) vicino all'orecchio — 耳栓 (みみせん) tappi per le orecchie",
+   "jlpt": "N5",
+   "trucco": "Tre linee orizzontali chiuse in un riquadro: i padiglioni e le pieghe dell'orecchio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-鼻-はな",
+   "kanji": "鼻",
+   "lettura": "はな",
+   "romaji": "hana",
+   "significato": "naso",
+   "esempio": "鼻が高い (はながたかい) avere il naso alto (anche: essere orgoglioso) — 鼻水 (はなみず) muco, naso che cola",
+   "nota": "鼻水 = naso che cola; 花 (はな, fiore) si legge uguale: attento al contesto",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "鼻 — naso",
+   "tratti": "14",
+   "altri_esempi": "鼻血 (はなぢ) sangue dal naso — 鼻歌 (はなうた) canticchiare a bocca chiusa — 鼻声 (はなごえ) voce nasale",
+   "jlpt": "N4",
+   "trucco": "Un kanji alto e complesso per una parte piccola: il naso spunta in mezzo alla faccia e si fa notare.",
+   "simili": "花 (はな, fiore): stessa lettura はな — il naso sente il profumo del fiore."
+  },
+  {
+   "id": "elia-kanji-口-くち",
+   "kanji": "口",
+   "lettura": "くち",
+   "romaji": "kuchi",
+   "significato": "bocca",
+   "esempio": "口を開ける (くちをあける) aprire la bocca — 口が重い (くちがおもい) parlare poco",
+   "nota": "口 è anche contatore per bocche e conti: 人口 (じんこう) popolazione",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "3",
+   "altri_esempi": "人口 (じんこう) popolazione — 入口 (いりぐち) ingresso — 出口 (でぐち) uscita",
+   "jlpt": "N5",
+   "trucco": "Un quadrato aperto: la bocca spalancata. Tre tratti e hai detto tutto.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-歯-は",
+   "kanji": "歯",
+   "lettura": "は",
+   "romaji": "ha",
+   "significato": "dente",
+   "esempio": "歯を磨く (はをみがく) lavarsi i denti — 歯が痛い (はがいたい) mal di denti",
+   "nota": "歯医者 (はいしゃ) = dentista, parola utilissima",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "歯 — dente",
+   "tratti": "12",
+   "altri_esempi": "歯医者 (はいしゃ) dentista — 歯ブラシ (はブラシ) spazzolino — 歯磨き粉 (はみがきこ) dentifricio",
+   "jlpt": "N4",
+   "trucco": "Sopra 止 (fermarsi) e sotto una griglia di denti: la bocca piena di denti allineati.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-舌-した",
+   "kanji": "舌",
+   "lettura": "した",
+   "romaji": "shita",
+   "significato": "lingua",
+   "esempio": "舌を出す (したをだす) tirare fuori la lingua — 猫舌 (ねこじた) lingua sensibile al caldo",
+   "nota": "猫舌 (ねこじた, \"lingua da gatto\") = non sopportare cibi e bevande bollenti",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "舌 — lingua",
+   "tratti": "6",
+   "altri_esempi": "舌打ち (したうち) schiocco della lingua — 毒舌 (どくぜつ) lingua velenosa, sarcasmo — 舌先 (したさき) punta della lingua",
+   "jlpt": "N3",
+   "trucco": "千 (mille) sopra 口 (bocca): la lingua in bocca fa mille cose, assaggia e parla.",
+   "simili": "下 (した, sotto): stessa lettura した — la lingua sta sotto i denti."
+  },
+  {
+   "id": "elia-kanji-髪-かみ",
+   "kanji": "髪",
+   "lettura": "かみ",
+   "romaji": "kami",
+   "significato": "capelli",
+   "esempio": "髪を切る (かみをきる) tagliarsi i capelli — 髪が長い (かみがながい) avere i capelli lunghi",
+   "nota": "Spesso 髪の毛 (かみのけ) per i capelli in generale",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "髟 — capelli",
+   "tratti": "14",
+   "altri_esempi": "髪の毛 (かみのけ) capelli — 白髪 (しらが) capelli bianchi — 髪型 (かみがた) acconciatura, taglio",
+   "jlpt": "N4",
+   "trucco": "Sopra 髟, il radicale dei capelli lunghi: una cascata di capelli sul capo.",
+   "simili": "紙 (かみ, carta) e 神 (かみ, dio): stessa lettura かみ, tre kanji diversi."
+  },
+  {
+   "id": "elia-kanji-首-くび",
+   "kanji": "首",
+   "lettura": "くび",
+   "romaji": "kubi",
+   "significato": "collo",
+   "esempio": "首が痛い (くびがいたい) mi fa male il collo — 首を振る (くびをふる) scuotere la testa (dire no)",
+   "nota": "首 è anche \"capo\" nei composti: 首相 (しゅしょう) primo ministro",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "首 — collo",
+   "tratti": "9",
+   "altri_esempi": "首相 (しゅしょう) primo ministro — 首都 (しゅと) capitale — 手首 (てくび) polso",
+   "jlpt": "N4",
+   "trucco": "Sopra il viso con i capelli, sotto il collo: la testa sul collo, tutto in un kanji.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-喉-のど",
+   "kanji": "喉",
+   "lettura": "のど",
+   "romaji": "nodo",
+   "significato": "gola",
+   "esempio": "喉が痛い (のどがいたい) mi fa male la gola — 喉が渇く (のどがかわく) avere sete",
+   "nota": "喉が渇く è il modo normale per dire \"ho sete\"",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "12",
+   "altri_esempi": "喉飴 (のどあめ) caramella per la gola — 喉元 (のどもと) base della gola — 喉仏 (のどぼとけ) pomo d'Adamo",
+   "jlpt": "N3",
+   "trucco": "口 (bocca) a sinistra: la gola è il passaggio dietro la bocca, dove scendono cibo e voce.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-頬-ほほ",
+   "kanji": "頬",
+   "lettura": "ほほ",
+   "romaji": "hoho",
+   "significato": "guancia",
+   "esempio": "頬が赤い (ほほがあかい) avere le guance rosse — 頬を染める (ほほをそめる) arrossire",
+   "nota": "Anche 頬っぺた (ほっぺた) nel parlato, più affettuoso",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "頁 — testa",
+   "tratti": "15",
+   "altri_esempi": "頬骨 (ほおぼね) zigomo — 頬杖 (ほおづえ) guancia appoggiata sulla mano — 頬張る (ほおばる) riempirsi la bocca",
+   "jlpt": "N2",
+   "trucco": "頁 (testa) a destra: la guancia è il lato morbido del viso.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-顎-あご",
+   "kanji": "顎",
+   "lettura": "あご",
+   "romaji": "ago",
+   "significato": "mento, mascella",
+   "esempio": "顎が痛い (あごがいたい) mi fa male la mascella — 顎ひげ (あごひげ) barba sul mento",
+   "nota": "顎 è sia mento sia mascella: il contesto decide",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "頁 — testa",
+   "tratti": "18",
+   "altri_esempi": "顎ひげ (あごひげ) pizzetto, barba sul mento — 二重顎 (にじゅうあご) doppio mento — 顎関節 (がくかんせつ) articolazione della mascella",
+   "jlpt": "N2",
+   "trucco": "頁 (testa) in basso a destra: il mento è la parte più bassa del viso, chiude la testa.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-眉-まゆ",
+   "kanji": "眉",
+   "lettura": "まゆ",
+   "romaji": "mayu",
+   "significato": "sopracciglia",
+   "esempio": "眉をひそめる (まゆをひそめる) aggrottare le sopracciglia — 眉毛 (まゆげ) sopracciglia",
+   "nota": "Nel parlato si dice quasi sempre 眉毛 (まゆげ)",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "目 — occhio",
+   "tratti": "9",
+   "altri_esempi": "眉毛 (まゆげ) sopracciglia — 眉間 (みけん) tra le sopracciglia — 白眉 (はくび) il migliore, eccellenza",
+   "jlpt": "N2",
+   "trucco": "Sopra 目 (occhio) c'è una linea curva: il sopracciglio sopra l'occhio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-額-ひたい",
+   "kanji": "額",
+   "lettura": "ひたい",
+   "romaji": "hitai",
+   "significato": "fronte",
+   "esempio": "額が広い (ひたいがひろい) avere la fronte alta — 額に汗 (ひたいにあせ) sudore sulla fronte",
+   "nota": "額 si legge anche がく: 金額 (きんがく) importo, somma",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Testa e viso",
+   "composizione": "",
+   "radicale": "頁 — testa",
+   "tratti": "18",
+   "altri_esempi": "金額 (きんがく) importo — 額縁 (がくぶち) cornice — 半額 (はんがく) metà prezzo",
+   "jlpt": "N2",
+   "trucco": "頁 (testa) a destra: la fronte è la parte alta e piatta del viso.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-体-からだ",
+   "kanji": "体",
+   "lettura": "からだ",
+   "romaji": "karada",
+   "significato": "corpo",
+   "esempio": "体が丈夫 (からだがじょうぶ) avere un corpo robusto — 体にいい (からだにいい) fare bene alla salute",
+   "nota": "体にいい = fa bene alla salute; 体がだるい = sentirsi stanchi, a pezzi",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "7",
+   "altri_esempi": "体育 (たいいく) educazione fisica — 体重 (たいじゅう) peso corporeo — 体温 (たいおん) temperatura corporea",
+   "jlpt": "N5",
+   "trucco": "人 (persona) + 本 (base, origine): il corpo è la base della persona.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-胸-むね",
+   "kanji": "胸",
+   "lettura": "むね",
+   "romaji": "mune",
+   "significato": "petto",
+   "esempio": "胸が痛い (むねがいたい) mi fa male il petto — 胸がいっぱい (むねがいっぱい) avere il cuore pieno (di emozione)",
+   "nota": "胸 è petto ma anche \"cuore\" in senso emotivo: 胸がドキドキする = il cuore batte forte",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "10",
+   "altri_esempi": "胸元 (むなもと) petto, scollo — 胸騒ぎ (むなさわぎ) presentimento, agitazione — 度胸 (どきょう) coraggio, fegato",
+   "jlpt": "N3",
+   "trucco": "肉 (carne) a sinistra: il petto è la parte carnosa davanti, dove batte il cuore.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-腹-はら",
+   "kanji": "腹",
+   "lettura": "はら",
+   "romaji": "hara",
+   "significato": "pancia, addome",
+   "esempio": "お腹が空いた (おなかがすいた) ho fame — 腹が立つ (はらがたつ) arrabbiarsi",
+   "nota": "Nel parlato pancia è お腹 (おなか); 腹が立つ letteralmente \"la pancia si alza\" = arrabbiarsi",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "13",
+   "altri_esempi": "お腹 (おなか) pancia — 腹筋 (ふっきん) addominali — 腹痛 (ふくつう) mal di pancia",
+   "jlpt": "N4",
+   "trucco": "肉 (carne) a sinistra e dentro un recipiente pieno: la pancia che contiene tutto.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-背中-せなか",
+   "kanji": "背中",
+   "lettura": "せなか",
+   "romaji": "senaka",
+   "significato": "schiena",
+   "esempio": "背中が痛い (せなかがいたい) mi fa male la schiena — 背中を押す (せなかをおす) dare una spinta (anche incoraggiare)",
+   "nota": "背中を押す = spingere la schiena, cioè incoraggiare qualcuno a fare il passo",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "背 — se, schiena + 中 — naka, centro → \"il centro della schiena\", la schiena",
+   "radicale": "背 — 肉 (carne) · 中 — 丨 (tratto verticale)",
+   "tratti": "背 9 · 中 4",
+   "altri_esempi": "背が高い (せがたかい) essere alto — 背広 (せびろ) completo da uomo, giacca — 背景 (はいけい) sfondo",
+   "jlpt": "N4",
+   "trucco": "背 è la parte dietro del corpo, 中 è il centro: la schiena è il centro del retro.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-肩-かた",
+   "kanji": "肩",
+   "lettura": "かた",
+   "romaji": "kata",
+   "significato": "spalla",
+   "esempio": "肩が凝る (かたがこる) avere le spalle rigide, contratte — 肩を組む (かたをくむ) abbracciarsi per le spalle",
+   "nota": "肩こり (かたこり) = spalle contratte, un classico dei lavoratori giapponesi",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "8",
+   "altri_esempi": "肩こり (かたこり) spalle contratte — 肩書き (かたがき) titolo, qualifica — 肩車 (かたぐるま) portare a cavalcioni sulle spalle",
+   "jlpt": "N3",
+   "trucco": "Sopra 户 (porta) e sotto 肉 (carne): le spalle sono la \"porta\" carnosa del tronco.",
+   "simili": "方 (かた, direzione/persona): stessa lettura かた, kanji diverso."
+  },
+  {
+   "id": "elia-kanji-腰-こし",
+   "kanji": "腰",
+   "lettura": "こし",
+   "romaji": "koshi",
+   "significato": "fianchi, vita bassa",
+   "esempio": "腰が痛い (こしがいたい) mi fa male la schiena bassa — 腰を下ろす (こしをおろす) sedersi",
+   "nota": "腰 è la zona lombare: il mal di schiena basso in giapponese è 腰痛 (ようつう)",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "13",
+   "altri_esempi": "腰痛 (ようつう) mal di schiena lombare — 腰掛ける (こしかける) sedersi — 腰抜け (こしぬけ) vigliacco (letteralmente: fianchi molli)",
+   "jlpt": "N3",
+   "trucco": "肉 (carne) a sinistra: i fianchi sono la parte carnosa che sostiene tutto il tronco.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-お尻-おしり",
+   "kanji": "お尻",
+   "lettura": "おしり",
+   "romaji": "oshiri",
+   "significato": "sedere",
+   "esempio": "お尻が痛い (おしりがいたい) mi fa male il sedere — 尻尾 (しっぽ) coda",
+   "nota": "Con お davanti è la forma normale e gentile; 尻 da solo suona più rozzo",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Tronco",
+   "composizione": "",
+   "radicale": "尸 — corpo",
+   "tratti": "5",
+   "altri_esempi": "尻尾 (しっぽ) coda — 尻餅 (しりもち) cadere sul sedere — 目尻 (めじり) angolo esterno dell'occhio",
+   "jlpt": "N3",
+   "trucco": "尸 (corpo) sopra 九: la parte bassa del corpo, quella su cui ci si siede.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-腕-うで",
+   "kanji": "腕",
+   "lettura": "うで",
+   "romaji": "ude",
+   "significato": "braccio",
+   "esempio": "腕が痛い (うでがいたい) mi fa male il braccio — 腕を組む (うでをくむ) incrociare le braccia",
+   "nota": "腕前 (うでまえ) = abilità, bravura: \"il braccio\" in senso figurato",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "12",
+   "altri_esempi": "腕前 (うでまえ) abilità — 腕時計 (うでどけい) orologio da polso — 腕立て伏せ (うでたてふせ) flessioni",
+   "jlpt": "N3",
+   "trucco": "肉 (carne) a sinistra: il braccio è il pezzo di carne lungo che parte dalla spalla.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-手-て",
+   "kanji": "手",
+   "lettura": "て",
+   "romaji": "te",
+   "significato": "mano",
+   "esempio": "手を洗う (てをあらう) lavarsi le mani — 手が空く (てがあく) avere le mani libere, essere libero",
+   "nota": "手 è in tantissime espressioni: 手伝う (てつだう) aiutare, 上手 (じょうず) bravo",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "4",
+   "altri_esempi": "手紙 (てがみ) lettera — 手伝う (てつだう) aiutare — 上手 (じょうず) bravo, abile",
+   "jlpt": "N5",
+   "trucco": "Quattro tratti come le dita aperte: la mano vista di palmo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-指-ゆび",
+   "kanji": "指",
+   "lettura": "ゆび",
+   "romaji": "yubi",
+   "significato": "dito",
+   "esempio": "指を切る (ゆびをきる) tagliarsi un dito — 親指 (おやゆび) pollice",
+   "nota": "親指 pollice, 人差し指 indice, 中指 medio, 薬指 anulare, 小指 mignolo",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "9",
+   "altri_esempi": "親指 (おやゆび) pollice — 小指 (こゆび) mignolo — 指輪 (ゆびわ) anello",
+   "jlpt": "N4",
+   "trucco": "手 (mano) a sinistra: il dito è la parte della mano che indica, 指す (さす) vuol dire indicare.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-爪-つめ",
+   "kanji": "爪",
+   "lettura": "つめ",
+   "romaji": "tsume",
+   "significato": "unghia",
+   "esempio": "爪を切る (つめをきる) tagliarsi le unghie — 爪が伸びる (つめがのびる) le unghie crescono",
+   "nota": "爪 è unghia ma anche artiglio degli animali",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "爪 — artiglio",
+   "tratti": "4",
+   "altri_esempi": "爪切り (つめきり) tagliaunghie — 爪先 (つまさき) punta delle dita dei piedi — 爪楊枝 (つまようじ) stuzzicadenti",
+   "jlpt": "N2",
+   "trucco": "Quattro tratti curvi come un artiglio: l'unghia è un piccolo artiglio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-足-あし",
+   "kanji": "足",
+   "lettura": "あし",
+   "romaji": "ashi",
+   "significato": "gamba, piede",
+   "esempio": "足が痛い (あしがいたい) mi fa male la gamba/il piede — 足が速い (あしがはやい) essere veloce a correre",
+   "nota": "足 copre gamba e piede; 脚 (あし) è solo la gamba, 足 è soprattutto il piede",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "足 — piede",
+   "tratti": "7",
+   "altri_esempi": "足音 (あしおと) rumore di passi — 足りる (たりる) bastare — 靴下 (くつした) calzini",
+   "jlpt": "N5",
+   "trucco": "Sopra 口 e sotto due gambe che camminano: il piede che fa passi.",
+   "simili": "脚 (あし, gamba): stessa lettura — 足 è il piede, 脚 è la gamba intera."
+  },
+  {
+   "id": "elia-kanji-膝-ひざ",
+   "kanji": "膝",
+   "lettura": "ひざ",
+   "romaji": "hiza",
+   "significato": "ginocchio",
+   "esempio": "膝が痛い (ひざがいたい) mi fa male il ginocchio — 膝を曲げる (ひざをまげる) piegare il ginocchio",
+   "nota": "膝枕 (ひざまくら) = dormire con la testa sulle ginocchia di qualcuno",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "15",
+   "altri_esempi": "膝枕 (ひざまくら) ginocchia come cuscino — 膝小僧 (ひざこぞう) rotula (affettuoso) — 膝掛け (ひざかけ) coperta per le gambe",
+   "jlpt": "N3",
+   "trucco": "肉 (carne) a sinistra: il ginocchio è la giuntura carnosa in mezzo alla gamba.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-肘-ひじ",
+   "kanji": "肘",
+   "lettura": "ひじ",
+   "romaji": "hiji",
+   "significato": "gomito",
+   "esempio": "肘が痛い (ひじがいたい) mi fa male il gomito — 肘をつく (ひじをつく) appoggiare i gomiti",
+   "nota": "肘掛け (ひじかけ) = bracciolo della sedia o del divano",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "7",
+   "altri_esempi": "肘掛け (ひじかけ) bracciolo — 肘鉄 (ひじてつ) gomitata — 肘枕 (ひじまくら) testa appoggiata sul gomito",
+   "jlpt": "N2",
+   "trucco": "肉 (carne) + 寸 (misura): il gomito è la giuntura a metà braccio, la misura del braccio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-手首-てくび",
+   "kanji": "手首",
+   "lettura": "てくび",
+   "romaji": "tekubi",
+   "significato": "polso",
+   "esempio": "手首が痛い (てくびがいたい) mi fa male il polso — 手首を回す (てくびをまわす) ruotare il polso",
+   "nota": "手 (mano) + 首 (collo): il polso è \"il collo della mano\"",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "手 — te, mano + 首 — kubi, collo → \"il collo della mano\", il polso",
+   "radicale": "手 — 手 (mano) · 首 — 首 (collo)",
+   "tratti": "手 4 · 首 9",
+   "altri_esempi": "足首 (あしくび) caviglia — 首 (くび) collo — 腕時計 (うでどけい) orologio da polso",
+   "jlpt": "N3",
+   "trucco": "Mano più collo: il polso è il collo sottile che collega la mano al braccio.",
+   "simili": "足首 (あしくび, caviglia): stessa idea, il collo del piede."
+  },
+  {
+   "id": "elia-kanji-足首-あしくび",
+   "kanji": "足首",
+   "lettura": "あしくび",
+   "romaji": "ashikubi",
+   "significato": "caviglia",
+   "esempio": "足首を捻る (あしくびをひねる) storcersi la caviglia — 足首が腫れる (あしくびがはれる) caviglia gonfia",
+   "nota": "足 (piede) + 首 (collo): la caviglia è \"il collo del piede\"",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Braccia e gambe",
+   "composizione": "足 — ashi, piede + 首 — kubi, collo → \"il collo del piede\", la caviglia",
+   "radicale": "足 — 足 (piede) · 首 — 首 (collo)",
+   "tratti": "足 7 · 首 9",
+   "altri_esempi": "手首 (てくび) polso — 首 (くび) collo — 足 (あし) gamba, piede",
+   "jlpt": "N3",
+   "trucco": "Piede più collo: la caviglia è il collo sottile sopra il piede.",
+   "simili": "手首 (てくび, polso): stessa idea, il collo della mano."
+  },
+  {
+   "id": "elia-kanji-心臓-しんぞう",
+   "kanji": "心臓",
+   "lettura": "しんぞう",
+   "romaji": "shinzou",
+   "significato": "cuore",
+   "esempio": "心臓がドキドキする (しんぞうがドキドキする) il cuore batte forte — 心臓病 (しんぞうびょう) malattia cardiaca",
+   "nota": "心臓 è il cuore come organo; 心 (こころ) è il cuore come animo, sentimenti",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "心 — shin, cuore + 臓 — zou, organo interno → \"l'organo del cuore\"",
+   "radicale": "心 — 心 (cuore) · 臓 — 肉 (carne)",
+   "tratti": "心 4 · 臓 19",
+   "altri_esempi": "心 (こころ) cuore, animo — 心配 (しんぱい) preoccupazione — 心臓病 (しんぞうびょう) malattia di cuore",
+   "jlpt": "N3",
+   "trucco": "心 (cuore) più 臓 (organo): quando parli del muscolo che pompa, è 心臓; dei sentimenti, 心.",
+   "simili": "心 (こころ, animo): 心臓 è l'organo, 心 è ciò che senti dentro."
+  },
+  {
+   "id": "elia-kanji-血-ち",
+   "kanji": "血",
+   "lettura": "ち",
+   "romaji": "chi",
+   "significato": "sangue",
+   "esempio": "血が出る (ちがでる) sanguinare, uscire sangue — 血圧 (けつあつ) pressione del sangue",
+   "nota": "Nei composti si legge けつ: 血圧 (けつあつ), 血液 (けつえき) sangue (medico)",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "",
+   "radicale": "血 — sangue",
+   "tratti": "6",
+   "altri_esempi": "血圧 (けつあつ) pressione sanguigna — 血液型 (けつえきがた) gruppo sanguigno — 鼻血 (はなぢ) sangue dal naso",
+   "jlpt": "N3",
+   "trucco": "Un recipiente con una goccia sopra: il sangue raccolto, come nelle antiche offerte.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-骨-ほね",
+   "kanji": "骨",
+   "lettura": "ほね",
+   "romaji": "hone",
+   "significato": "osso",
+   "esempio": "骨を折る (ほねをおる) rompersi un osso — 骨が丈夫 (ほねがじょうぶ) avere ossa robuste",
+   "nota": "骨を折る è anche \"darsi da fare, faticare\" in senso figurato",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "",
+   "radicale": "骨 — osso",
+   "tratti": "10",
+   "altri_esempi": "骨折 (こっせつ) frattura — 背骨 (せぼね) colonna vertebrale — 骨組み (ほねぐみ) struttura, scheletro",
+   "jlpt": "N3",
+   "trucco": "Sopra una giuntura con le costole, sotto 肉 (carne): l'osso dentro la carne.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-筋肉-きんにく",
+   "kanji": "筋肉",
+   "lettura": "きんにく",
+   "romaji": "kinniku",
+   "significato": "muscolo",
+   "esempio": "筋肉が痛い (きんにくがいたい) mi fanno male i muscoli — 筋肉痛 (きんにくつう) dolori muscolari",
+   "nota": "筋肉痛 è il classico indolenzimento del giorno dopo allenamento",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "筋 — kin, tendine + 肉 — niku, carne → \"la carne dei tendini\", i muscoli",
+   "radicale": "筋 — 竹 (bambù) · 肉 — 肉 (carne)",
+   "tratti": "筋 12 · 肉 6",
+   "altri_esempi": "筋トレ (きんトレ) allenamento muscolare — 筋 (すじ) tendine, fibra — 肉 (にく) carne",
+   "jlpt": "N2",
+   "trucco": "筋 ha 竹 (bambù) sopra: le fibre del muscolo sono dritte e parallele come canne di bambù.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-皮膚-ひふ",
+   "kanji": "皮膚",
+   "lettura": "ひふ",
+   "romaji": "hifu",
+   "significato": "pelle",
+   "esempio": "皮膚が弱い (ひふがよわい) avere la pelle delicata — 皮膚科 (ひふか) dermatologia",
+   "nota": "皮膚 è la pelle in senso medico; 肌 (はだ) è la pelle come aspetto, carnagione",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "皮 — hi, pelle + 膚 — fu, pelle → \"la pelle\" (due kanji, stesso significato)",
+   "radicale": "皮 — 皮 (pelle) · 膚 — 肉 (carne)",
+   "tratti": "皮 5 · 膚 15",
+   "altri_esempi": "肌 (はだ) pelle, carnagione — 皮 (かわ) pelle, cuoio, buccia — 皮膚科 (ひふか) dermatologo",
+   "jlpt": "N2",
+   "trucco": "Due kanji che significano entrambi pelle: la pelle è così importante che la dicono due volte.",
+   "simili": "肌 (はだ, carnagione): 皮膚 è la pelle dal medico, 肌 è quella che si vede."
+  },
+  {
+   "id": "elia-kanji-汗-あせ",
+   "kanji": "汗",
+   "lettura": "あせ",
+   "romaji": "ase",
+   "significato": "sudore",
+   "esempio": "汗をかく (あせをかく) sudare — 汗が出る (あせがでる) uscire il sudore",
+   "nota": "Sudare si dice 汗をかく, letteralmente \"indossare il sudore\"",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "6",
+   "altri_esempi": "汗臭い (あせくさい) che sa di sudore — 冷や汗 (ひやあせ) sudore freddo — 汗拭き (あせふき) asciugare il sudore",
+   "jlpt": "N3",
+   "trucco": "水 (acqua) a sinistra: il sudore è l'acqua che esce dal corpo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-涙-なみだ",
+   "kanji": "涙",
+   "lettura": "なみだ",
+   "romaji": "namida",
+   "significato": "lacrime",
+   "esempio": "涙が出る (なみだがでる) venire le lacrime — 涙を流す (なみだをながす) versare lacrime, piangere",
+   "nota": "涙ぐむ (なみだぐむ) = avere gli occhi lucidi, commuoversi",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "10",
+   "altri_esempi": "涙ぐむ (なみだぐむ) occhi lucidi — 涙声 (なみだごえ) voce rotta dal pianto — 嬉し涙 (うれしなみだ) lacrime di gioia",
+   "jlpt": "N3",
+   "trucco": "水 (acqua) a sinistra e 戻 (tornare) a destra: lacrime che tornano agli occhi.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-声-こえ",
+   "kanji": "声",
+   "lettura": "こえ",
+   "romaji": "koe",
+   "significato": "voce",
+   "esempio": "声が大きい (こえがおおきい) avere la voce forte — 声をかける (こえをかける) rivolgere la parola, chiamare",
+   "nota": "声をかける = chiamare qualcuno, rivolgergli la parola",
+   "lezione": "corpo",
+   "categorie": [
+    "corpo"
+   ],
+   "gruppo": "Dentro il corpo",
+   "composizione": "",
+   "radicale": "士 — gentiluomo",
+   "tratti": "7",
+   "altri_esempi": "声優 (せいゆう) doppiatore — 歌声 (うたごえ) voce che canta — 大声 (おおごえ) voce alta, grido",
+   "jlpt": "N4",
+   "trucco": "Sopra 士 e sotto la bocca aperta: la voce che esce dalla gola.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-お父さん-おとうさん",
+   "kanji": "お父さん",
+   "lettura": "おとうさん",
+   "romaji": "otousan",
+   "significato": "padre (degli altri); papà",
+   "esempio": "お父さんは元気ですか (おとうさんはげんきですか) tuo padre sta bene? — お父さん、ただいま (おとうさん、ただいま) papà, sono a casa",
+   "nota": "Forma rispettosa: per il padre degli altri e per chiamare il proprio. Del proprio, parlandone con altri, si dice 父 (ちち)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "父 — padre",
+   "tratti": "4",
+   "altri_esempi": "父 (ちち) mio padre — お母さん (おかあさん) madre (degli altri) — お祖父さん (おじいさん) nonno (degli altri)",
+   "jlpt": "N5",
+   "trucco": "お + 父 + さん: il padre con i guanti, la forma gentile per gli altri e per chiamarlo.",
+   "simili": "父 (ちち, mio padre): お父さん per gli altri e per chiamarlo, 父 per parlare del proprio."
+  },
+  {
+   "id": "elia-kanji-お母さん-おかあさん",
+   "kanji": "お母さん",
+   "lettura": "おかあさん",
+   "romaji": "okaasan",
+   "significato": "madre (degli altri); mamma",
+   "esempio": "お母さんは料理が上手です (おかあさんはりょうりがじょうずです) tua madre cucina bene — お母さん、ありがとう (おかあさん、ありがとう) mamma, grazie",
+   "nota": "Forma rispettosa: per la madre degli altri e per chiamare la propria. Della propria, parlandone con altri, si dice 母 (はは)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "母 — madre",
+   "tratti": "5",
+   "altri_esempi": "母 (はは) mia madre — お父さん (おとうさん) padre (degli altri) — お祖母さん (おばあさん) nonna (degli altri)",
+   "jlpt": "N5",
+   "trucco": "お + 母 + さん: la madre con i guanti, gentile per gli altri e per chiamarla.",
+   "simili": "母 (はは, mia madre): お母さん per gli altri e per chiamarla, 母 per parlare della propria."
+  },
+  {
+   "id": "elia-kanji-お兄さん-おにいさん",
+   "kanji": "お兄さん",
+   "lettura": "おにいさん",
+   "romaji": "oniisan",
+   "significato": "fratello maggiore (degli altri)",
+   "esempio": "お兄さんは何歳ですか (おにいさんはなんさいですか) quanti anni ha tuo fratello maggiore?",
+   "nota": "Forma rispettosa per il fratello maggiore degli altri; del proprio si dice 兄 (あに)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "儿 — gambe (uomo)",
+   "tratti": "5",
+   "altri_esempi": "兄 (あに) mio fratello maggiore — お姉さん (おねえさん) sorella maggiore (degli altri) — 弟さん (おとうとさん) fratello minore (degli altri)",
+   "jlpt": "N4",
+   "trucco": "お + 兄 + さん: il fratello maggiore degli altri, con rispetto.",
+   "simili": "兄 (あに, mio fratello maggiore): お兄さん per quello degli altri, 兄 per il proprio."
+  },
+  {
+   "id": "elia-kanji-お姉さん-おねえさん",
+   "kanji": "お姉さん",
+   "lettura": "おねえさん",
+   "romaji": "oneesan",
+   "significato": "sorella maggiore (degli altri)",
+   "esempio": "お姉さんは学生ですか (おねえさんはがくせいですか) tua sorella maggiore è studentessa?",
+   "nota": "Forma rispettosa per la sorella maggiore degli altri; della propria si dice 姉 (あね)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "8",
+   "altri_esempi": "姉 (あね) mia sorella maggiore — お兄さん (おにいさん) fratello maggiore (degli altri) — 妹さん (いもうとさん) sorella minore (degli altri)",
+   "jlpt": "N4",
+   "trucco": "お + 姉 + さん: la sorella maggiore degli altri, con rispetto.",
+   "simili": "姉 (あね, mia sorella maggiore): お姉さん per quella degli altri, 姉 per la propria."
+  },
+  {
+   "id": "elia-kanji-弟さん-おとうとさん",
+   "kanji": "弟さん",
+   "lettura": "おとうとさん",
+   "romaji": "otoutosan",
+   "significato": "fratello minore (degli altri)",
+   "esempio": "弟さんは何歳ですか (おとうとさんはなんさいですか) quanti anni ha tuo fratello minore?",
+   "nota": "Per i fratelli minori niente お davanti: solo 〜さん. Del proprio si dice 弟 (おとうと) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "弓 — arco",
+   "tratti": "7",
+   "altri_esempi": "弟 (おとうと) mio fratello minore — 妹さん (いもうとさん) sorella minore (degli altri) — お兄さん (おにいさん) fratello maggiore (degli altri)",
+   "jlpt": "N4",
+   "trucco": "弟 + さん, senza お: ai più giovani basta il さん per essere gentili.",
+   "simili": "弟 (おとうと, mio fratello minore): con さん è quello degli altri, senza è il proprio."
+  },
+  {
+   "id": "elia-kanji-妹さん-いもうとさん",
+   "kanji": "妹さん",
+   "lettura": "いもうとさん",
+   "romaji": "imoutosan",
+   "significato": "sorella minore (degli altri)",
+   "esempio": "妹さんは可愛いですね (いもうとさんはかわいいですね) tua sorella minore è carina",
+   "nota": "Per le sorelle minori niente お davanti: solo 〜さん. Della propria si dice 妹 (いもうと) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "8",
+   "altri_esempi": "妹 (いもうと) mia sorella minore — 弟さん (おとうとさん) fratello minore (degli altri) — お姉さん (おねえさん) sorella maggiore (degli altri)",
+   "jlpt": "N4",
+   "trucco": "妹 + さん, senza お: ai più giovani basta il さん per essere gentili.",
+   "simili": "妹 (いもうと, mia sorella minore): con さん è quella degli altri, senza è la propria."
+  },
+  {
+   "id": "elia-kanji-お祖父さん-おじいさん",
+   "kanji": "お祖父さん",
+   "lettura": "おじいさん",
+   "romaji": "ojiisan",
+   "significato": "nonno (degli altri); signore anziano",
+   "esempio": "お祖父さんは元気ですか (おじいさんはげんきですか) tuo nonno sta bene? — あのお祖父さん (あのおじいさん) quel signore anziano",
+   "nota": "Forma rispettosa per il nonno degli altri e per chiamare il proprio; si usa anche per un signore anziano in generale. Del proprio, parlandone, 祖父 (そふ)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "祖 — so, antenato + 父 — fu, padre → \"il padre degli antenati\", il nonno",
+   "radicale": "祖 — 示 (altare) · 父 — 父 (padre)",
+   "tratti": "祖 9 · 父 4",
+   "altri_esempi": "祖父 (そふ) mio nonno — お祖母さん (おばあさん) nonna (degli altri) — おじさん (おじさん) zio, signore di mezza età",
+   "jlpt": "N5",
+   "trucco": "祖 (antenato) + 父 (padre): il padre della generazione prima, con お〜さん per rispetto.",
+   "simili": "祖父 (そふ, mio nonno) e おじさん (zio/signore): お祖父さん con la い lunga è il nonno, おじさん con la い corta è lo zio."
+  },
+  {
+   "id": "elia-kanji-お祖母さん-おばあさん",
+   "kanji": "お祖母さん",
+   "lettura": "おばあさん",
+   "romaji": "obaasan",
+   "significato": "nonna (degli altri); signora anziana",
+   "esempio": "お祖母さんは優しいです (おばあさんはやさしいです) tua nonna è gentile — あのお祖母さん (あのおばあさん) quella signora anziana",
+   "nota": "Forma rispettosa per la nonna degli altri e per chiamare la propria; anche per una signora anziana in generale. Della propria, parlandone, 祖母 (そぼ)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "祖 — so, antenato + 母 — bo, madre → \"la madre degli antenati\", la nonna",
+   "radicale": "祖 — 示 (altare) · 母 — 母 (madre)",
+   "tratti": "祖 9 · 母 5",
+   "altri_esempi": "祖母 (そぼ) mia nonna — お祖父さん (おじいさん) nonno (degli altri) — おばさん (おばさん) zia, signora di mezza età",
+   "jlpt": "N5",
+   "trucco": "祖 (antenato) + 母 (madre): la madre della generazione prima, con お〜さん per rispetto.",
+   "simili": "祖母 (そぼ, mia nonna) e おばさん (zia/signora): お祖母さん con la あ lunga è la nonna, おばさん con la あ corta è la zia."
+  },
+  {
+   "id": "elia-kanji-息子さん-むすこさん",
+   "kanji": "息子さん",
+   "lettura": "むすこさん",
+   "romaji": "musukosan",
+   "significato": "figlio (degli altri)",
+   "esempio": "息子さんは何歳ですか (むすこさんはなんさいですか) quanti anni ha tuo figlio?",
+   "nota": "Forma rispettosa per il figlio degli altri; del proprio si dice 息子 (むすこ) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "息 — iki, respiro + 子 — ko, bambino → \"il bambino del proprio respiro\", il figlio",
+   "radicale": "息 — 心 (cuore) · 子 — 子 (bambino)",
+   "tratti": "息 10 · 子 3",
+   "altri_esempi": "息子 (むすこ) mio figlio — 娘さん (むすめさん) figlia (degli altri) — 子供 (こども) bambino, figli",
+   "jlpt": "N4",
+   "trucco": "息 (respiro) + 子 (bambino): il figlio è il bambino che respira con te. Con さん è quello degli altri.",
+   "simili": "息子 (むすこ, mio figlio): con さん è quello degli altri, senza è il proprio."
+  },
+  {
+   "id": "elia-kanji-娘さん-むすめさん",
+   "kanji": "娘さん",
+   "lettura": "むすめさん",
+   "romaji": "musumesan",
+   "significato": "figlia (degli altri)",
+   "esempio": "娘さんは学生ですか (むすめさんはがくせいですか) tua figlia è studentessa?",
+   "nota": "Forma rispettosa per la figlia degli altri; della propria si dice 娘 (むすめ) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "10",
+   "altri_esempi": "娘 (むすめ) mia figlia — 息子さん (むすこさん) figlio (degli altri) — 子供 (こども) bambino, figli",
+   "jlpt": "N4",
+   "trucco": "女 (donna) + 良 (buono): la figlia è la giovane donna di casa. Con さん è quella degli altri.",
+   "simili": "娘 (むすめ, mia figlia): con さん è quella degli altri, senza è la propria."
+  },
+  {
+   "id": "elia-kanji-ご主人-ごしゅじん",
+   "kanji": "ご主人",
+   "lettura": "ごしゅじん",
+   "romaji": "goshujin",
+   "significato": "marito (degli altri)",
+   "esempio": "ご主人はお仕事は何ですか (ごしゅじんはおしごとはなんですか) che lavoro fa tuo marito?",
+   "nota": "Forma rispettosa per il marito degli altri; del proprio si dice 夫 (おっと) o 主人 (しゅじん) senza ご",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "主 — shu, padrone + 人 — jin, persona → \"la persona padrona di casa\", il marito",
+   "radicale": "主 — 丶 (punto) · 人 — 人 (persona)",
+   "tratti": "主 5 · 人 2",
+   "altri_esempi": "夫 (おっと) mio marito — 奥さん (おくさん) moglie (degli altri) — 主人公 (しゅじんこう) protagonista",
+   "jlpt": "N4",
+   "trucco": "ご + 主人 (padrone di casa): il marito degli altri si chiama con rispetto, \"il padrone\".",
+   "simili": "夫 (おっと, mio marito): ご主人 per quello degli altri, 夫 per il proprio."
+  },
+  {
+   "id": "elia-kanji-奥さん-おくさん",
+   "kanji": "奥さん",
+   "lettura": "おくさん",
+   "romaji": "okusan",
+   "significato": "moglie (degli altri)",
+   "esempio": "奥さんはお元気ですか (おくさんはおげんきですか) tua moglie sta bene?",
+   "nota": "Forma rispettosa per la moglie degli altri; della propria si dice 妻 (つま). 奥 = interno, fondo della casa",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "大 — grande",
+   "tratti": "12",
+   "altri_esempi": "妻 (つま) mia moglie — ご主人 (ごしゅじん) marito (degli altri) — 奥様 (おくさま) signora (molto formale)",
+   "jlpt": "N4",
+   "trucco": "奥 vuol dire \"interno, fondo\": la moglie era la signora dell'interno della casa.",
+   "simili": "妻 (つま, mia moglie): 奥さん per quella degli altri, 妻 per la propria."
+  },
+  {
+   "id": "elia-kanji-おじさん-おじさん",
+   "kanji": "おじさん",
+   "lettura": "おじさん",
+   "romaji": "ojisan",
+   "significato": "zio (degli altri); signore di mezza età",
+   "esempio": "おじさんは優しいです (おじさんはやさしいです) mio zio è gentile — あのおじさん (あのおじさん) quel signore",
+   "nota": "Per lo zio degli altri e per chiamare il proprio; anche per un signore di mezza età in generale. Del proprio, parlandone, 叔父 (おじ) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "叔父 (おじ) mio zio — おばさん (おばさん) zia, signora — お祖父さん (おじいさん) nonno, signore anziano",
+   "jlpt": "N4",
+   "trucco": "おじ + さん: lo zio con rispetto. Attento alla い corta: おじいさん con la lunga è il nonno.",
+   "simili": "お祖父さん (おじいさん, nonno/signore anziano): おじさん con い corta è lo zio, おじいさん con い lunga è il nonno."
+  },
+  {
+   "id": "elia-kanji-おばさん-おばさん",
+   "kanji": "おばさん",
+   "lettura": "おばさん",
+   "romaji": "obasan",
+   "significato": "zia (degli altri); signora di mezza età",
+   "esempio": "おばさんは料理が上手です (おばさんはりょうりがじょうずです) mia zia cucina bene — あのおばさん (あのおばさん) quella signora",
+   "nota": "Per la zia degli altri e per chiamare la propria; anche per una signora di mezza età in generale. Della propria, parlandone, 叔母 (おば) senza さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La famiglia degli altri",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "叔母 (おば) mia zia — おじさん (おじさん) zio, signore — お祖母さん (おばあさん) nonna, signora anziana",
+   "jlpt": "N4",
+   "trucco": "おば + さん: la zia con rispetto. Attento alla あ corta: おばあさん con la lunga è la nonna.",
+   "simili": "お祖母さん (おばあさん, nonna/signora anziana): おばさん con あ corta è la zia, おばあさん con あ lunga è la nonna."
+  },
+  {
+   "id": "elia-kanji-祖父-そふ",
+   "kanji": "祖父",
+   "lettura": "そふ",
+   "romaji": "sofu",
+   "significato": "nonno (mio)",
+   "esempio": "祖父は八十歳です (そふははちじゅっさいです) mio nonno ha ottant'anni",
+   "nota": "Forma umile per parlare del proprio nonno con altri; per chiamarlo o per quello degli altri: お祖父さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "祖 — so, antenato + 父 — fu, padre → \"il padre degli antenati\", il nonno",
+   "radicale": "祖 — 示 (altare) · 父 — 父 (padre)",
+   "tratti": "祖 9 · 父 4",
+   "altri_esempi": "お祖父さん (おじいさん) nonno (degli altri) — 祖母 (そぼ) mia nonna — 祖先 (そせん) antenati",
+   "jlpt": "N4",
+   "trucco": "祖 (antenato) + 父 (padre): senza お〜さん è il mio nonno, detto in modo umile.",
+   "simili": "お祖父さん (おじいさん, nonno degli altri): 祖父 per il proprio, お祖父さん per gli altri e per chiamarlo."
+  },
+  {
+   "id": "elia-kanji-祖母-そぼ",
+   "kanji": "祖母",
+   "lettura": "そぼ",
+   "romaji": "sobo",
+   "significato": "nonna (mia)",
+   "esempio": "祖母の料理は美味しい (そぼのりょうりはおいしい) la cucina di mia nonna è buonissima",
+   "nota": "Forma umile per parlare della propria nonna con altri; per chiamarla o per quella degli altri: お祖母さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "祖 — so, antenato + 母 — bo, madre → \"la madre degli antenati\", la nonna",
+   "radicale": "祖 — 示 (altare) · 母 — 母 (madre)",
+   "tratti": "祖 9 · 母 5",
+   "altri_esempi": "お祖母さん (おばあさん) nonna (degli altri) — 祖父 (そふ) mio nonno — 祖先 (そせん) antenati",
+   "jlpt": "N4",
+   "trucco": "祖 (antenato) + 母 (madre): senza お〜さん è la mia nonna, detta in modo umile.",
+   "simili": "お祖母さん (おばあさん, nonna degli altri): 祖母 per la propria, お祖母さん per gli altri e per chiamarla."
+  },
+  {
+   "id": "elia-kanji-息子-むすこ",
+   "kanji": "息子",
+   "lettura": "むすこ",
+   "romaji": "musuko",
+   "significato": "figlio (mio)",
+   "esempio": "息子は五歳です (むすこはごさいです) mio figlio ha cinque anni",
+   "nota": "Forma umile per parlare del proprio figlio; per quello degli altri: 息子さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "息 — iki, respiro + 子 — ko, bambino → \"il bambino del proprio respiro\", il figlio",
+   "radicale": "息 — 心 (cuore) · 子 — 子 (bambino)",
+   "tratti": "息 10 · 子 3",
+   "altri_esempi": "息子さん (むすこさん) figlio (degli altri) — 娘 (むすめ) mia figlia — 一人息子 (ひとりむすこ) figlio unico",
+   "jlpt": "N4",
+   "trucco": "息 (respiro) + 子 (bambino): senza さん è mio figlio, detto in modo umile.",
+   "simili": "息子さん (むすこさん, figlio degli altri): 息子 per il proprio, 息子さん per gli altri."
+  },
+  {
+   "id": "elia-kanji-娘-むすめ",
+   "kanji": "娘",
+   "lettura": "むすめ",
+   "romaji": "musume",
+   "significato": "figlia (mia)",
+   "esempio": "娘は学生です (むすめはがくせいです) mia figlia è studentessa",
+   "nota": "Forma umile per parlare della propria figlia; per quella degli altri: 娘さん. 娘 vuol dire anche ragazza, giovane donna",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "10",
+   "altri_esempi": "娘さん (むすめさん) figlia (degli altri) — 息子 (むすこ) mio figlio — 一人娘 (ひとりむすめ) figlia unica",
+   "jlpt": "N4",
+   "trucco": "女 (donna) + 良 (buono): senza さん è mia figlia, detta in modo umile.",
+   "simili": "娘さん (むすめさん, figlia degli altri): 娘 per la propria, 娘さん per gli altri."
+  },
+  {
+   "id": "elia-kanji-夫-おっと",
+   "kanji": "夫",
+   "lettura": "おっと",
+   "romaji": "otto",
+   "significato": "marito (mio)",
+   "esempio": "夫は会社員です (おっとはかいしゃいんです) mio marito è impiegato",
+   "nota": "Forma umile per parlare del proprio marito; per quello degli altri: ご主人",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "",
+   "radicale": "大 — grande",
+   "tratti": "4",
+   "altri_esempi": "ご主人 (ごしゅじん) marito (degli altri) — 妻 (つま) mia moglie — 夫婦 (ふうふ) coppia sposata",
+   "jlpt": "N4",
+   "trucco": "大 (grande) con un tratto in più sopra: l'uomo grande di casa, il marito.",
+   "simili": "ご主人 (ごしゅじん, marito degli altri): 夫 per il proprio, ご主人 per gli altri."
+  },
+  {
+   "id": "elia-kanji-妻-つま",
+   "kanji": "妻",
+   "lettura": "つま",
+   "romaji": "tsuma",
+   "significato": "moglie (mia)",
+   "esempio": "妻は先生です (つまはせんせいです) mia moglie è insegnante",
+   "nota": "Forma umile per parlare della propria moglie; per quella degli altri: 奥さん",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "",
+   "radicale": "女 — donna",
+   "tratti": "8",
+   "altri_esempi": "奥さん (おくさん) moglie (degli altri) — 夫 (おっと) mio marito — 夫婦 (ふうふ) coppia sposata",
+   "jlpt": "N4",
+   "trucco": "女 (donna) con una mano sopra che la tiene: la moglie, la donna di casa.",
+   "simili": "奥さん (おくさん, moglie degli altri): 妻 per la propria, 奥さん per gli altri."
+  },
+  {
+   "id": "elia-kanji-叔父-おじ",
+   "kanji": "叔父",
+   "lettura": "おじ",
+   "romaji": "oji",
+   "significato": "zio (mio)",
+   "esempio": "叔父は大阪に住んでいます (おじはおおさかにすんでいます) mio zio vive a Osaka",
+   "nota": "Forma umile per il proprio zio; per chiamarlo o per quello degli altri: おじさん. Se lo zio è più grande del genitore si scrive 伯父 (おじ)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "叔 — shuku, zio più giovane + 父 — fu, padre → \"il padre più giovane\", lo zio",
+   "radicale": "叔 — 又 (mano) · 父 — 父 (padre)",
+   "tratti": "叔 8 · 父 4",
+   "altri_esempi": "おじさん (おじさん) zio (degli altri), signore — 叔母 (おば) mia zia — 伯父 (おじ) zio maggiore",
+   "jlpt": "N4",
+   "trucco": "叔 (più giovane) + 父 (padre): lo zio è un \"padre\" della stessa generazione, senza さん è il mio.",
+   "simili": "おじさん (zio degli altri/signore): 叔父 per il proprio, おじさん per gli altri e per chiamarlo."
+  },
+  {
+   "id": "elia-kanji-叔母-おば",
+   "kanji": "叔母",
+   "lettura": "おば",
+   "romaji": "oba",
+   "significato": "zia (mia)",
+   "esempio": "叔母は優しいです (おばはやさしいです) mia zia è gentile",
+   "nota": "Forma umile per la propria zia; per chiamarla o per quella degli altri: おばさん. Se la zia è più grande del genitore si scrive 伯母 (おば)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "叔 — shuku, più giovane + 母 — bo, madre → \"la madre più giovane\", la zia",
+   "radicale": "叔 — 又 (mano) · 母 — 母 (madre)",
+   "tratti": "叔 8 · 母 5",
+   "altri_esempi": "おばさん (おばさん) zia (degli altri), signora — 叔父 (おじ) mio zio — 伯母 (おば) zia maggiore",
+   "jlpt": "N4",
+   "trucco": "叔 (più giovane) + 母 (madre): la zia è una \"madre\" della stessa generazione, senza さん è la mia.",
+   "simili": "おばさん (zia degli altri/signora): 叔母 per la propria, おばさん per gli altri e per chiamarla."
+  },
+  {
+   "id": "elia-kanji-孫-まご",
+   "kanji": "孫",
+   "lettura": "まご",
+   "romaji": "mago",
+   "significato": "nipote (dei nonni)",
+   "esempio": "孫が三人います (まごがさんにんいます) ho tre nipoti — 孫は可愛い (まごはかわいい) i nipoti sono adorabili",
+   "nota": "孫 è il nipote dei nonni; per il nipote degli zii si dice 甥 (おい, maschio) e 姪 (めい, femmina)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "La mia famiglia",
+   "composizione": "",
+   "radicale": "子 — bambino",
+   "tratti": "10",
+   "altri_esempi": "孫娘 (まごむすめ) nipote femmina — 子孫 (しそん) discendenti — 曾孫 (ひまご) pronipote",
+   "jlpt": "N3",
+   "trucco": "子 (bambino) + 系 (legame, filo): il nipote è il bambino legato dal filo della famiglia, una generazione più in là.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-いとこ-いとこ",
+   "kanji": "いとこ",
+   "lettura": "いとこ",
+   "romaji": "itoko",
+   "significato": "cugino, cugina",
+   "esempio": "いとこと遊びます (いとことあそびます) gioco con mio cugino — いとこが三人います (いとこがさんにんいます) ho tre cugini",
+   "nota": "いとこ vale per cugino e cugina, propri e altrui: nessuna forma speciale",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "In generale",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "はとこ (はとこ) cugino di secondo grado — 親戚 (しんせき) parenti — 家族 (かぞく) famiglia",
+   "jlpt": "N4",
+   "trucco": "Si scrive in kana: i cugini sono i \"quasi fratelli\" con cui si cresce giocando.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-両親-りょうしん",
+   "kanji": "両親",
+   "lettura": "りょうしん",
+   "romaji": "ryoushin",
+   "significato": "genitori",
+   "esempio": "両親は元気です (りょうしんはげんきです) i miei genitori stanno bene — ご両親 (ごりょうしん) i tuoi genitori",
+   "nota": "両親 per i propri genitori; per quelli degli altri si aggiunge ご: ご両親",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "In generale",
+   "composizione": "両 — ryou, entrambi + 親 — shin, genitore → \"entrambi i genitori\"",
+   "radicale": "両 — 一 (uno) · 親 — 見 (vedere)",
+   "tratti": "両 6 · 親 16",
+   "altri_esempi": "父 (ちち) mio padre — 母 (はは) mia madre — 親子 (おやこ) genitore e figlio",
+   "jlpt": "N4",
+   "trucco": "両 (entrambi) + 親 (genitore): padre e madre insieme in una parola sola.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-兄弟-きょうだい",
+   "kanji": "兄弟",
+   "lettura": "きょうだい",
+   "romaji": "kyoudai",
+   "significato": "fratelli e sorelle",
+   "esempio": "兄弟が三人います (きょうだいがさんにんいます) ho tre fratelli e sorelle — 兄弟はいますか (きょうだいはいますか) hai fratelli o sorelle?",
+   "nota": "兄弟 copre fratelli e sorelle insieme; per chiedere \"hai fratelli?\" si usa questa parola",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "In generale",
+   "composizione": "兄 — kei, fratello maggiore + 弟 — tei, fratello minore → \"fratelli e sorelle\"",
+   "radicale": "兄 — 儿 (gambe) · 弟 — 弓 (arco)",
+   "tratti": "兄 5 · 弟 7",
+   "altri_esempi": "姉妹 (しまい) sorelle — 一人っ子 (ひとりっこ) figlio unico — 兄弟喧嘩 (きょうだいげんか) litigio tra fratelli",
+   "jlpt": "N4",
+   "trucco": "兄 (maggiore) + 弟 (minore): tutti i fratelli e le sorelle in una parola.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-家族-かぞく",
+   "kanji": "家族",
+   "lettura": "かぞく",
+   "romaji": "kazoku",
+   "significato": "famiglia",
+   "esempio": "家族は四人です (かぞくはよにんです) la mia famiglia è di quattro persone — 家族と旅行します (かぞくとりょこうします) viaggio con la famiglia",
+   "nota": "Per la famiglia degli altri, con rispetto: ご家族 (ごかぞく)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "In generale",
+   "composizione": "家 — ka, casa + 族 — zoku, clan → \"il clan della casa\", la famiglia",
+   "radicale": "家 — 宀 (tetto) · 族 — 方 (direzione)",
+   "tratti": "家 10 · 族 11",
+   "altri_esempi": "ご家族 (ごかぞく) la sua famiglia — 家族旅行 (かぞくりょこう) viaggio in famiglia — 核家族 (かくかぞく) famiglia nucleare",
+   "jlpt": "N5",
+   "trucco": "家 (casa) + 族 (clan): la famiglia è il clan che vive sotto lo stesso tetto.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-子供-こども",
+   "kanji": "子供",
+   "lettura": "こども",
+   "romaji": "kodomo",
+   "significato": "bambino; figli",
+   "esempio": "子供がいます (こどもがいます) ho dei figli — 子供の頃 (こどものころ) da bambino",
+   "nota": "子供 è bambino in generale e anche \"figli\"; per i figli degli altri, con rispetto: お子さん (おこさん)",
+   "lezione": "parenti",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "In generale",
+   "composizione": "子 — ko, bambino + 供 — domo, compagno → \"i bambini\", i figli",
+   "radicale": "子 — 子 (bambino) · 供 — 人 (persona)",
+   "tratti": "子 3 · 供 8",
+   "altri_esempi": "お子さん (おこさん) tuo figlio, tua figlia — 子供部屋 (こどもべや) cameretta — 女の子 (おんなのこ) bambina, ragazza",
+   "jlpt": "N5",
+   "trucco": "子 (bambino) + 供 (compagno): i bambini sono i piccoli compagni di casa.",
+   "simili": ""
   }
  ]
 }
