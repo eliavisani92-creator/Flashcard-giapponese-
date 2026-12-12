@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "updated": "2026-12-12",
  "cards": [
   {
@@ -14,6 +14,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "一 — uno",
    "tratti": "1",
@@ -34,6 +35,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "二 — due",
    "tratti": "2",
@@ -54,6 +56,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "一 — uno",
    "tratti": "3",
@@ -74,6 +77,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "囗 — recinto",
    "tratti": "5",
@@ -94,6 +98,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "二 — due",
    "tratti": "4",
@@ -114,6 +119,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "八 — otto (divisione)",
    "tratti": "4",
@@ -134,6 +140,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "一 — uno",
    "tratti": "2",
@@ -154,6 +161,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "八 — otto (divisione)",
    "tratti": "2",
@@ -174,6 +182,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "丿 — tratto obliquo",
    "tratti": "2",
@@ -194,6 +203,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "十 — dieci",
    "tratti": "2",
@@ -214,6 +224,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "白 — bianco",
    "tratti": "6",
@@ -234,6 +245,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "十 — dieci",
    "tratti": "3",
@@ -254,6 +266,7 @@
    "categorie": [
     "numeri"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "一 — uno",
    "tratti": "3",
@@ -275,6 +288,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "4",
@@ -296,6 +310,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "月 — luna",
    "tratti": "4",
@@ -316,6 +331,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "干 — secco",
    "tratti": "6",
@@ -336,6 +352,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "10",
@@ -356,6 +373,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "刀 — coltello",
    "tratti": "4",
@@ -376,6 +394,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "4",
@@ -396,6 +415,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "午 — go, mezzogiorno + 前 — zen, prima/davanti → 'prima di mezzogiorno', la mattina",
    "radicale": "午 — 十 (dieci) · 前 — 刀 (coltello)",
    "tratti": "午 4 · 前 9",
@@ -416,6 +436,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "午 — go, mezzogiorno + 後 — go, dopo/dietro → 'dopo mezzogiorno', il pomeriggio",
    "radicale": "午 — 十 (dieci) · 後 — 彳 (camminare)",
    "tratti": "午 4 · 後 9",
@@ -436,6 +457,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "曜 — you, astro (i sette astri) + 日 — bi, giorno → 'giorno dell'astro', il giorno della settimana",
    "radicale": "曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "曜 18 · 日 4",
@@ -457,6 +479,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "火 — fuoco",
    "tratti": "4",
@@ -478,6 +501,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "水 — acqua",
    "tratti": "4",
@@ -499,6 +523,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "4",
@@ -520,6 +545,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "金 — metallo (oro)",
    "tratti": "8",
@@ -541,6 +567,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "",
    "radicale": "土 — terra",
    "tratti": "3",
@@ -561,6 +588,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "一 — tsui, uno + 日 — tachi, giorno → lettura irregolare 'tsuitachi' (da 'tsukitachi', il sorgere della luna): il 1º del mese",
    "radicale": "一 — 一 (uno) · 日 — 日 (sole)",
    "tratti": "一 1 · 日 4",
@@ -581,6 +609,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Lezione 5",
    "composizione": "二 — ha, due + 十 — tsu, dieci + 日 — ka, giorno → lettura irregolare 'hatsuka' (da 'hatatsuka'): il 20 del mese",
    "radicale": "二 — 二 (due) · 十 — 十 (dieci) · 日 — 日 (sole)",
    "tratti": "二 2 · 十 2 · 日 4",
@@ -601,6 +630,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "2",
@@ -621,6 +651,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "一 — hito, uno + 人 — ri, persona → 'una persona' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)",
    "radicale": "一 — 一 (uno) · 人 — 人 (persona)",
    "tratti": "一 1 · 人 2",
@@ -641,6 +672,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "二 — futa, due + 人 — ri, persona → 'due persone' (la lettura 'ri' di 人 è speciale, si usa solo in ひとり e ふたり)",
    "radicale": "二 — 二 (due) · 人 — 人 (persona)",
    "tratti": "二 2 · 人 2",
@@ -661,6 +693,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "田 — campo di riso",
    "tratti": "7",
@@ -681,6 +714,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "女 — donna",
    "tratti": "3",
@@ -701,6 +735,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "子 — bambino",
    "tratti": "3",
@@ -721,6 +756,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "6",
@@ -741,6 +777,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "父 — padre",
    "tratti": "4",
@@ -761,6 +798,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "母 — madre",
    "tratti": "5",
@@ -781,6 +819,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "儿 — gambe (uomo)",
    "tratti": "5",
@@ -801,6 +840,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "女 — donna",
    "tratti": "8",
@@ -821,6 +861,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "弓 — arco",
    "tratti": "7",
@@ -841,6 +882,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "女 — donna",
    "tratti": "8",
@@ -861,6 +903,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "子 — bambino",
    "tratti": "8",
@@ -881,6 +924,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "学 — gaku, studiare + 生 — sei, vita → 'chi vive di studio', lo studente",
    "radicale": "学 — 子 (bambino) · 生 — 生 (vita)",
    "tratti": "学 8 · 生 5",
@@ -901,6 +945,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "大 — dai, grande + 学 — gaku, studiare → 'grande studio', l'università",
    "radicale": "大 — 大 (grande) · 学 — 子 (bambino)",
    "tratti": "大 3 · 学 8",
@@ -921,6 +966,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "学 — gaku, studiare + 校 — kou, scuola → 'luogo dello studio', la scuola",
    "radicale": "学 — 子 (bambino) · 校 — 木 (albero)",
    "tratti": "学 8 · 校 10",
@@ -941,6 +987,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "先 — sen, prima + 生 — sei, vita → 'chi è nato prima (di te)', l'insegnante",
    "radicale": "先 — 儿 (gambe) · 生 — 生 (vita)",
    "tratti": "先 6 · 生 5",
@@ -961,6 +1008,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "馬 — cavallo",
    "tratti": "14",
@@ -981,6 +1029,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "广 — tetto (pendio)",
    "tratti": "8",
@@ -1001,6 +1050,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "囗 — recinto",
    "tratti": "8",
@@ -1021,6 +1071,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "7",
@@ -1041,6 +1092,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Lezione 6",
    "composizione": "",
    "radicale": "示 — altare",
    "tratti": "7",
@@ -1061,6 +1113,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 4",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "5",
@@ -1081,6 +1134,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "食 — mangiare",
    "tratti": "9",
@@ -1101,6 +1155,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "食 — mangiare",
    "tratti": "12",
@@ -1121,6 +1176,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "食 — mangiare",
    "tratti": "12",
@@ -1141,6 +1197,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "米 — riso",
    "tratti": "6",
@@ -1161,6 +1218,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "肉 — carne",
    "tratti": "6",
@@ -1181,6 +1239,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "魚 — pesce",
    "tratti": "11",
@@ -1201,6 +1260,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "艸 — erba",
    "tratti": "9",
@@ -1221,6 +1281,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "雨 — pioggia",
    "tratti": "13",
@@ -1241,6 +1302,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "車 — carro (veicolo)",
    "tratti": "7",
@@ -1261,6 +1323,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "12",
@@ -1281,6 +1344,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "6",
@@ -1301,6 +1365,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "言 — parola",
    "tratti": "14",
@@ -1321,6 +1386,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "見 — vedere",
    "tratti": "7",
@@ -1341,6 +1407,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "曰 — parlare",
    "tratti": "10",
@@ -1361,6 +1428,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "貝 — conchiglia",
    "tratti": "12",
@@ -1381,6 +1449,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "食 — tabe, mangiare + 物 — mono, cosa → 'cosa da mangiare', il cibo",
    "radicale": "食 — 食 (mangiare) · 物 — 牛 (mucca)",
    "tratti": "食 9 · 物 8",
@@ -1401,6 +1470,7 @@
    "categorie": [
     "cibo"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "飲 — nomi, bere + 物 — mono, cosa → 'cosa da bere', la bevanda",
    "radicale": "飲 — 食 (mangiare) · 物 — 牛 (mucca)",
    "tratti": "飲 12 · 物 8",
@@ -1421,6 +1491,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "買 — kai, comprare + 物 — mono, cosa → 'cosa da comprare', la spesa",
    "radicale": "買 — 貝 (conchiglia) · 物 — 牛 (mucca)",
    "tratti": "買 12 · 物 8",
@@ -1441,6 +1512,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Lezione 7",
    "composizione": "",
    "radicale": "牛 — mucca",
    "tratti": "8",
@@ -1461,6 +1533,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "9",
@@ -1481,6 +1554,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1501,6 +1575,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1521,6 +1596,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "得 — toku, ottenere + 意 — i, pensiero → il pensiero che ottiene risultati: ciò in cui sei bravo",
    "radicale": "得 — 彳 (camminare) · 意 — 心 (cuore)",
    "tratti": "得 11 · 意 13",
@@ -1541,6 +1617,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "最 — sai, il più + 近 — kin, vicino → il più vicino nel tempo: di recente",
    "radicale": "最 — 曰 (parlare) · 近 — 辶 (camminare)",
    "tratti": "最 12 · 近 7",
@@ -1561,6 +1638,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1581,6 +1659,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1601,6 +1680,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1621,6 +1701,7 @@
    "categorie": [
     "scuola"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "高 — kou, alto + 校 — kou, scuola → la scuola alta: il liceo",
    "radicale": "高 — 高 (alto) · 校 — 木 (albero)",
    "tratti": "高 10 · 校 10",
@@ -1641,6 +1722,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "原 — gen, origine + 因 — in, causa → origine e causa: il perché di un problema",
    "radicale": "原 — 厂 (pendio) · 因 — 囗 (recinto)",
    "tratti": "原 10 · 因 6",
@@ -1661,6 +1743,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1681,6 +1764,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "残 — zan, restare + 穢 — e, impuro → impurità che resta: la maledizione che rimane in un luogo",
    "radicale": "残 — 歹 (ossa) · 穢 — 禾 (grano)",
    "tratti": "残 10 · 穢 18",
@@ -1701,6 +1785,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "心 — cuore",
    "tratti": "5",
@@ -1721,6 +1806,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "5",
@@ -1741,6 +1827,7 @@
    "categorie": [
     "persone"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "仕 — shi, servire + 事 — goto, cosa → servire le cose da fare: il lavoro",
    "radicale": "仕 — 人 (persona) · 事 — 亅 (gancio)",
    "tratti": "仕 5 · 事 8",
@@ -1761,6 +1848,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "海 — kai, mare + 外 — gai, fuori → fuori dal mare: l'estero",
    "radicale": "海 — 水 (acqua) · 外 — 夕 (sera)",
    "tratti": "海 9 · 外 5",
@@ -1781,6 +1869,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "大 — dai, grande + 事 — ji, cosa → grande cosa: ciò che conta",
    "radicale": "大 — 大 (grande) · 事 — 亅 (gancio)",
    "tratti": "大 3 · 事 8",
@@ -1801,6 +1890,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "手 — mano",
    "tratti": "9",
@@ -1821,6 +1911,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "複 — fuku, doppio + 雑 — zatsu, misto → doppio e misto: complicato",
    "radicale": "複 — 衣 (vestito) · 雑 — 隹 (uccello)",
    "tratti": "複 14 · 雑 14",
@@ -1841,6 +1932,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1861,6 +1953,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "7",
@@ -1881,6 +1974,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "木 — albero",
    "tratti": "9",
@@ -1901,6 +1995,7 @@
    "categorie": [
     "verbi"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "辶 — camminare",
    "tratti": "13",
@@ -1921,6 +2016,7 @@
    "categorie": [
     "oggetti"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "商 — shou, commercio + 品 — hin, articolo → articolo di commercio: il prodotto",
    "radicale": "商 — 口 (bocca) · 品 — 口 (bocca)",
    "tratti": "商 11 · 品 9",
@@ -1941,6 +2037,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1961,6 +2058,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole ostiche",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -1981,6 +2079,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "苦 — niga, amaro + 手 — te, mano → mano amara: ciò che non ti riesce",
    "radicale": "苦 — 艸 (erba) · 手 — 手 (mano)",
    "tratti": "苦 8 · 手 4",
@@ -2001,6 +2100,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2021,6 +2121,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2041,6 +2142,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2061,6 +2163,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2081,6 +2184,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "大 — tai, grande + 切 — setsu, intenso → grande intensità: prezioso",
    "radicale": "大 — 大 (grande) · 切 — 刀 (coltello)",
    "tratti": "大 3 · 切 4",
@@ -2101,6 +2205,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "石 — pietra",
    "tratti": "12",
@@ -2121,6 +2226,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "口 — bocca",
    "tratti": "6",
@@ -2141,6 +2247,7 @@
    "categorie": [
     "espressioni"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2161,6 +2268,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2181,6 +2289,7 @@
    "categorie": [
     "luoghi"
    ],
+   "gruppo": "Parole compagne",
    "composizione": "都 — to, capitale + 市 — shi, città → 'città capitale', la città",
    "radicale": "都 — 邑 (città) · 市 — 巾 (tessuto)",
    "tratti": "都 11 · 市 5",
@@ -2201,6 +2310,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "今 — ima, ora + 日 — hi, giorno → 'il giorno di ora', oggi (lettura speciale きょう)",
    "radicale": "今 — 人 (persona) · 日 — 日 (sole)",
    "tratti": "今 4 · 日 4",
@@ -2221,6 +2331,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "明 — mei, chiaro + 日 — hi, giorno → 'il giorno luminoso che viene', domani",
    "radicale": "明 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "明 8 · 日 4",
@@ -2241,6 +2352,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "昨 — saku, ieri + 日 — hi, giorno → 'il giorno di ieri', ieri",
    "radicale": "昨 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "昨 9 · 日 4",
@@ -2261,6 +2373,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "明 — mei, chiaro + 後 — go, dopo + 日 — hi, giorno → 'il giorno dopo domani'",
    "radicale": "明 — 日 (sole) · 後 — 彳 (passo) · 日 — 日 (sole)",
    "tratti": "明 8 · 後 9 · 日 4",
@@ -2281,6 +2394,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "一 — ichi, uno + 昨 — saku, ieri + 日 — hi, giorno → 'un giorno prima di ieri'",
    "radicale": "一 — 一 (uno) · 昨 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "一 1 · 昨 9 · 日 4",
@@ -2301,6 +2415,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "毎 — mai, ogni + 日 — hi, giorno → 'ogni giorno'",
    "radicale": "毎 — 毋 (divieto) · 日 — 日 (sole)",
    "tratti": "毎 6 · 日 4",
@@ -2321,6 +2436,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "週 — shuu, settimana + 末 — matsu, fine → 'la fine della settimana'",
    "radicale": "週 — 辶 (cammino) · 末 — 木 (albero)",
    "tratti": "週 11 · 末 5",
@@ -2341,6 +2457,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "平 — hei, piatto, normale + 日 — hi, giorno → 'giorno normale', feriale",
    "radicale": "平 — 干 (scudo) · 日 — 日 (sole)",
    "tratti": "平 5 · 日 4",
@@ -2361,6 +2478,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "",
    "radicale": "月 — luna",
    "tratti": "12",
@@ -2381,6 +2499,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "9",
@@ -2401,6 +2520,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "夕 — yuu, sera + 方 — kata, direzione, lato → 'il lato della sera', il tramonto",
    "radicale": "夕 — 夕 (sera) · 方 — 方 (direzione)",
    "tratti": "夕 3 · 方 4",
@@ -2421,6 +2541,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "12",
@@ -2441,6 +2562,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni e parti del giorno",
    "composizione": "",
    "radicale": "夕 — sera",
    "tratti": "8",
@@ -2461,6 +2583,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "今 — kon, questo, ora + 週 — shuu, settimana → 'questa settimana'",
    "radicale": "今 — 人 (persona) · 週 — 辶 (cammino)",
    "tratti": "今 4 · 週 11",
@@ -2481,6 +2604,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "来 — rai, venire + 週 — shuu, settimana → 'la settimana che viene'",
    "radicale": "来 — 人 (persona) · 週 — 辶 (cammino)",
    "tratti": "来 7 · 週 11",
@@ -2501,6 +2625,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "先 — sen, prima + 週 — shuu, settimana → 'la settimana prima'",
    "radicale": "先 — 儿 (gambe) · 週 — 辶 (cammino)",
    "tratti": "先 6 · 週 11",
@@ -2521,6 +2646,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "毎 — mai, ogni + 週 — shuu, settimana → 'ogni settimana'",
    "radicale": "毎 — 毋 (divieto) · 週 — 辶 (cammino)",
    "tratti": "毎 6 · 週 11",
@@ -2541,6 +2667,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "今 — kon, questo + 月 — getsu, mese → 'questo mese'",
    "radicale": "今 — 人 (persona) · 月 — 月 (luna)",
    "tratti": "今 4 · 月 4",
@@ -2561,6 +2688,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "来 — rai, venire + 月 — getsu, mese → 'il mese che viene'",
    "radicale": "来 — 人 (persona) · 月 — 月 (luna)",
    "tratti": "来 7 · 月 4",
@@ -2581,6 +2709,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "先 — sen, prima + 月 — getsu, mese → 'il mese prima'",
    "radicale": "先 — 儿 (gambe) · 月 — 月 (luna)",
    "tratti": "先 6 · 月 4",
@@ -2601,6 +2730,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "毎 — mai, ogni + 月 — tsuki, mese → 'ogni mese'",
    "radicale": "毎 — 毋 (divieto) · 月 — 月 (luna)",
    "tratti": "毎 6 · 月 4",
@@ -2621,6 +2751,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "今 — ima, ora + 年 — toshi, anno → 'l'anno di ora', quest'anno (lettura speciale ことし)",
    "radicale": "今 — 人 (persona) · 年 — 干 (scudo)",
    "tratti": "今 4 · 年 6",
@@ -2641,6 +2772,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "来 — rai, venire + 年 — nen, anno → 'l'anno che viene'",
    "radicale": "来 — 人 (persona) · 年 — 干 (scudo)",
    "tratti": "来 7 · 年 6",
@@ -2661,6 +2793,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "去 — kyo, andato via + 年 — nen, anno → 'l'anno andato via'",
    "radicale": "去 — 厶 (privato) · 年 — 干 (scudo)",
    "tratti": "去 5 · 年 6",
@@ -2681,6 +2814,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Settimane, mesi, anni",
    "composizione": "毎 — mai, ogni + 年 — toshi, anno → 'ogni anno'",
    "radicale": "毎 — 毋 (divieto) · 年 — 干 (scudo)",
    "tratti": "毎 6 · 年 6",
@@ -2701,6 +2835,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "時 — ji, ora + 間 — kan, intervallo → 'l'intervallo delle ore', il tempo",
    "radicale": "時 — 日 (sole) · 間 — 門 (porta)",
    "tratti": "時 10 · 間 12",
@@ -2721,6 +2856,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "",
    "radicale": "禾 — grano",
    "tratti": "9",
@@ -2741,6 +2877,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "",
    "radicale": "十 — dieci",
    "tratti": "5",
@@ -2761,6 +2898,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "週 — shuu, settimana + 間 — kan, intervallo → 'intervallo di settimane', durata in settimane",
    "radicale": "週 — 辶 (cammino) · 間 — 門 (porta)",
    "tratti": "週 11 · 間 12",
@@ -2781,6 +2919,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "",
    "radicale": "月 — luna",
    "tratti": "4",
@@ -2801,6 +2940,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "年 — nen, anno + 間 — kan, intervallo → 'intervallo di anni'",
    "radicale": "年 — 干 (scudo) · 間 — 門 (porta)",
    "tratti": "年 6 · 間 12",
@@ -2821,6 +2961,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Durate",
    "composizione": "一 — ichi, uno + 日 — nichi, giorno + 中 — juu, dentro, tutto → 'dentro un intero giorno'",
    "radicale": "一 — 一 (uno) · 日 — 日 (sole) · 中 — 丨 (tratto verticale)",
    "tratti": "一 1 · 日 4 · 中 4",
@@ -2842,6 +2983,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2863,6 +3005,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2884,6 +3027,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "10",
@@ -2905,6 +3049,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2926,6 +3071,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2947,6 +3093,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Frequenza",
    "composizione": "全 — zen, tutto + 然 — zen, così → 'del tutto così', per niente (con negazione)",
    "radicale": "全 — 入 (entrare) · 然 — 灬 (fuoco)",
    "tratti": "全 6 · 然 12",
@@ -2968,6 +3115,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -2989,6 +3137,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3010,6 +3159,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3031,6 +3181,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3052,6 +3203,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3073,6 +3225,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3094,6 +3247,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Momento",
    "composizione": "",
    "radicale": "",
    "tratti": "",
@@ -3115,6 +3269,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Stagioni",
    "composizione": "季 — ki, stagione + 節 — setsu, nodo, periodo → 'il periodo della stagione'",
    "radicale": "季 — 子 (bambino) · 節 — 竹 (bambù)",
    "tratti": "季 8 · 節 13",
@@ -3136,6 +3291,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Stagioni",
    "composizione": "",
    "radicale": "日 — sole",
    "tratti": "9",
@@ -3157,6 +3313,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Stagioni",
    "composizione": "",
    "radicale": "夊 — passo",
    "tratti": "10",
@@ -3178,6 +3335,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Stagioni",
    "composizione": "",
    "radicale": "禾 — grano",
    "tratti": "9",
@@ -3199,6 +3357,7 @@
     "tempo",
     "natura"
    ],
+   "gruppo": "Stagioni",
    "composizione": "",
    "radicale": "冫 — ghiaccio",
    "tratti": "5",
@@ -3219,6 +3378,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "月 — getsu, luna + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno della Luna'",
    "radicale": "月 — 月 (luna) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "月 4 · 曜 18 · 日 4",
@@ -3239,6 +3399,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "火 — ka, fuoco + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Fuoco'",
    "radicale": "火 — 火 (fuoco) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "火 4 · 曜 18 · 日 4",
@@ -3259,6 +3420,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "水 — sui, acqua + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno dell'Acqua'",
    "radicale": "水 — 水 (acqua) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "水 4 · 曜 18 · 日 4",
@@ -3279,6 +3441,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "木 — moku, legno + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Legno'",
    "radicale": "木 — 木 (albero) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "木 4 · 曜 18 · 日 4",
@@ -3299,6 +3462,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "金 — kin, oro + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno dell'Oro'",
    "radicale": "金 — 金 (oro) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "金 8 · 曜 18 · 日 4",
@@ -3319,6 +3483,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "土 — do, terra + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno della Terra'",
    "radicale": "土 — 土 (terra) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "土 3 · 曜 18 · 日 4",
@@ -3339,6 +3504,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "日 — nichi, sole + 曜 — you, giorno della settimana + 日 — bi, giorno → 'il giorno del Sole'",
    "radicale": "日 — 日 (sole) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "日 4 · 曜 18 · 日 4",
@@ -3359,6 +3525,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Giorni della settimana",
    "composizione": "何 — nan, che cosa + 曜 — you, giorno della settimana + 日 — bi, giorno → 'che giorno della settimana?'",
    "radicale": "何 — 人 (persona) · 曜 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "何 7 · 曜 18 · 日 4",
@@ -3379,6 +3546,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "今 — ima, ora + 朝 — asa, mattina → 'la mattina di ora', stamattina (lettura speciale けさ)",
    "radicale": "今 — 人 (persona) · 朝 — 月 (luna)",
    "tratti": "今 4 · 朝 12",
@@ -3399,6 +3567,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "今 — kon, questo + 晩 — ban, sera → 'questa sera'",
    "radicale": "今 — 人 (persona) · 晩 — 日 (sole)",
    "tratti": "今 4 · 晩 12",
@@ -3419,6 +3588,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "今 — kon, questo + 夜 — ya, notte → 'questa notte'",
    "radicale": "今 — 人 (persona) · 夜 — 夕 (sera)",
    "tratti": "今 4 · 夜 8",
@@ -3439,6 +3609,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "昨 — saku, ieri + 夜 — ya, notte → 'la notte di ieri', ieri sera (lettura speciale ゆうべ)",
    "radicale": "昨 — 日 (sole) · 夜 — 夕 (sera)",
    "tratti": "昨 9 · 夜 8",
@@ -3459,6 +3630,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "真 — ma, vero + 夜 — yo, notte + 中 — naka, mezzo → 'il vero mezzo della notte'",
    "radicale": "真 — 目 (occhio) · 夜 — 夕 (sera) · 中 — 丨 (tratto verticale)",
    "tratti": "真 10 · 夜 8 · 中 4",
@@ -3479,6 +3651,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "正 — shou, esatto + 午 — go, mezzogiorno → 'il mezzogiorno esatto'",
    "radicale": "正 — 止 (fermarsi) · 午 — 十 (dieci)",
    "tratti": "正 5 · 午 4",
@@ -3499,6 +3672,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "昼 — hiru, giorno + 間 — ma, intervallo → 'l'intervallo del giorno', le ore di luce",
    "radicale": "昼 — 日 (sole) · 間 — 門 (porta)",
    "tratti": "昼 9 · 間 12",
@@ -3520,6 +3694,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "昼 — hiru, pranzo + 休 — yasu, riposare → 'il riposo del pranzo', pausa pranzo",
    "radicale": "昼 — 日 (sole) · 休 — 人 (persona)",
    "tratti": "昼 9 · 休 6",
@@ -3541,6 +3716,7 @@
     "tempo",
     "espressioni"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "6",
@@ -3561,6 +3737,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "休 — kyuu, riposo + 日 — jitsu, giorno → 'giorno di riposo'",
    "radicale": "休 — 人 (persona) · 日 — 日 (sole)",
    "tratti": "休 6 · 日 4",
@@ -3581,6 +3758,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "祝 — shuku, celebrare + 日 — jitsu, giorno → 'giorno da celebrare', festa",
    "radicale": "祝 — 示 (altare) · 日 — 日 (sole)",
    "tratti": "祝 9 · 日 4",
@@ -3601,6 +3779,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "連 — ren, in fila + 休 — kyuu, riposo → 'riposi in fila', il ponte",
    "radicale": "連 — 辶 (cammino) · 休 — 人 (persona)",
    "tratti": "連 10 · 休 6",
@@ -3621,6 +3800,7 @@
    "categorie": [
     "tempo"
    ],
+   "gruppo": "Sera, notte e festività",
    "composizione": "年 — nen, anno + 末 — matsu, fine → 'la fine dell'anno'",
    "radicale": "年 — 干 (scudo) · 末 — 木 (albero)",
    "tratti": "年 6 · 末 5",
