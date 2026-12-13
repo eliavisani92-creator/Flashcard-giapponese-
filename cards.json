@@ -1,6 +1,6 @@
 {
- "version": 9,
- "updated": "2026-12-12",
+ "version": 10,
+ "updated": "2026-12-13",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -5214,6 +5214,534 @@
    "altri_esempi": "お子さん (おこさん) tuo figlio, tua figlia — 子供部屋 (こどもべや) cameretta — 女の子 (おんなのこ) bambina, ragazza",
    "jlpt": "N5",
    "trucco": "子 (bambino) + 供 (compagno): i bambini sono i piccoli compagni di casa.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-上-うえ / じょう",
+   "kanji": "上",
+   "lettura": "うえ / じょう",
+   "romaji": "ue / jou",
+   "significato": "sopra; su",
+   "esempio": "机の上に本があります (つくえのうえにほんがあります) sul tavolo c'è un libro — 上手 (じょうず) bravo, abile",
+   "nota": "うえ da solo o dopo の (机の上); じょう nei composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "3",
+   "altri_esempi": "上着 (うわぎ) giacca — 上げる (あげる) alzare, dare — 以上 (いじょう) più di, almeno",
+   "jlpt": "N5",
+   "trucco": "Una linea di base con un tratto che sale sopra: la cosa sta SOPRA la linea.",
+   "simili": "下 (した, sotto): in 上 il tratto corto sta sopra la linea, in 下 sta sotto."
+  },
+  {
+   "id": "elia-kanji-下-した / か",
+   "kanji": "下",
+   "lettura": "した / か",
+   "romaji": "shita / ka",
+   "significato": "sotto; giù",
+   "esempio": "机の下に猫がいます (つくえのしたにねこがいます) sotto il tavolo c'è un gatto — 地下 (ちか) sotterraneo",
+   "nota": "した da solo o dopo の (机の下); か nei composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "一 — uno",
+   "tratti": "3",
+   "altri_esempi": "下げる (さげる) abbassare — 下手 (へた) scarso, non bravo — 下さい (ください) per favore, dammi",
+   "jlpt": "N5",
+   "trucco": "Una linea di base con un tratto che scende sotto: la cosa sta SOTTO la linea.",
+   "simili": "上 (うえ, sopra): in 下 il tratto corto sta sotto la linea, in 上 sta sopra."
+  },
+  {
+   "id": "elia-kanji-入-はいる / にゅう",
+   "kanji": "入",
+   "lettura": "はいる / にゅう",
+   "romaji": "hairu / nyuu",
+   "significato": "entrare; mettere dentro",
+   "esempio": "部屋に入ります (へやにはいります) entro nella stanza — 入口 (いりぐち) entrata",
+   "nota": "はいる = entrare (intransitivo); 入れる (いれる) = mettere dentro",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "入 — entrare",
+   "tratti": "2",
+   "altri_esempi": "入れる (いれる) mettere dentro — 入学 (にゅうがく) iscrizione a scuola — 気に入る (きにいる) piacere, andare a genio",
+   "jlpt": "N5",
+   "trucco": "Due tratti che si infilano uno nell'altro come una freccia che ENTRA in una fessura.",
+   "simili": "人 (ひと, persona): in 入 il tratto di destra si allunga e incrocia l'altro — la persona sta in piedi, l'entrata si infila dentro."
+  },
+  {
+   "id": "elia-kanji-円-えん / まるい",
+   "kanji": "円",
+   "lettura": "えん / まるい",
+   "romaji": "en / marui",
+   "significato": "yen; cerchio, rotondo",
+   "esempio": "千円です (せんえんです) sono mille yen — 丸い円 (まるいえん) un cerchio rotondo",
+   "nota": "えん è la moneta giapponese, sempre dopo un numero (百円, 千円)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "numeri"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "冂 — recinto aperto",
+   "tratti": "4",
+   "altri_esempi": "百円 (ひゃくえん) cento yen — 円い (まるい) rotondo — 一万円 (いちまんえん) diecimila yen",
+   "jlpt": "N5",
+   "trucco": "Un recinto quasi chiuso, come una moneta vista di fronte: lo yen è rotondo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-出-でる / しゅつ",
+   "kanji": "出",
+   "lettura": "でる / しゅつ",
+   "romaji": "deru / shutsu",
+   "significato": "uscire; tirare fuori",
+   "esempio": "家を出ます (いえをでます) esco di casa — 出口 (でぐち) uscita",
+   "nota": "でる = uscire (intransitivo); 出す (だす) = tirare fuori, spedire",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "凵 — contenitore aperto",
+   "tratti": "5",
+   "altri_esempi": "出す (だす) tirare fuori — 出かける (でかける) uscire (per andare da qualche parte) — 思い出す (おもいだす) ricordare",
+   "jlpt": "N5",
+   "trucco": "Due montagne 山 una sull'altra che spuntano fuori dal contenitore: qualcosa ESCE e si fa vedere.",
+   "simili": "山 (やま, montagna): 出 è come due 山 impilate che escono; 山 da sola è una montagna sola."
+  },
+  {
+   "id": "elia-kanji-北-きた / ほく",
+   "kanji": "北",
+   "lettura": "きた / ほく",
+   "romaji": "kita / hoku",
+   "significato": "nord",
+   "esempio": "北は寒いです (きたはさむいです) il nord è freddo — 北海道 (ほっかいどう) Hokkaido",
+   "nota": "きた da solo; ほく nei nomi di luogo e composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "匕 — cucchiaio, persona seduta",
+   "tratti": "5",
+   "altri_esempi": "北口 (きたぐち) uscita nord — 東北 (とうほく) Tohoku, nord-est del Giappone — 北風 (きたかぜ) vento del nord",
+   "jlpt": "N5",
+   "trucco": "Due persone sedute schiena contro schiena guardano in direzioni opposte: quella che volta le spalle al sud guarda a NORD.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-南-みなみ / なん",
+   "kanji": "南",
+   "lettura": "みなみ / なん",
+   "romaji": "minami / nan",
+   "significato": "sud",
+   "esempio": "南は暖かいです (みなみはあたたかいです) il sud è caldo — 南口 (みなみぐち) uscita sud",
+   "nota": "みなみ da solo; なん nei composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "十 — dieci",
+   "tratti": "9",
+   "altri_esempi": "南アメリカ (みなみアメリカ) Sud America — 東南 (とうなん) sud-est — 南風 (みなみかぜ) vento del sud",
+   "jlpt": "N5",
+   "trucco": "Una pianta che cresce rigogliosa dentro una serra: al SUD fa caldo e le piante crescono.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-友-とも / ゆう",
+   "kanji": "友",
+   "lettura": "とも / ゆう",
+   "romaji": "tomo / yuu",
+   "significato": "amico",
+   "esempio": "友達と遊びます (ともだちとあそびます) gioco con un amico — 友人 (ゆうじん) amico (formale)",
+   "nota": "Da solo si dice quasi sempre 友達 (ともだち); とも è letterario",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "又 — mano",
+   "tratti": "4",
+   "altri_esempi": "友達 (ともだち) amico — 友人 (ゆうじん) amico — 親友 (しんゆう) migliore amico",
+   "jlpt": "N5",
+   "trucco": "Due mani che si stringono e si aiutano: gli AMICI si danno la mano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-右-みぎ / う",
+   "kanji": "右",
+   "lettura": "みぎ / う",
+   "romaji": "migi / u",
+   "significato": "destra",
+   "esempio": "右に曲がります (みぎにまがります) giro a destra — 右手 (みぎて) mano destra",
+   "nota": "みぎ da solo e nei composti comuni; う in parole formali come 右折",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "5",
+   "altri_esempi": "右側 (みぎがわ) lato destro — 右手 (みぎて) mano destra — 左右 (さゆう) sinistra e destra",
+   "jlpt": "N5",
+   "trucco": "Una mano sopra la bocca 口: con la mano DESTRA porti il cibo alla bocca.",
+   "simili": "左 (ひだり, sinistra): 右 ha la bocca 口 sotto la mano, 左 ha il lavoro 工 — destra per mangiare, sinistra per lavorare."
+  },
+  {
+   "id": "elia-kanji-名-な / めい",
+   "kanji": "名",
+   "lettura": "な / めい",
+   "romaji": "na / mei",
+   "significato": "nome; famoso",
+   "esempio": "名前は何ですか (なまえはなんですか) come ti chiami? — 有名 (ゆうめい) famoso",
+   "nota": "な in 名前 (なまえ); めい nei composti come 有名",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "6",
+   "altri_esempi": "名前 (なまえ) nome — 有名 (ゆうめい) famoso — 名刺 (めいし) biglietto da visita",
+   "jlpt": "N5",
+   "trucco": "La sera 夕 è buio e non ci si vede: si dice il proprio NOME con la bocca 口 per farsi riconoscere.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-天-てん / あま",
+   "kanji": "天",
+   "lettura": "てん / あま",
+   "romaji": "ten / ama",
+   "significato": "cielo",
+   "esempio": "天気がいいです (てんきがいいです) il tempo è bello — 天ぷら (てんぷら) tempura",
+   "nota": "てん nei composti; あま in parole antiche come 天の川 (via Lattea)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "大 — grande",
+   "tratti": "4",
+   "altri_esempi": "天気 (てんき) tempo atmosferico — 天国 (てんごく) paradiso — 天才 (てんさい) genio",
+   "jlpt": "N5",
+   "trucco": "大 (grande, una persona a braccia aperte) con una linea sopra la testa: sopra l'uomo c'è il CIELO.",
+   "simili": "大 (おおきい, grande): 天 ha una linea in più sopra — il cielo sta sopra il grande uomo."
+  },
+  {
+   "id": "elia-kanji-小-ちいさい / しょう",
+   "kanji": "小",
+   "lettura": "ちいさい / しょう",
+   "romaji": "chiisai / shou",
+   "significato": "piccolo",
+   "esempio": "小さい犬 (ちいさいいぬ) un cane piccolo — 小学校 (しょうがっこう) scuola elementare",
+   "nota": "ちいさい è l'aggettivo; しょう e こ- nei composti (小学校, 小鳥)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "oggetti"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "小 — piccolo",
+   "tratti": "3",
+   "altri_esempi": "小学校 (しょうがっこう) scuola elementare — 小鳥 (ことり) uccellino — 小説 (しょうせつ) romanzo",
+   "jlpt": "N5",
+   "trucco": "Un tratto centrale con due goccioline ai lati, tutto in miniatura: PICCOLO.",
+   "simili": "大 (おおきい, grande): 大 allarga braccia e gambe, 小 si stringe in tre tratti minuti."
+  },
+  {
+   "id": "elia-kanji-山-やま / さん",
+   "kanji": "山",
+   "lettura": "やま / さん",
+   "romaji": "yama / san",
+   "significato": "montagna",
+   "esempio": "山に登ります (やまにのぼります) salgo in montagna — 富士山 (ふじさん) monte Fuji",
+   "nota": "やま da solo; さん dopo il nome di una montagna (富士山)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "natura",
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "山 — montagna",
+   "tratti": "3",
+   "altri_esempi": "富士山 (ふじさん) monte Fuji — 山道 (やまみち) sentiero di montagna — 火山 (かざん) vulcano",
+   "jlpt": "N5",
+   "trucco": "Tre picchi in fila: la MONTAGNA con la cima centrale più alta.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-川-かわ / せん",
+   "kanji": "川",
+   "lettura": "かわ / せん",
+   "romaji": "kawa / sen",
+   "significato": "fiume",
+   "esempio": "川で泳ぎます (かわでおよぎます) nuoto nel fiume — 川口 (かわぐち) foce del fiume",
+   "nota": "かわ da solo; せん nei nomi di fiume e composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "natura",
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "川 — fiume",
+   "tratti": "3",
+   "altri_esempi": "川辺 (かわべ) riva del fiume — 河川 (かせん) fiumi — 小川 (おがわ) ruscello",
+   "jlpt": "N5",
+   "trucco": "Tre linee che scorrono parallele: l'acqua del FIUME che fluisce.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-左-ひだり / さ",
+   "kanji": "左",
+   "lettura": "ひだり / さ",
+   "romaji": "hidari / sa",
+   "significato": "sinistra",
+   "esempio": "左に曲がります (ひだりにまがります) giro a sinistra — 左手 (ひだりて) mano sinistra",
+   "nota": "ひだり da solo e nei composti comuni; さ in 左右 (さゆう)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "工 — lavoro, strumento",
+   "tratti": "5",
+   "altri_esempi": "左側 (ひだりがわ) lato sinistro — 左手 (ひだりて) mano sinistra — 左右 (さゆう) sinistra e destra",
+   "jlpt": "N5",
+   "trucco": "Una mano sopra lo strumento 工: la mano SINISTRA tiene l'attrezzo mentre la destra lavora.",
+   "simili": "右 (みぎ, destra): 左 ha il lavoro 工 sotto la mano, 右 ha la bocca 口 — sinistra per lavorare, destra per mangiare."
+  },
+  {
+   "id": "elia-kanji-東-ひがし / とう",
+   "kanji": "東",
+   "lettura": "ひがし / とう",
+   "romaji": "higashi / tou",
+   "significato": "est",
+   "esempio": "東から日が昇ります (ひがしからひがのぼります) il sole sorge da est — 東京 (とうきょう) Tokyo",
+   "nota": "ひがし da solo; とう nei composti (東京 = capitale dell'est)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "木 — albero",
+   "tratti": "8",
+   "altri_esempi": "東京 (とうきょう) Tokyo — 東口 (ひがしぐち) uscita est — 東北 (とうほく) nord-est",
+   "jlpt": "N5",
+   "trucco": "Il sole 日 che sorge dietro l'albero 木: a EST il sole si alza tra gli alberi.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-気-き / け",
+   "kanji": "気",
+   "lettura": "き / け",
+   "romaji": "ki / ke",
+   "significato": "aria; spirito, umore",
+   "esempio": "元気です (げんきです) sto bene — 気持ち (きもち) sensazione, umore",
+   "nota": "き nei composti (天気, 元気); け in 気配 (presenza) e simili",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "气 — vapore, aria",
+   "tratti": "6",
+   "altri_esempi": "天気 (てんき) tempo atmosferico — 元気 (げんき) in forma, in salute — 気をつける (きをつける) fare attenzione",
+   "jlpt": "N5",
+   "trucco": "Vapore 气 che sale dal riso cotto: l'energia invisibile, l'ARIA e lo spirito.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-白-しろ / はく",
+   "kanji": "白",
+   "lettura": "しろ / はく",
+   "romaji": "shiro / haku",
+   "significato": "bianco",
+   "esempio": "白いシャツ (しろいシャツ) una camicia bianca — 白紙 (はくし) foglio bianco",
+   "nota": "しろ il colore, 白い (しろい) l'aggettivo; はく nei composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "oggetti"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "白 — bianco",
+   "tratti": "5",
+   "altri_esempi": "白い (しろい) bianco — 白髪 (しらが) capelli bianchi — 面白い (おもしろい) interessante, divertente",
+   "jlpt": "N5",
+   "trucco": "Il sole 日 con un raggio che spunta in cima: la luce più chiara, il BIANCO.",
+   "simili": "日 (ひ, sole/giorno): 白 è 日 con un tratto che esce in alto, come il primo raggio bianco dell'alba."
+  },
+  {
+   "id": "elia-kanji-聞-きく / ぶん",
+   "kanji": "聞",
+   "lettura": "きく / ぶん",
+   "romaji": "kiku / bun",
+   "significato": "ascoltare; chiedere",
+   "esempio": "音楽を聞きます (おんがくをききます) ascolto musica — 新聞 (しんぶん) giornale",
+   "nota": "きく = ascoltare e anche chiedere; 聞こえる = sentirsi, udirsi",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "耳 — orecchio",
+   "tratti": "14",
+   "altri_esempi": "新聞 (しんぶん) giornale — 聞こえる (きこえる) sentirsi — 聞き取る (ききとる) capire ascoltando",
+   "jlpt": "N5",
+   "trucco": "Un orecchio 耳 dentro il cancello 門: all'ingresso si ASCOLTA chi arriva e si CHIEDE chi è.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-行-いく / こう",
+   "kanji": "行",
+   "lettura": "いく / こう",
+   "romaji": "iku / kou",
+   "significato": "andare",
+   "esempio": "学校に行きます (がっこうにいきます) vado a scuola — 銀行 (ぎんこう) banca",
+   "nota": "いく è il verbo andare; こう nei composti (銀行, 旅行)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "行 — andare, strada",
+   "tratti": "6",
+   "altri_esempi": "行く (いく) andare — 旅行 (りょこう) viaggio — 銀行 (ぎんこう) banca",
+   "jlpt": "N5",
+   "trucco": "Un incrocio di strade visto dall'alto: si ANDA per la strada.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-西-にし / せい",
+   "kanji": "西",
+   "lettura": "にし / せい",
+   "romaji": "nishi / sei",
+   "significato": "ovest",
+   "esempio": "西に日が沈みます (にしにひがしずみます) il sole tramonta a ovest — 西口 (にしぐち) uscita ovest",
+   "nota": "にし da solo; せい e さい nei composti (西洋, 関西)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "西 — ovest",
+   "tratti": "6",
+   "altri_esempi": "西口 (にしぐち) uscita ovest — 関西 (かんさい) Kansai — 西洋 (せいよう) Occidente",
+   "jlpt": "N5",
+   "trucco": "Un uccello che torna nel nido la sera: a OVEST il sole tramonta e gli uccelli rientrano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-話-はなす / わ",
+   "kanji": "話",
+   "lettura": "はなす / わ",
+   "romaji": "hanasu / wa",
+   "significato": "parlare; racconto, storia",
+   "esempio": "友達と話します (ともだちとはなします) parlo con un amico — 電話 (でんわ) telefono",
+   "nota": "はなす = parlare; 話 (はなし) = discorso, storia; わ nei composti",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "verbi",
+    "scuola"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "言 — parola, dire",
+   "tratti": "13",
+   "altri_esempi": "話す (はなす) parlare — 電話 (でんわ) telefono — 会話 (かいわ) conversazione",
+   "jlpt": "N5",
+   "trucco": "Parole 言 che escono dalla bocca con la lingua che si muove: PARLARE e raccontare storie.",
+   "simili": "語 (ご, lingua): 話 è parlare e raccontare, 語 è la lingua come sistema (日本語)."
+  },
+  {
+   "id": "elia-kanji-語-ご / かたる",
+   "kanji": "語",
+   "lettura": "ご / かたる",
+   "romaji": "go / kataru",
+   "significato": "lingua; parola",
+   "esempio": "日本語を勉強します (にほんごをべんきょうします) studio giapponese — 英語 (えいご) inglese",
+   "nota": "ご dopo il nome di un paese = la sua lingua (日本語, 英語, イタリア語)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "scuola"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "言 — parola, dire",
+   "tratti": "14",
+   "altri_esempi": "日本語 (にほんご) lingua giapponese — 英語 (えいご) lingua inglese — 単語 (たんご) vocabolo, parola",
+   "jlpt": "N5",
+   "trucco": "Parole 言 dette da cinque bocche 口: tante parole insieme fanno una LINGUA.",
+   "simili": "話 (はなす, parlare): 語 è la lingua (日本語), 話 è l'atto di parlare e il racconto."
+  },
+  {
+   "id": "elia-kanji-長-ながい / ちょう",
+   "kanji": "長",
+   "lettura": "ながい / ちょう",
+   "romaji": "nagai / chou",
+   "significato": "lungo; capo, direttore",
+   "esempio": "長い髪 (ながいかみ) capelli lunghi — 社長 (しゃちょう) presidente, direttore",
+   "nota": "ながい = lungo; ちょう = capo nei titoli (社長, 校長)",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "oggetti"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "長 — lungo",
+   "tratti": "8",
+   "altri_esempi": "長い (ながい) lungo — 社長 (しゃちょう) presidente — 校長 (こうちょう) preside",
+   "jlpt": "N5",
+   "trucco": "Capelli lunghi che crescono e scendono: LUNGO. Chi ha i capelli lunghi è anche il capo anziano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-雨-あめ / う",
+   "kanji": "雨",
+   "lettura": "あめ / う",
+   "romaji": "ame / u",
+   "significato": "pioggia",
+   "esempio": "雨が降ります (あめがふります) piove — 雨の日 (あめのひ) giorno di pioggia",
+   "nota": "あめ da solo; あま- in 雨具 (attrezzatura da pioggia); う nei composti formali",
+   "lezione": "jlpt-n5",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "JLPT N5",
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "8",
+   "altri_esempi": "雨の日 (あめのひ) giorno di pioggia — 大雨 (おおあめ) pioggia forte — 梅雨 (つゆ) stagione delle piogge",
+   "jlpt": "N5",
+   "trucco": "Una finestra con quattro gocce che cadono: la PIOGGIA vista da dentro casa.",
    "simili": ""
   }
  ]
