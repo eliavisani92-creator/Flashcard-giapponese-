@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "updated": "2026-12-14",
  "cards": [
   {
@@ -901,7 +901,7 @@
    "nota": "",
    "lezione": "lezione-6",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Lezione 6",
    "composizione": "",
@@ -922,7 +922,7 @@
    "nota": "",
    "lezione": "lezione-6",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Lezione 6",
    "composizione": "学 — gaku, studiare + 生 — sei, vita → 'chi vive di studio', lo studente",
@@ -943,7 +943,7 @@
    "nota": "",
    "lezione": "lezione-6",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Lezione 6",
    "composizione": "大 — dai, grande + 学 — gaku, studiare → 'grande studio', l'università",
@@ -964,7 +964,7 @@
    "nota": "がく + こう → がっこう: il く cade",
    "lezione": "lezione-6",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Lezione 6",
    "composizione": "学 — gaku, studiare + 校 — kou, scuola → 'luogo dello studio', la scuola",
@@ -985,7 +985,7 @@
    "nota": "",
    "lezione": "lezione-6",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Lezione 6",
    "composizione": "先 — sen, prima + 生 — sei, vita → 'chi è nato prima (di te)', l'insegnante",
@@ -1111,7 +1111,7 @@
    "nota": "",
    "lezione": "lezione-4",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 4",
    "composizione": "",
@@ -1279,7 +1279,7 @@
    "nota": "",
    "lezione": "lezione-7",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 7",
    "composizione": "",
@@ -1300,7 +1300,7 @@
    "nota": "Da solo くるま, nei composti シャ",
    "lezione": "lezione-7",
    "categorie": [
-    "oggetti",
+    "casa",
     "luoghi"
    ],
    "gruppo": "Lezione 7",
@@ -1322,7 +1322,7 @@
    "nota": "",
    "lezione": "lezione-7",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 7",
    "composizione": "",
@@ -1343,8 +1343,7 @@
    "nota": "",
    "lezione": "lezione-7",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 7",
    "composizione": "",
@@ -1491,7 +1490,7 @@
    "nota": "Verbo + 物 = cosa da [verbo]",
    "lezione": "lezione-7",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 7",
    "composizione": "買 — kai, comprare + 物 — mono, cosa → 'cosa da comprare', la spesa",
@@ -1512,7 +1511,7 @@
    "nota": "",
    "lezione": "lezione-7",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Lezione 7",
    "composizione": "",
@@ -1533,7 +1532,7 @@
    "nota": "Esiste anche il suffisso 〜ながら (mentre si fa): non confonderlo con questa parola",
    "lezione": "extra",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Parole ostiche",
    "composizione": "",
@@ -1702,7 +1701,7 @@
    "nota": "Abbreviazione di 高等学校 (こうとうがっこう)",
    "lezione": "extra",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "Parole ostiche",
    "composizione": "高 — kou, alto + 校 — kou, scuola → la scuola alta: il liceo",
@@ -2021,7 +2020,7 @@
    "nota": "È la merce in vendita in un negozio; 店 (みせ) è il negozio",
    "lezione": "extra",
    "categorie": [
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Parole ostiche",
    "composizione": "商 — shou, commercio + 品 — hin, articolo → articolo di commercio: il prodotto",
@@ -5601,7 +5600,7 @@
    "nota": "しろ il colore, 白い (しろい) l'aggettivo; はく nei composti",
    "lezione": "jlpt-n5",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "JLPT N5",
    "composizione": "",
@@ -5686,7 +5685,7 @@
    "lezione": "jlpt-n5",
    "categorie": [
     "verbi",
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "JLPT N5",
    "composizione": "",
@@ -5707,7 +5706,7 @@
    "nota": "ご dopo il nome di un paese = la sua lingua (日本語, 英語, イタリア語)",
    "lezione": "jlpt-n5",
    "categorie": [
-    "scuola"
+    "luoghi"
    ],
    "gruppo": "JLPT N5",
    "composizione": "",
@@ -5981,7 +5980,7 @@
    "nota": "Per gli animali domestici si usa います: 犬がいます, 猫がいます. Nei composti: 犬小屋 (いぬごや, cuccia)",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6002,7 +6001,7 @@
    "nota": "Il gatto che saluta nei negozi è il 招き猫 (まねきねこ). Nei composti: 子猫 (こねこ, gattino)",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6023,7 +6022,7 @@
    "nota": "Anche «pollo» come carne: 鶏肉 (とりにく). Nei composti: 小鳥 (ことり, uccellino)",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6044,7 +6043,7 @@
    "nota": "Nei composti: 競馬 (けいば, corse di cavalli). 馬鹿 (ばか, stupido) si scrive con 馬+鹿, ma è solo suono",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6065,7 +6064,7 @@
    "nota": "Il latte è 牛乳 (ぎゅうにゅう), parola da supermercato. Nei composti 牛 si legge ギュウ",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6086,7 +6085,7 @@
    "nota": "La carne di maiale è 豚肉 (ぶたにく). Il maialino salvadanaio è 豚の貯金箱 (ぶたのちょきんばこ)",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6107,7 +6106,7 @@
    "nota": "Spesso si scrive in kana: うさぎ. I conigli si contano con 羽 (わ), come gli uccelli: una vecchia storia di monaci che li spacciavano per volatili",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6128,7 +6127,7 @@
    "nota": "Il proverbio 猿も木から落ちる (さるもきからおちる): anche le scimmie cadono dagli alberi, cioè chiunque può sbagliare",
    "lezione": "animali",
    "categorie": [
-    "animali"
+    "natura"
    ],
    "gruppo": "Animali",
    "composizione": "",
@@ -6716,7 +6715,7 @@
    "nota": "赤 è il nome del colore, 赤い l'aggettivo in -i: 赤いシャツ (camicia rossa).",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6737,7 +6736,7 @@
    "nota": "青 nome del colore, 青い aggettivo. Copre anche alcuni verdi: 青信号 è il semaforo verde, 青りんご la mela verde.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6758,7 +6757,7 @@
    "nota": "黒 nome del colore, 黒い aggettivo in -i: 黒い髪 (capelli neri).",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6779,7 +6778,7 @@
    "nota": "Nome del colore: davanti a un nome si usa 緑の (non esiste 緑い). Anche 緑色 (みどりいろ), con 色 suffisso di colore.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6800,7 +6799,7 @@
    "nota": "Nome con 色 (colore) come suffisso. Eccezione utile: l'aggettivo è 黄色い, in -i, anche se nasce da un nome.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "黄 (ki, giallo) + 色 (iro, colore) → il colore giallo",
@@ -6821,7 +6820,7 @@
    "nota": "Nome con 色 suffisso di colore; aggettivo 茶色い, in -i come 黄色い. 茶 da solo è il tè.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "茶 (cha, tè) + 色 (iro, colore) → il colore del tè",
@@ -6842,7 +6841,7 @@
    "nota": "Prestito dall'inglese pink, in katakana: davanti a un nome ピンクの, non ピンクい. Il nome tradizionale è 桃色 (ももいろ).",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6863,7 +6862,7 @@
    "nota": "Nome del colore: davanti a un nome 紫の (non 紫い). Anche 紫色 (むらさきいろ), con 色 suffisso di colore.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "",
@@ -6884,7 +6883,7 @@
    "nota": "Nome con 色 suffisso di colore; davanti a un nome 灰色の. 灰 da solo è la cenere.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "灰 (hai, cenere) + 色 (iro, colore) → il colore della cenere",
@@ -6905,7 +6904,7 @@
    "nota": "Nome con 色 suffisso di colore; davanti a un nome 金色の. 金 (kin) da solo è l'oro e il metallo.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "金 (kin, oro) + 色 (iro, colore) → il colore dell'oro",
@@ -6926,7 +6925,7 @@
    "nota": "Nome con 色 suffisso di colore; davanti a un nome 銀色の. 銀 (gin) da solo è l'argento.",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "銀 (gin, argento) + 色 (iro, colore) → il colore dell'argento",
@@ -6947,7 +6946,7 @@
    "nota": "Nome con 色 suffisso di colore; davanti a un nome 水色の. Più chiaro e delicato del 青 (blu).",
    "lezione": "colori",
    "categorie": [
-    "colori"
+    "aggettivi"
    ],
    "gruppo": "Colori",
    "composizione": "水 (mizu, acqua) + 色 (iro, colore) → il colore dell'acqua",
@@ -8093,8 +8092,7 @@
    "nota": "子 qui si legge す e non vuol dire bambino: è una desinenza per piccoli oggetti, come in 帽子 (ぼうし, cappello). 椅子に座る = sedersi sulla sedia.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "椅 (い, sedia, col legno 木 a sinistra) + 子 (す, desinenza per oggetti, come in 帽子 cappello) = la sedia.",
@@ -8115,8 +8113,7 @@
    "nota": "Letto occidentale. Il letto tradizionale giapponese, steso a terra/tatami e ripiegato di giorno, è il 布団 (futon).",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "",
@@ -8137,8 +8134,7 @@
    "nota": "鍵をかける = chiudere a chiave, 鍵を開ける = aprire la serratura. Lettura on ケン in 鍵盤 (tastiera).",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "",
@@ -8159,8 +8155,7 @@
    "nota": "Sia da parete sia da polso; da polso è 腕時計 (うでどけい), la sveglia è 目覚まし時計. 時間 è il tempo/la durata.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "時 (と, tempo/ora) + 計 (けい, misurare/contare) = lo strumento che misura il tempo: l'orologio.",
@@ -8181,8 +8176,7 @@
    "nota": "棚 (たな) da solo è lo scaffale/mensola, qui だな per rendaku. La libreria-negozio invece è 本屋 o 書店, non 本棚.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "本 (ほん, libro) + 棚 (だな, scaffale) = lo scaffale dei libri: la libreria (mobile).",
@@ -8203,8 +8197,7 @@
    "nota": "Set letto tradizionale steso a terra o sul tatami e ripiegato di giorno: 敷布団 sotto, 掛け布団 sopra. Il letto occidentale è ベッド.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Mobili e oggetti",
    "composizione": "布 (ふ, stoffa) + 団 (とん, massa/gruppo rotondo) = una massa morbida di stoffa: il futon.",
@@ -8225,8 +8218,7 @@
    "nota": "冷蔵 è la refrigerazione, 冷凍 è il congelamento: il congelatore è 冷凍庫 (れいとうこ). 冷たい (つめたい) è freddo al tatto.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "冷 (れい, freddo) + 蔵 (ぞう, riporre/conservare) + 庫 (こ, magazzino/deposito) = il deposito che conserva al freddo: il frigorifero.",
@@ -8247,8 +8239,7 @@
    "nota": "機 è il suffisso delle macchine: 掃除機 (aspirapolvere), 飛行機 (aereo). 洗濯 da solo è il bucato, 洗濯する fare il bucato.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "洗 (せん, lavare) + 濯 (たく, sciacquare) + 機 (き, macchina) = la macchina che lava e sciacqua: la lavatrice.",
@@ -8269,8 +8260,7 @@
    "nota": "Abbreviazione di television. テレビ局 è l'emittente televisiva, テレビ番組 il programma TV.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "",
@@ -8291,8 +8281,7 @@
    "nota": "電 è l'elettricità: 電気 (luce/elettricità), 電車 (treno). Il cellulare è 携帯電話 (けいたいでんわ), lo smartphone スマホ.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "電 (でん, elettricità) + 話 (わ, parlare/discorso) = il discorso trasportato dall'elettricità: il telefono.",
@@ -8313,8 +8302,7 @@
    "nota": "Abbreviazione di air conditioner. In Giappone fa anche da riscaldamento: 冷房 (れいぼう) raffrescamento, 暖房 (だんぼう) riscaldamento.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "",
@@ -8335,8 +8323,7 @@
    "nota": "掃除 è la pulizia (掃除する = pulire), 機 è il suffisso delle macchine come in 洗濯機. Con l'aspirapolvere si usa il verbo かける.",
    "lezione": "casa",
    "categorie": [
-    "casa",
-    "oggetti"
+    "casa"
    ],
    "gruppo": "Elettrodomestici",
    "composizione": "掃 (そう, spazzare) + 除 (じ, rimuovere) + 機 (き, macchina) = la macchina che spazza e rimuove lo sporco: l'aspirapolvere.",
@@ -8357,7 +8344,6 @@
    "nota": "Si usa soprattutto con する: どきどきする = essere emozionato/nervoso. Può essere emozione positiva o ansia, dipende dal contesto.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8379,7 +8365,6 @@
    "nota": "Si usa con する: わくわくする. È quasi sempre positivo: attesa felice, non paura. Spesso con 楽しみ (たのしみ, non vedere l'ora).",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8401,7 +8386,6 @@
    "nota": "Schema fisso: おなかがぺこぺこです/だ. Registro quotidiano e un po' infantile/simpatico. Secondo senso: inchinarsi ripetutamente in modo servile.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8423,7 +8407,6 @@
    "nota": "Avverbio che va con 寝る/眠る: ぐっすり寝る. Di norma non si dice ぐっすりする. Il piccolo っ dà l'idea di sonno pesante e compatto.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8445,7 +8428,6 @@
    "nota": "Con する per la sensazione: すっきりする. Si usa anche per testa lucida, stanza in ordine, gusto pulito: すっきりした気分/部屋/味.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8467,7 +8449,6 @@
    "nota": "Con する: びっくりする. La causa prende に: 音にびっくりする. びっくりさせる = far sorprendere/spaventare qualcuno.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8489,7 +8470,6 @@
    "nota": "Si usa con 笑う/している: にこにこ笑う, にこにこしている. È un sorriso che dura, caldo e amichevole, non una risata.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Emozioni e corpo",
@@ -8511,7 +8491,6 @@
    "nota": "Con 光る/輝く: きらきら光る. Come attributo: きらきらした目/星. Luce a piccoli lampi, delicata e bella.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8533,7 +8512,6 @@
    "nota": "Attributo: ふわふわしたパン/毛布, ふわふわの雲. Per la testa leggera: 頭がふわふわする. Anche galleggiare leggero: ふわふわ浮かぶ.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8555,7 +8533,6 @@
    "nota": "ぴかぴかに磨く = lucidare a specchio. ぴかぴか光る = brillare forte. Spesso per superfici pulite e nuove: ぴかぴかの車.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8577,7 +8554,6 @@
    "nota": "Avverbio con 降る/流れる: 雨がざあざあ降る, 水がざあざあ流れる. Si può aggiungere と: ざあざあと降る. Pioggia forte e rumorosa.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8599,7 +8575,6 @@
    "nota": "Avverbio con 降る: しとしと降る, anche しとしとと降る. Pioggia tranquilla che dura a lungo, atmosfera calma o malinconica.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8621,7 +8596,6 @@
    "nota": "Con 食べる: ぱくぱく食べる. Anche per la bocca di un pesce che si apre e chiude: 口をぱくぱくさせる. Mangiare con gusto e velocità.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8643,7 +8617,6 @@
    "nota": "Con 飲む: ごくごく飲む, anche ごくごくと飲む. È il suono della gola che deglutisce: sorsi grandi e veloci, tipico di chi ha molta sete.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -8665,7 +8638,6 @@
    "nota": "Con 歩く: てくてく歩く, anche てくてくと歩く. Lunghe distanze a piedi, passo regolare, spesso un po' faticoso ma tranquillo.",
    "lezione": "onomatopee",
    "categorie": [
-    "onomatopee",
     "espressioni"
    ],
    "gruppo": "Suoni, luce e movimento",
@@ -9327,6 +9299,1929 @@
    "jlpt": "N3",
    "trucco": "閉 è una porta (門) con la sbarra in mezzo: la chiudi e la blocchi.",
    "simili": "開ける（あける）= aprire (il contrario); 閉まる（しまる）= chiudersi da solo; 閉じる（とじる）= chiudere (occhi, libro)"
+  },
+  {
+   "id": "elia-kanji-空-そら",
+   "kanji": "空",
+   "lettura": "そら",
+   "romaji": "sora",
+   "significato": "cielo",
+   "esempio": "空が青いです。（そらが あおいです。） Il cielo è azzurro.",
+   "nota": "On クウ nei composti: 空港 (aeroporto), 空気 (aria).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "穴 — cavità",
+   "tratti": "8",
+   "altri_esempi": "空気（くうき）aria — 空港（くうこう）aeroporto — 空っぽ（からっぽ）vuoto",
+   "jlpt": "N4",
+   "trucco": "Sotto il tetto-cavità (穴) c'è lo spazio libero: alza gli occhi, è il cielo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-雲-くも",
+   "kanji": "雲",
+   "lettura": "くも",
+   "romaji": "kumo",
+   "significato": "nuvola",
+   "esempio": "空に雲があります。（そらに くもが あります。） Ci sono nuvole in cielo.",
+   "nota": "On ウン: 曇り (nuvoloso) ha lo stesso kanji con 日 sopra.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "12",
+   "altri_esempi": "曇り（くもり）nuvoloso — 雲行き（くもゆき）andamento del cielo, delle cose",
+   "jlpt": "N2",
+   "trucco": "Sopra la pioggia (雨) si addensano i vapori: la nuvola che porta la pioggia.",
+   "simili": "曇（くもり, nuvoloso): è 雲 con il sole 日 sopra; 雲 da sola è la nuvola."
+  },
+  {
+   "id": "elia-kanji-雪-ゆき",
+   "kanji": "雪",
+   "lettura": "ゆき",
+   "romaji": "yuki",
+   "significato": "neve",
+   "esempio": "雪が降っています。（ゆきが ふっています。） Sta nevicando.",
+   "nota": "On セツ: 雪国 (paese della neve).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "11",
+   "altri_esempi": "雪だるま（ゆきだるま）pupazzo di neve — 雪国（ゆきぐに）regione nevosa",
+   "jlpt": "N3",
+   "trucco": "Pioggia (雨) che cade e si posa in strati bianchi: la neve.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-風-かぜ",
+   "kanji": "風",
+   "lettura": "かぜ",
+   "romaji": "kaze",
+   "significato": "vento",
+   "esempio": "今日は風が強いです。（きょうは かぜが つよいです。） Oggi il vento è forte.",
+   "nota": "風邪 (かぜ) = raffreddore: stessa lettura, kanji diversi.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "風 — vento",
+   "tratti": "9",
+   "altri_esempi": "台風（たいふう）tifone — 風邪（かぜ）raffreddore — 風呂（ふろ）bagno, vasca",
+   "jlpt": "N4",
+   "trucco": "Una vela gonfia dal vento: il segno si piega come una bandiera al vento.",
+   "simili": "風邪（かぜ, raffreddore): stessa pronuncia del vento; il raffreddore arriva col vento freddo."
+  },
+  {
+   "id": "elia-kanji-星-ほし",
+   "kanji": "星",
+   "lettura": "ほし",
+   "romaji": "hoshi",
+   "significato": "stella",
+   "esempio": "夜、星が見えます。（よる、ほしが みえます。） Di notte si vedono le stelle.",
+   "nota": "On セイ: 惑星 (pianeta).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "日 — sole",
+   "tratti": "9",
+   "altri_esempi": "惑星（わくせい）pianeta — 星空（ほしぞら）cielo stellato",
+   "jlpt": "N2",
+   "trucco": "Sopra c'è il sole (日), sotto la vita che nasce (生): piccole luci nate nel cielo, le stelle.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-太陽-たいよう",
+   "kanji": "太陽",
+   "lettura": "たいよう",
+   "romaji": "taiyou",
+   "significato": "sole (l'astro)",
+   "esempio": "太陽が出ました。（たいようが でました。） È uscito il sole.",
+   "nota": "日 da solo è sole/giorno; 太陽 è il sole come astro.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "太（たい, grande）+ 陽（よう, luce, lato soleggiato）= la grande luce: il sole.",
+   "radicale": "太 — 大 — grande · 陽 — 阜 — collina",
+   "tratti": "太 4 · 陽 12",
+   "altri_esempi": "太陽系（たいようけい）sistema solare — 太陽光（たいようこう）luce del sole",
+   "jlpt": "N3",
+   "trucco": "太 è grande con un punto in più: il sole è la luce più grande del cielo.",
+   "simili": "日（ひ, sole/giorno): 太陽 è solo l'astro; 日 è anche il giorno."
+  },
+  {
+   "id": "elia-kanji-氷-こおり",
+   "kanji": "氷",
+   "lettura": "こおり",
+   "romaji": "koori",
+   "significato": "ghiaccio",
+   "esempio": "水が氷になりました。（みずが こおりに なりました。） L'acqua è diventata ghiaccio.",
+   "nota": "On ヒョウ: 氷点下 (sotto zero).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "5",
+   "altri_esempi": "かき氷（かきごおり）granita giapponese — 氷点下（ひょうてんか）sotto zero",
+   "jlpt": "N2",
+   "trucco": "È 水 (acqua) con un punto in più: l'acqua si è fermata e indurita, ghiaccio.",
+   "simili": "水（みず, acqua): 氷 ha un trattino in più in alto a sinistra, l'acqua gelata."
+  },
+  {
+   "id": "elia-kanji-雷-かみなり",
+   "kanji": "雷",
+   "lettura": "かみなり",
+   "romaji": "kaminari",
+   "significato": "tuono; fulmine",
+   "esempio": "雷の音が聞こえます。（かみなりの おとが きこえます。） Si sente il tuono.",
+   "nota": "Letteralmente 'suono degli dei': かみ (dio) + なり (suono).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "13",
+   "altri_esempi": "雷雨（らいう）temporale con tuoni — 落雷（らくらい）fulmine che cade",
+   "jlpt": "N1",
+   "trucco": "Sopra la pioggia (雨), sotto i campi (田) illuminati a scatti: il tuono del temporale.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-虹-にじ",
+   "kanji": "虹",
+   "lettura": "にじ",
+   "romaji": "niji",
+   "significato": "arcobaleno",
+   "esempio": "雨のあと、虹が出ました。（あめの あと、にじが でました。） Dopo la pioggia è uscito l'arcobaleno.",
+   "nota": "Kanji poco comune: spesso si scrive in kana にじ.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "虫 — insetto",
+   "tratti": "9",
+   "altri_esempi": "虹色（にじいろ）colori dell'arcobaleno",
+   "jlpt": "N1",
+   "trucco": "A destra 工, l'arco di lavoro nel cielo: un ponte colorato dopo la pioggia.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-霧-きり",
+   "kanji": "霧",
+   "lettura": "きり",
+   "romaji": "kiri",
+   "significato": "nebbia",
+   "esempio": "朝、霧が出ています。（あさ、きりが でています。） La mattina c'è nebbia.",
+   "nota": "On ム: 霧雨 (pioggerella).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "雨 — pioggia",
+   "tratti": "19",
+   "altri_esempi": "霧雨（きりさめ）pioggerella fine — 濃霧（のうむ）nebbia fitta",
+   "jlpt": "N1",
+   "trucco": "Pioggia (雨) così fine da restare sospesa nell'aria: la nebbia.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-嵐-あらし",
+   "kanji": "嵐",
+   "lettura": "あらし",
+   "romaji": "arashi",
+   "significato": "tempesta",
+   "esempio": "嵐で電車が止まりました。（あらしで でんしゃが とまりました。） Per la tempesta i treni si sono fermati.",
+   "nota": "On ラン, raro nei composti comuni.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Cielo e meteo",
+   "composizione": "",
+   "radicale": "山 — montagna",
+   "tratti": "12",
+   "altri_esempi": "嵐の前（あらしの まえ）prima della tempesta",
+   "jlpt": "N1",
+   "trucco": "Sopra la montagna (山) soffia il vento (風): la tempesta che scende dai monti.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-花-はな",
+   "kanji": "花",
+   "lettura": "はな",
+   "romaji": "hana",
+   "significato": "fiore",
+   "esempio": "花が咲きました。（はなが さきました。） I fiori sono sbocciati.",
+   "nota": "鼻 (naso) si legge uguale はな: attenzione al contesto.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "艸 — erba",
+   "tratti": "7",
+   "altri_esempi": "花見（はなみ）guardare i ciliegi in fiore — 花火（はなび）fuochi d'artificio — 花屋（はなや）fioraio",
+   "jlpt": "N4",
+   "trucco": "Sopra l'erba (艹) si apre la parte colorata della pianta: il fiore.",
+   "simili": "鼻（はな, naso): stessa lettura; 花 ha l'erba sopra, 鼻 è il naso sul viso."
+  },
+  {
+   "id": "elia-kanji-草-くさ",
+   "kanji": "草",
+   "lettura": "くさ",
+   "romaji": "kusa",
+   "significato": "erba",
+   "esempio": "庭に草が生えています。（にわに くさが はえています。） In giardino cresce l'erba.",
+   "nota": "On ソウ: 草原 (prateria).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "艸 — erba",
+   "tratti": "9",
+   "altri_esempi": "草原（そうげん）prateria — 草花（くさばな）fiori di campo",
+   "jlpt": "N3",
+   "trucco": "L'erba (艹) sopra e il sole presto (早): l'erba cresce in fretta al sole.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-葉-は",
+   "kanji": "葉",
+   "lettura": "は",
+   "romaji": "ha",
+   "significato": "foglia",
+   "esempio": "木の葉が落ちます。（きの はが おちます。） Cadono le foglie dell'albero.",
+   "nota": "Anche 葉っぱ (はっぱ), più colloquiale. On ヨウ: 言葉 (parola).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "艸 — erba",
+   "tratti": "12",
+   "altri_esempi": "葉っぱ（はっぱ）foglia — 言葉（ことば）parola, lingua — 紅葉（こうよう）foglie rosse d'autunno",
+   "jlpt": "N3",
+   "trucco": "L'erba (艹) in alto e generazioni (世) di legno sotto: le foglie che si rinnovano ogni anno.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-石-いし",
+   "kanji": "石",
+   "lettura": "いし",
+   "romaji": "ishi",
+   "significato": "pietra, sasso",
+   "esempio": "川に石があります。（かわに いしが あります。） Nel fiume ci sono sassi.",
+   "nota": "On セキ: 石油 (petrolio, 'olio di pietra').",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "石 — pietra",
+   "tratti": "5",
+   "altri_esempi": "石油（せきゆ）petrolio — 石鹸（せっけん）sapone — 宝石（ほうせき）gemma",
+   "jlpt": "N3",
+   "trucco": "Una pietra sotto la scogliera: il blocco duro che resta.",
+   "simili": "右（みぎ, destra): 石 ha la bocca 口 sotto il tratto, 右 ha la mano che copre."
+  },
+  {
+   "id": "elia-kanji-砂-すな",
+   "kanji": "砂",
+   "lettura": "すな",
+   "romaji": "suna",
+   "significato": "sabbia",
+   "esempio": "海の砂は白いです。（うみの すなは しろいです。） La sabbia del mare è bianca.",
+   "nota": "On サ: 砂糖 (zucchero, 'dolce come sabbia').",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "石 — pietra",
+   "tratti": "9",
+   "altri_esempi": "砂糖（さとう）zucchero — 砂浜（すなはま）spiaggia sabbiosa — 砂漠（さばく）deserto",
+   "jlpt": "N2",
+   "trucco": "Pietra (石) ridotta in pochi (少) granelli: la sabbia.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-波-なみ",
+   "kanji": "波",
+   "lettura": "なみ",
+   "romaji": "nami",
+   "significato": "onda",
+   "esempio": "海の波が大きいです。（うみの なみが おおきいです。） Le onde del mare sono grandi.",
+   "nota": "On ハ: 電波 (onde radio).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "8",
+   "altri_esempi": "電波（でんぱ）onde radio, segnale — 波乗り（なみのり）surf",
+   "jlpt": "N2",
+   "trucco": "Acqua (氵) con una pelle (皮) che si increspa: l'onda.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-池-いけ",
+   "kanji": "池",
+   "lettura": "いけ",
+   "romaji": "ike",
+   "significato": "stagno",
+   "esempio": "公園に池があります。（こうえんに いけが あります。） Nel parco c'è uno stagno.",
+   "nota": "電池 (でんち) = batteria: 'stagno di elettricità'.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "6",
+   "altri_esempi": "電池（でんち）batteria, pila",
+   "jlpt": "N2",
+   "trucco": "Acqua (氵) raccolta in una conca: lo stagno tranquillo.",
+   "simili": "地（ち, terra): 池 ha l'acqua a sinistra, 地 ha la terra 土."
+  },
+  {
+   "id": "elia-kanji-滝-たき",
+   "kanji": "滝",
+   "lettura": "たき",
+   "romaji": "taki",
+   "significato": "cascata",
+   "esempio": "滝の音が大きいです。（たきの おとが おおきいです。） Il rumore della cascata è forte.",
+   "nota": "Kanji complesso, ma la parola è comune nei nomi di luoghi.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "13",
+   "altri_esempi": "滝壺（たきつぼ）bacino sotto la cascata",
+   "jlpt": "N1",
+   "trucco": "Acqua (氵) che scende dal drago (竜) di roccia: la cascata che ruggisce.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-岩-いわ",
+   "kanji": "岩",
+   "lettura": "いわ",
+   "romaji": "iwa",
+   "significato": "roccia, masso",
+   "esempio": "大きな岩があります。（おおきな いわが あります。） C'è un grande masso.",
+   "nota": "On ガン: 岩石 (roccia).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "山 — montagna",
+   "tratti": "8",
+   "altri_esempi": "岩石（がんせき）roccia — 岩山（いわやま）montagna rocciosa",
+   "jlpt": "N2",
+   "trucco": "Montagna (山) sopra pietra (石): la roccia dura come una montagna.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-枝-えだ",
+   "kanji": "枝",
+   "lettura": "えだ",
+   "romaji": "eda",
+   "significato": "ramo",
+   "esempio": "木の枝が折れました。（きの えだが おれました。） Si è rotto un ramo dell'albero.",
+   "nota": "On シ, raro da solo.",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "木 — albero, legno",
+   "tratti": "8",
+   "altri_esempi": "枝豆（えだまめ）edamame, fagioli di soia sul ramo",
+   "jlpt": "N2",
+   "trucco": "Albero (木) con una mano che si allunga: il ramo che si protende.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-種-たね",
+   "kanji": "種",
+   "lettura": "たね",
+   "romaji": "tane",
+   "significato": "seme; tipo",
+   "esempio": "花の種をまきます。（はなの たねを まきます。） Semino i semi dei fiori.",
+   "nota": "On シュ: 種類 (tipo, genere).",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "禾 — grano",
+   "tratti": "14",
+   "altri_esempi": "種類（しゅるい）tipo, genere — 種類が多い（しゅるいが おおい）ci sono molti tipi",
+   "jlpt": "N3",
+   "trucco": "Grano (禾) pesante (重) di vita dentro: il seme da cui nasce tutto.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-影-かげ",
+   "kanji": "影",
+   "lettura": "かげ",
+   "romaji": "kage",
+   "significato": "ombra",
+   "esempio": "木の影で休みます。（きの かげで やすみます。） Riposo all'ombra dell'albero.",
+   "nota": "On エイ: 映画 (film, 'immagini in ombra/luce').",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "",
+   "radicale": "彡 — segni, pelo",
+   "tratti": "15",
+   "altri_esempi": "映画（えいが）film — 影絵（かげえ）teatro delle ombre",
+   "jlpt": "N1",
+   "trucco": "La luce (景) con tre tratti di sbavatura a destra: l'ombra che si allunga.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-地震-じしん",
+   "kanji": "地震",
+   "lettura": "じしん",
+   "romaji": "jishin",
+   "significato": "terremoto",
+   "esempio": "地震がありました。（じしんが ありました。） C'è stato un terremoto.",
+   "nota": "In Giappone è una parola quotidiana: 地震です! = terremoto!",
+   "lezione": "natura-v14",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Paesaggio e piante",
+   "composizione": "地（じ, terra）+ 震（しん, scuotere）= la terra che si scuote: il terremoto.",
+   "radicale": "地 — 土 — terra · 震 — 雨 — pioggia",
+   "tratti": "地 6 · 震 15",
+   "altri_esempi": "地震速報（じしんそくほう）allerta terremoto — 震度（しんど）intensità sismica",
+   "jlpt": "N2",
+   "trucco": "地 è la terra, 震 è lo scuotimento sotto la pioggia: la terra trema.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-交差点-こうさてん",
+   "kanji": "交差点",
+   "lettura": "こうさてん",
+   "romaji": "kousaten",
+   "significato": "incrocio",
+   "esempio": "交差点を右に曲がります。（こうさてんを みぎに まがります。） All'incrocio giro a destra.",
+   "nota": "交わる = incrociarsi; 点 = punto.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "交（こう, incrociare）+ 差（さ, differenza）+ 点（てん, punto）= il punto dove le strade si incrociano.",
+   "radicale": "交 — 亠 — coperchio · 差 — 工 — lavoro · 点 — 灬 — fuoco",
+   "tratti": "交 6 · 差 10 · 点 9",
+   "altri_esempi": "交差（こうさ）incrocio, intersezione",
+   "jlpt": "N3",
+   "trucco": "Tre pezzi: strade che si incrociano (交) fino a un punto (点): l'incrocio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-信号-しんごう",
+   "kanji": "信号",
+   "lettura": "しんごう",
+   "romaji": "shingou",
+   "significato": "semaforo; segnale",
+   "esempio": "信号が青になりました。（しんごうが あおに なりました。） Il semaforo è diventato verde.",
+   "nota": "In giapponese il verde del semaforo si chiama 青 (blu).",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "信（しん, segnale/fiducia）+ 号（ごう, segno）= il segno che dà il segnale: il semaforo.",
+   "radicale": "信 — 人 — persona · 号 — 口 — bocca",
+   "tratti": "信 9 · 号 5",
+   "altri_esempi": "信号機（しんごうき）semaforo (l'apparecchio) — 信号無視（しんごうむし）passare col rosso",
+   "jlpt": "N3",
+   "trucco": "信 è il messaggio affidato, 号 è il segno: il semaforo è il segno che ti parla.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-広場-ひろば",
+   "kanji": "広場",
+   "lettura": "ひろば",
+   "romaji": "hiroba",
+   "significato": "piazza",
+   "esempio": "広場で子供が遊んでいます。（ひろばで こどもが あそんでいます。） I bambini giocano in piazza.",
+   "nota": "広い = ampio; 場 = luogo.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "広（ひろ, ampio）+ 場（ば, luogo）= il luogo ampio: la piazza.",
+   "radicale": "広 — 广 — tetto, pendio · 場 — 土 — terra",
+   "tratti": "広 5 · 場 12",
+   "altri_esempi": "駅前広場（えきまえひろば）piazza davanti alla stazione",
+   "jlpt": "N4",
+   "trucco": "広 è ampio, 場 è il luogo: lo spazio largo in mezzo alla città.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-近所-きんじょ",
+   "kanji": "近所",
+   "lettura": "きんじょ",
+   "romaji": "kinjo",
+   "significato": "vicinato, quartiere",
+   "esempio": "近所に公園があります。（きんじょに こうえんが あります。） Nel vicinato c'è un parco.",
+   "nota": "近所の人 = i vicini di casa.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "近（きん, vicino）+ 所（じょ, luogo）= il luogo vicino: il vicinato.",
+   "radicale": "近 — 辶 — cammino · 所 — 戶 — porta",
+   "tratti": "近 7 · 所 8",
+   "altri_esempi": "近所の人（きんじょの ひと）vicini di casa — 近所迷惑（きんじょめいわく）disturbo ai vicini",
+   "jlpt": "N3",
+   "trucco": "近 è vicino, 所 è il posto: i posti vicini a casa tua.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-歩道-ほどう",
+   "kanji": "歩道",
+   "lettura": "ほどう",
+   "romaji": "hodou",
+   "significato": "marciapiede",
+   "esempio": "歩道を歩きます。（ほどうを あるきます。） Cammino sul marciapiede.",
+   "nota": "歩く = camminare; 車道 = carreggiata.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "歩（ほ, camminare）+ 道（どう, strada）= la strada per camminare: il marciapiede.",
+   "radicale": "歩 — 止 — fermarsi · 道 — 辶 — cammino",
+   "tratti": "歩 8 · 道 12",
+   "altri_esempi": "歩道橋（ほどうきょう）ponte pedonale — 車道（しゃどう）carreggiata",
+   "jlpt": "N4",
+   "trucco": "歩 è camminare, 道 è la via: la via riservata ai piedi.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-駐車場-ちゅうしゃじょう",
+   "kanji": "駐車場",
+   "lettura": "ちゅうしゃじょう",
+   "romaji": "chuushajou",
+   "significato": "parcheggio",
+   "esempio": "駐車場はあそこです。（ちゅうしゃじょうは あそこです。） Il parcheggio è là.",
+   "nota": "駐車する = parcheggiare.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "駐（ちゅう, sostare）+ 車（しゃ, auto）+ 場（じょう, luogo）= il luogo dove sostano le auto.",
+   "radicale": "駐 — 馬 — cavallo · 車 — 車 — veicolo · 場 — 土 — terra",
+   "tratti": "駐 15 · 車 7 · 場 12",
+   "altri_esempi": "駐車する（ちゅうしゃする）parcheggiare — 駐車禁止（ちゅうしゃきんし）divieto di sosta",
+   "jlpt": "N2",
+   "trucco": "駐 aveva il cavallo (馬) legato: oggi lega l'auto (車) nel suo luogo (場).",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-救急車-きゅうきゅうしゃ",
+   "kanji": "救急車",
+   "lettura": "きゅうきゅうしゃ",
+   "romaji": "kyuukyuusha",
+   "significato": "ambulanza",
+   "esempio": "救急車が来ました。（きゅうきゅうしゃが きました。） È arrivata l'ambulanza.",
+   "nota": "救急 = primo soccorso, emergenza medica.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "救（きゅう, salvare）+ 急（きゅう, urgente）+ 車（しゃ, veicolo）= il veicolo che salva in fretta.",
+   "radicale": "救 — 攵 — colpire · 急 — 心 — cuore · 車 — 車 — veicolo",
+   "tratti": "救 11 · 急 9 · 車 7",
+   "altri_esempi": "救急病院（きゅうきゅうびょういん）ospedale di pronto soccorso",
+   "jlpt": "N1",
+   "trucco": "Salvare (救) + urgente (急) + veicolo (車): corre a salvare, è l'ambulanza.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-消防車-しょうぼうしゃ",
+   "kanji": "消防車",
+   "lettura": "しょうぼうしゃ",
+   "romaji": "shoubousha",
+   "significato": "autopompa, camion dei pompieri",
+   "esempio": "消防車が走っています。（しょうぼうしゃが はしっています。） L'autopompa sta correndo.",
+   "nota": "消防署 = stazione dei pompieri, già nel mazzo.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "消（しょう, spegnere）+ 防（ぼう, prevenire）+ 車（しゃ, veicolo）= il veicolo che spegne e previene gli incendi.",
+   "radicale": "消 — 水 — acqua · 防 — 阜 — collina · 車 — 車 — veicolo",
+   "tratti": "消 10 · 防 7 · 車 7",
+   "altri_esempi": "消防士（しょうぼうし）pompiere — 消防署（しょうぼうしょ）caserma dei pompieri",
+   "jlpt": "N2",
+   "trucco": "消 spegne, 防 previene, 車 è il veicolo: il camion rosso dei pompieri.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-ガソリンスタンド-がそりんすたんど",
+   "kanji": "ガソリンスタンド",
+   "lettura": "がそりんすたんど",
+   "romaji": "gasorin sutando",
+   "significato": "distributore di benzina",
+   "esempio": "ガソリンスタンドで止まります。（がそりんすたんどで とまります。） Mi fermo al distributore.",
+   "nota": "Da 'gasoline stand' in inglese.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ガソリン（がそりん）benzina",
+   "jlpt": "",
+   "trucco": "Gasoline + stand: la 'stazione della benzina', parola presa dall'inglese.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-会社-かいしゃ",
+   "kanji": "会社",
+   "lettura": "かいしゃ",
+   "romaji": "kaisha",
+   "significato": "azienda, ditta",
+   "esempio": "会社で働いています。（かいしゃで はたらいて います。） Lavoro in un'azienda.",
+   "nota": "会社員 = impiegato, dipendente.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "会（かい, riunirsi）+ 社（しゃ, società）= la società dove ci si riunisce: l'azienda.",
+   "radicale": "会 — 人 — persona · 社 — 示 — altare",
+   "tratti": "会 6 · 社 7",
+   "altri_esempi": "会社員（かいしゃいん）impiegato — 会社に行く（かいしゃに いく）andare al lavoro",
+   "jlpt": "N4",
+   "trucco": "会 è riunirsi, 社 è la comunità: l'azienda è la comunità del lavoro.",
+   "simili": "社会（しゃかい, società): stessi kanji invertiti; 会社 è l'azienda, 社会 è la società in generale."
+  },
+  {
+   "id": "elia-kanji-事務所-じむしょ",
+   "kanji": "事務所",
+   "lettura": "じむしょ",
+   "romaji": "jimusho",
+   "significato": "ufficio",
+   "esempio": "事務所は駅の近くです。（じむしょは えきの ちかくです。） L'ufficio è vicino alla stazione.",
+   "nota": "事務 = lavoro d'ufficio, pratiche.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "事（じ, faccende）+ 務（む, compito）+ 所（しょ, luogo）= il luogo delle faccende e dei compiti: l'ufficio.",
+   "radicale": "事 — 亅 — gancio · 務 — 力 — forza · 所 — 戶 — porta",
+   "tratti": "事 8 · 務 11 · 所 8",
+   "altri_esempi": "事務（じむ）lavoro amministrativo — 事務所に行く（じむしょに いく）andare in ufficio",
+   "jlpt": "N3",
+   "trucco": "事+務 sono le pratiche da sbrigare, 所 è il posto: l'ufficio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-工場-こうじょう",
+   "kanji": "工場",
+   "lettura": "こうじょう",
+   "romaji": "koujou",
+   "significato": "fabbrica",
+   "esempio": "工場で車を作ります。（こうじょうで くるまを つくります。） In fabbrica producono auto.",
+   "nota": "工 = lavoro artigiano, costruzione.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Città e servizi",
+   "composizione": "工（こう, lavoro/costruzione）+ 場（じょう, luogo）= il luogo del lavoro: la fabbrica.",
+   "radicale": "工 — 工 — lavoro · 場 — 土 — terra",
+   "tratti": "工 3 · 場 12",
+   "altri_esempi": "工事（こうじ）lavori, cantiere — 工場見学（こうじょうけんがく）visita alla fabbrica",
+   "jlpt": "N4",
+   "trucco": "工 è lo strumento del lavoro, 場 il luogo: dove si fabbrica.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-建物-たてもの",
+   "kanji": "建物",
+   "lettura": "たてもの",
+   "romaji": "tatemono",
+   "significato": "edificio",
+   "esempio": "あの建物は図書館です。（あの たてものは としょかんです。） Quell'edificio è la biblioteca.",
+   "nota": "建てる = costruire; 物 = cosa.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "建（たて, costruire）+ 物（もの, cosa）= la cosa costruita: l'edificio.",
+   "radicale": "建 — 廴 — passo lungo · 物 — 牛 — bue",
+   "tratti": "建 9 · 物 8",
+   "altri_esempi": "建物の中（たてものの なか）dentro l'edificio",
+   "jlpt": "N4",
+   "trucco": "建 è costruire, 物 è la cosa: la cosa costruita in piedi.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-市場-いちば",
+   "kanji": "市場",
+   "lettura": "いちば",
+   "romaji": "ichiba",
+   "significato": "mercato",
+   "esempio": "市場で魚を買います。（いちばで さかなを かいます。） Al mercato compro il pesce.",
+   "nota": "Letto しじょう significa 'mercato' in senso economico.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "市（いち, mercato/città）+ 場（ば, luogo）= il luogo del mercato.",
+   "radicale": "市 — 巾 — panno · 場 — 土 — terra",
+   "tratti": "市 5 · 場 12",
+   "altri_esempi": "魚市場（うおいちば）mercato del pesce — 市場（しじょう）mercato economico",
+   "jlpt": "N3",
+   "trucco": "市 è la città-mercato, 場 il luogo: dove la città compra e vende.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-パン屋-ぱんや",
+   "kanji": "パン屋",
+   "lettura": "ぱんや",
+   "romaji": "pan'ya",
+   "significato": "panetteria, panettiere",
+   "esempio": "パン屋でパンを買います。（ぱんやで ぱんを かいます。） Compro il pane in panetteria.",
+   "nota": "屋 = negozio: 本屋, 花屋, 薬屋...",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "",
+   "radicale": "屋 — 尸 — corpo",
+   "tratti": "9",
+   "altri_esempi": "パン（ぱん）pane — 花屋（はなや）fioraio — 本屋（ほんや）libreria",
+   "jlpt": "N4",
+   "trucco": "パン (pane) + 屋 (negozio): il negozio del pane.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-本屋-ほんや",
+   "kanji": "本屋",
+   "lettura": "ほんや",
+   "romaji": "hon'ya",
+   "significato": "libreria (negozio di libri)",
+   "esempio": "本屋で本を買います。（ほんやで ほんを かいます。） Compro un libro in libreria.",
+   "nota": "La biblioteca è 図書館; 本屋 è il negozio.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "本（ほん, libro）+ 屋（や, negozio）= il negozio dei libri.",
+   "radicale": "本 — 木 — albero, legno",
+   "tratti": "5",
+   "altri_esempi": "本棚（ほんだな）scaffale per libri — 古本屋（ふるほんや）libreria di libri usati",
+   "jlpt": "N4",
+   "trucco": "本 (libro) + 屋 (negozio): il negozio dei libri.",
+   "simili": "図書館（としょかん, biblioteca): lì i libri si prendono in prestito, in 本屋 si comprano."
+  },
+  {
+   "id": "elia-kanji-レストラン-れすとらん",
+   "kanji": "レストラン",
+   "lettura": "れすとらん",
+   "romaji": "resutoran",
+   "significato": "ristorante",
+   "esempio": "レストランで昼ごはんを食べます。（れすとらんで ひるごはんを たべます。） Pranzo al ristorante.",
+   "nota": "Dall'inglese 'restaurant'. 食堂 è la mensa/trattoria economica.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi",
+    "cibo"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ファミレス（ふぁみれす）ristorante per famiglie",
+   "jlpt": "",
+   "trucco": "Restaurant in katakana: si legge quasi come in inglese, re-su-to-ran.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-ホテル-ほてる",
+   "kanji": "ホテル",
+   "lettura": "ほてる",
+   "romaji": "hoteru",
+   "significato": "hotel, albergo",
+   "esempio": "ホテルに泊まります。（ほてるに とまります。） Dormo in hotel.",
+   "nota": "Dall'inglese 'hotel'. 旅館 è l'albergo tradizionale giapponese.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "旅館（りょかん）albergo tradizionale giapponese",
+   "jlpt": "",
+   "trucco": "Hotel in katakana: ho-te-ru, tre sillabe secche.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-スーパー-すーぱー",
+   "kanji": "スーパー",
+   "lettura": "すーぱー",
+   "romaji": "suupaa",
+   "significato": "supermercato",
+   "esempio": "スーパーで野菜を買います。（すーぱーで やさいを かいます。） Al supermercato compro verdura.",
+   "nota": "Abbreviazione di スーパーマーケット.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi",
+    "cibo"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "スーパーマーケット（すーぱーまーけっと）supermercato (forma intera)",
+   "jlpt": "",
+   "trucco": "Super(market) accorciato: in Giappone basta dire スーパー.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-教会-きょうかい",
+   "kanji": "教会",
+   "lettura": "きょうかい",
+   "romaji": "kyoukai",
+   "significato": "chiesa",
+   "esempio": "教会は駅の前です。（きょうかいは えきの まえです。） La chiesa è davanti alla stazione.",
+   "nota": "教 = insegnare; 会 = riunirsi.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "教（きょう, insegnamento）+ 会（かい, riunione）= la riunione dell'insegnamento: la chiesa.",
+   "radicale": "教 — 攵 — colpire · 会 — 人 — persona",
+   "tratti": "教 11 · 会 6",
+   "altri_esempi": "教会に行く（きょうかいに いく）andare in chiesa",
+   "jlpt": "N4",
+   "trucco": "教 insegna, 会 riunisce: il luogo dove la comunità si riunisce per l'insegnamento.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-美容院-びよういん",
+   "kanji": "美容院",
+   "lettura": "びよういん",
+   "romaji": "biyouin",
+   "significato": "parrucchiere, salone di bellezza",
+   "esempio": "美容院で髪を切ります。（びよういんで かみを きります。） Dal parrucchiere mi taglio i capelli.",
+   "nota": "美容 = bellezza, cura del corpo.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "美（び, bellezza）+ 容（よう, aspetto）+ 院（いん, istituto）= l'istituto della bellezza dell'aspetto.",
+   "radicale": "美 — 羊 — pecora · 容 — 宀 — tetto · 院 — 阜 — collina",
+   "tratti": "美 9 · 容 10 · 院 10",
+   "altri_esempi": "美容（びよう）bellezza, estetica — 美容師（びようし）parrucchiere, estetista",
+   "jlpt": "N3",
+   "trucco": "美 bellezza + 容 aspetto + 院 istituto: dove si cura l'aspetto.",
+   "simili": "病院（びょういん, ospedale): quasi uguale! 美容院 è bi-YOU-in, 病院 è byou-in."
+  },
+  {
+   "id": "elia-kanji-歯医者-はいしゃ",
+   "kanji": "歯医者",
+   "lettura": "はいしゃ",
+   "romaji": "haisha",
+   "significato": "dentista",
+   "esempio": "歯医者に行きます。（はいしゃに いきます。） Vado dal dentista.",
+   "nota": "歯 = dente; 医者 = medico.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi",
+    "persone"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "歯（は, dente）+ 医者（いしゃ, medico）= il medico dei denti: il dentista.",
+   "radicale": "歯 — 齒 — denti · 医 — 匸 — scatola · 者 — 老 — vecchio",
+   "tratti": "歯 12 · 医 7 · 者 8",
+   "altri_esempi": "歯が痛い（はが いたい）mi fa male un dente — 歯磨き（はみがき）lavarsi i denti",
+   "jlpt": "N3",
+   "trucco": "歯 è il dente, 医者 è il medico: il medico dei denti.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-美術館-びじゅつかん",
+   "kanji": "美術館",
+   "lettura": "びじゅつかん",
+   "romaji": "bijutsukan",
+   "significato": "museo d'arte",
+   "esempio": "美術館で絵を見ます。（びじゅつかんで えを みます。） Al museo d'arte guardo i quadri.",
+   "nota": "美術 = arte; 館 = edificio (図書館, 映画館).",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "美（び, bellezza）+ 術（じゅつ, arte/tecnica）+ 館（かん, edificio）= l'edificio dell'arte del bello.",
+   "radicale": "美 — 羊 — pecora · 術 — 行 — strada · 館 — 食 — mangiare",
+   "tratti": "美 9 · 術 11 · 館 16",
+   "altri_esempi": "美術（びじゅつ）arte — 博物館（はくぶつかん）museo (in generale)",
+   "jlpt": "N3",
+   "trucco": "美+術 è l'arte del bello, 館 è l'edificio: il museo d'arte.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-体育館-たいいくかん",
+   "kanji": "体育館",
+   "lettura": "たいいくかん",
+   "romaji": "taiikukan",
+   "significato": "palestra (edificio sportivo)",
+   "esempio": "体育館で運動します。（たいいくかんで うんどうします。） Faccio sport in palestra.",
+   "nota": "体育 = educazione fisica.",
+   "lezione": "citta-v14",
+   "categorie": [
+    "luoghi"
+   ],
+   "gruppo": "Negozi ed edifici",
+   "composizione": "体（たい, corpo）+ 育（いく, crescere/educare）+ 館（かん, edificio）= l'edificio che educa il corpo.",
+   "radicale": "体 — 人 — persona · 育 — 肉 — carne · 館 — 食 — mangiare",
+   "tratti": "体 7 · 育 8 · 館 16",
+   "altri_esempi": "体育（たいいく）educazione fisica — ジム（じむ）palestra (sala pesi)",
+   "jlpt": "N3",
+   "trucco": "体 corpo + 育 educare + 館 edificio: dove si allena il corpo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-服-ふく",
+   "kanji": "服",
+   "lettura": "ふく",
+   "romaji": "fuku",
+   "significato": "vestiti, abiti",
+   "esempio": "新しい服を買いました。（あたらしい ふくを かいました。） Ho comprato vestiti nuovi.",
+   "nota": "洋服 = vestiti in stile occidentale; 和服 = kimono.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "月 — luna, carne",
+   "tratti": "8",
+   "altri_esempi": "洋服（ようふく）vestiti occidentali — 制服（せいふく）uniforme, divisa",
+   "jlpt": "N4",
+   "trucco": "A sinistra il corpo (月), a destra la mano che lo copre: i vestiti che coprono il corpo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-シャツ-しゃつ",
+   "kanji": "シャツ",
+   "lettura": "しゃつ",
+   "romaji": "shatsu",
+   "significato": "camicia",
+   "esempio": "白いシャツを着ます。（しろい しゃつを きます。） Indosso una camicia bianca.",
+   "nota": "Dall'inglese 'shirt'. Tシャツ = maglietta.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "Tシャツ（てぃーしゃつ）maglietta",
+   "jlpt": "",
+   "trucco": "Shirt in katakana: sha-tsu, la camicia.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-ズボン-ずぼん",
+   "kanji": "ズボン",
+   "lettura": "ずぼん",
+   "romaji": "zubon",
+   "significato": "pantaloni",
+   "esempio": "ズボンをはきます。（ずぼんを はきます。） Indosso i pantaloni.",
+   "nota": "Dal francese 'jupon'. Anche パンツ (pants).",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "パンツ（ぱんつ）pantaloni; mutande",
+   "jlpt": "",
+   "trucco": "Dal francese jupon diventato zu-bon: i pantaloni.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-スカート-すかーと",
+   "kanji": "スカート",
+   "lettura": "すかーと",
+   "romaji": "sukaato",
+   "significato": "gonna",
+   "esempio": "スカートをはきます。（すかーとを はきます。） Indosso la gonna.",
+   "nota": "Dall'inglese 'skirt'.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ミニスカート（みにすかーと）minigonna",
+   "jlpt": "",
+   "trucco": "Skirt in katakana: su-kaa-to, la gonna.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-靴-くつ",
+   "kanji": "靴",
+   "lettura": "くつ",
+   "romaji": "kutsu",
+   "significato": "scarpe",
+   "esempio": "新しい靴をはきます。（あたらしい くつを はきます。） Indosso scarpe nuove.",
+   "nota": "靴下 = calzini ('sotto le scarpe').",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "革 — cuoio",
+   "tratti": "13",
+   "altri_esempi": "靴下（くつした）calzini — 靴屋（くつや）negozio di scarpe",
+   "jlpt": "N3",
+   "trucco": "A sinistra il cuoio (革): le scarpe di cuoio che si allacciano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-帽子-ぼうし",
+   "kanji": "帽子",
+   "lettura": "ぼうし",
+   "romaji": "boushi",
+   "significato": "cappello",
+   "esempio": "帽子をかぶります。（ぼうしを かぶります。） Metto il cappello.",
+   "nota": "かぶる è il verbo per cappelli e copricapo.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "帽（ぼう, cappello）+ 子（し, piccolo/oggetto）= il cappello.",
+   "radicale": "帽 — 巾 — panno · 子 — 子 — bambino",
+   "tratti": "帽 12 · 子 3",
+   "altri_esempi": "麦わら帽子（むぎわらぼうし）cappello di paglia",
+   "jlpt": "N2",
+   "trucco": "帽 ha il panno (巾) sopra la testa: il cappello che copre.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-眼鏡-めがね",
+   "kanji": "眼鏡",
+   "lettura": "めがね",
+   "romaji": "megane",
+   "significato": "occhiali",
+   "esempio": "眼鏡をかけます。（めがねを かけます。） Metto gli occhiali.",
+   "nota": "Lettura irregolare: 眼 (me, occhio) + 鏡 (gane da kagami, specchio).",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "眼（め, occhio）+ 鏡（がね, specchio/lente）= gli specchi per gli occhi: gli occhiali (lettura speciale).",
+   "radicale": "眼 — 目 — occhio · 鏡 — 金 — metallo",
+   "tratti": "眼 11 · 鏡 19",
+   "altri_esempi": "サングラス（さんぐらす）occhiali da sole",
+   "jlpt": "N1",
+   "trucco": "眼 è l'occhio, 鏡 è lo specchio: due piccoli specchi davanti agli occhi.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-かばん-かばん",
+   "kanji": "かばん",
+   "lettura": "かばん",
+   "romaji": "kaban",
+   "significato": "borsa, zaino",
+   "esempio": "かばんに本を入れます。（かばんに ほんを いれます。） Metto il libro nella borsa.",
+   "nota": "Anche 鞄 in kanji, ma di solito si scrive in kana.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Vestiti e accessori",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "リュック（りゅっく）zaino",
+   "jlpt": "",
+   "trucco": "Ka-ban: la borsa che porti a scuola e al lavoro.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-スマホ-すまほ",
+   "kanji": "スマホ",
+   "lettura": "すまほ",
+   "romaji": "sumaho",
+   "significato": "smartphone",
+   "esempio": "スマホで写真を撮ります。（すまほで しゃしんを とります。） Faccio foto con lo smartphone.",
+   "nota": "Abbreviazione di スマートフォン.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "スマートフォン（すまーとふぉん）smartphone (forma intera) — 携帯電話（けいたいでんわ）telefono cellulare",
+   "jlpt": "",
+   "trucco": "Smartphone accorciato alla giapponese: su-ma-ho.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-パソコン-ぱそこん",
+   "kanji": "パソコン",
+   "lettura": "ぱそこん",
+   "romaji": "pasokon",
+   "significato": "computer (personal computer)",
+   "esempio": "パソコンで仕事をします。（ぱそこんで しごとを します。） Lavoro al computer.",
+   "nota": "Da 'personal computer' accorciato.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ノートパソコン（のーとぱそこん）computer portatile",
+   "jlpt": "",
+   "trucco": "Personal computer diventa pa-so-kon: il computer di casa e ufficio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-写真-しゃしん",
+   "kanji": "写真",
+   "lettura": "しゃしん",
+   "romaji": "shashin",
+   "significato": "foto, fotografia",
+   "esempio": "写真を撮ります。（しゃしんを とります。） Faccio una foto.",
+   "nota": "撮る è il verbo per foto e video.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "写（しゃ, copiare）+ 真（しん, vero）= la copia del vero: la fotografia.",
+   "radicale": "写 — 冖 — copertura · 真 — 目 — occhio",
+   "tratti": "写 5 · 真 10",
+   "altri_esempi": "写真家（しゃしんか）fotografo — 写真集（しゃしんしゅう）album fotografico",
+   "jlpt": "N4",
+   "trucco": "写 copia, 真 è il vero: la foto copia la realtà.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-手紙-てがみ",
+   "kanji": "手紙",
+   "lettura": "てがみ",
+   "romaji": "tegami",
+   "significato": "lettera (postale)",
+   "esempio": "友達に手紙を書きます。（ともだちに てがみを かきます。） Scrivo una lettera a un amico.",
+   "nota": "紙 da solo è la carta; 手紙 è la lettera.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "手（て, mano）+ 紙（がみ, carta）= la carta scritta a mano: la lettera.",
+   "radicale": "手 — 手 — mano · 紙 — 糸 — filo",
+   "tratti": "手 4 · 紙 10",
+   "altri_esempi": "手紙を出す（てがみを だす）spedire una lettera",
+   "jlpt": "N4",
+   "trucco": "手 mano + 紙 carta: la carta della mano, la lettera scritta a mano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-新聞-しんぶん",
+   "kanji": "新聞",
+   "lettura": "しんぶん",
+   "romaji": "shinbun",
+   "significato": "giornale",
+   "esempio": "朝、新聞を読みます。（あさ、しんぶんを よみます。） La mattina leggo il giornale.",
+   "nota": "新 = nuovo; 聞 = sentire, notizie.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "新（しん, nuovo）+ 聞（ぶん, notizie）= le notizie nuove: il giornale.",
+   "radicale": "新 — 斤 — ascia · 聞 — 耳 — orecchio",
+   "tratti": "新 13 · 聞 14",
+   "altri_esempi": "新聞社（しんぶんしゃ）casa editrice del giornale — 新聞記者（しんぶんきしゃ）giornalista",
+   "jlpt": "N4",
+   "trucco": "新 è nuovo, 聞 è ascoltare le notizie: il giornale porta le novità.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-雑誌-ざっし",
+   "kanji": "雑誌",
+   "lettura": "ざっし",
+   "romaji": "zasshi",
+   "significato": "rivista",
+   "esempio": "雑誌を読みます。（ざっしを よみます。） Leggo una rivista.",
+   "nota": "雑 = vario, misto; 誌 = scritto.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "雑（ざつ, vario）+ 誌（し, scritto）= lo scritto di cose varie: la rivista.",
+   "radicale": "雑 — 隹 — uccello · 誌 — 言 — parola",
+   "tratti": "雑 14 · 誌 14",
+   "altri_esempi": "週刊誌（しゅうかんし）rivista settimanale",
+   "jlpt": "N2",
+   "trucco": "雑 è il misto, 誌 è lo scritto: pagine di argomenti misti, la rivista.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-鉛筆-えんぴつ",
+   "kanji": "鉛筆",
+   "lettura": "えんぴつ",
+   "romaji": "enpitsu",
+   "significato": "matita",
+   "esempio": "鉛筆で書きます。（えんぴつで かきます。） Scrivo con la matita.",
+   "nota": "鉛 = piombo; 筆 = pennello, strumento per scrivere.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "鉛（えん, piombo）+ 筆（ぴつ, strumento per scrivere）= lo strumento al piombo: la matita.",
+   "radicale": "鉛 — 金 — metallo · 筆 — 竹 — bambù",
+   "tratti": "鉛 13 · 筆 12",
+   "altri_esempi": "鉛筆削り（えんぴつけずり）temperamatite — 色鉛筆（いろえんぴつ）matite colorate",
+   "jlpt": "N1",
+   "trucco": "鉛 è il piombo (grafite), 筆 è il pennello: la matita scrive come un pennello di piombo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-ペン-ぺん",
+   "kanji": "ペン",
+   "lettura": "ぺん",
+   "romaji": "pen",
+   "significato": "penna",
+   "esempio": "ペンで書きます。（ぺんで かきます。） Scrivo con la penna.",
+   "nota": "ボールペン = penna a sfera; 万年筆 = penna stilografica.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ボールペン（ぼーるぺん）penna a sfera — 万年筆（まんねんひつ）penna stilografica",
+   "jlpt": "",
+   "trucco": "Pen in katakana: pe-n, la penna.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-はさみ-はさみ",
+   "kanji": "はさみ",
+   "lettura": "はさみ",
+   "romaji": "hasami",
+   "significato": "forbici",
+   "esempio": "はさみで紙を切ります。（はさみで かみを きります。） Taglio la carta con le forbici.",
+   "nota": "Da はさむ = stringere, pizzicare.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "はさみで切る（はさみで きる）tagliare con le forbici",
+   "jlpt": "",
+   "trucco": "Ha-sa-mi: le due lame che si stringono e tagliano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-紙-かみ",
+   "kanji": "紙",
+   "lettura": "かみ",
+   "romaji": "kami",
+   "significato": "carta",
+   "esempio": "紙に書きます。（かみに かきます。） Scrivo sulla carta.",
+   "nota": "On シ: 新聞紙 (carta di giornale).",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "糸 — filo",
+   "tratti": "10",
+   "altri_esempi": "新聞紙（しんぶんし）carta di giornale — 紙袋（かみぶくろ）sacchetto di carta",
+   "jlpt": "N4",
+   "trucco": "A sinistra il filo (糸): la carta fatta di fibre intrecciate.",
+   "simili": "髪（かみ, capelli): stessa lettura; 紙 ha il filo 糸, 髪 ha i capelli lunghi sopra."
+  },
+  {
+   "id": "elia-kanji-箱-はこ",
+   "kanji": "箱",
+   "lettura": "はこ",
+   "romaji": "hako",
+   "significato": "scatola",
+   "esempio": "箱に本を入れます。（はこに ほんを いれます。） Metto i libri nella scatola.",
+   "nota": "On ソウ, raro da solo.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "竹 — bambù",
+   "tratti": "15",
+   "altri_esempi": "箱入り（はこいり）in scatola — ゴミ箱（ごみばこ）cestino dei rifiuti",
+   "jlpt": "N3",
+   "trucco": "Sopra il bambù (竹), sotto l'albero (木): la scatola di legno e bambù.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-ソファ-そふぁ",
+   "kanji": "ソファ",
+   "lettura": "そふぁ",
+   "romaji": "sofa",
+   "significato": "divano",
+   "esempio": "ソファに座ります。（そふぁに すわります。） Mi siedo sul divano.",
+   "nota": "Dall'inglese 'sofa'.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ソファベッド（そふぁべっど）divano letto",
+   "jlpt": "",
+   "trucco": "Sofa in katakana: so-fa, il divano.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-テーブル-てーぶる",
+   "kanji": "テーブル",
+   "lettura": "てーぶる",
+   "romaji": "teeburu",
+   "significato": "tavolo",
+   "esempio": "テーブルに本があります。（てーぶるに ほんが あります。） Sul tavolo c'è un libro.",
+   "nota": "机 (つくえ) è la scrivania; テーブル è il tavolo in generale.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "机（つくえ）scrivania, banco",
+   "jlpt": "",
+   "trucco": "Table in katakana: tee-bu-ru, il tavolo.",
+   "simili": "机（つくえ, scrivania): テーブル è il tavolo da pranzo/soggiorno, 机 è dove si studia."
+  },
+  {
+   "id": "elia-kanji-皿-さら",
+   "kanji": "皿",
+   "lettura": "さら",
+   "romaji": "sara",
+   "significato": "piatto",
+   "esempio": "皿にごはんをのせます。（さらに ごはんを のせます。） Metto il riso nel piatto.",
+   "nota": "Contatore per piatti: 一皿 (ひとさら).",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa",
+    "cibo"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "皿 — piatto",
+   "tratti": "5",
+   "altri_esempi": "小皿（こざら）piattino — 皿洗い（さらあらい）lavare i piatti",
+   "jlpt": "N2",
+   "trucco": "Il disegno è il piatto visto di profilo: base piatta e bordo.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-コップ-こっぷ",
+   "kanji": "コップ",
+   "lettura": "こっぷ",
+   "romaji": "koppu",
+   "significato": "bicchiere",
+   "esempio": "コップで水を飲みます。（こっぷで みずを のみます。） Bevo acqua dal bicchiere.",
+   "nota": "Dal portoghese/olandese 'copo'.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa",
+    "cibo"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "紙コップ（かみこっぷ）bicchiere di carta",
+   "jlpt": "",
+   "trucco": "Ko-ppu con la doppia p: il bicchiere.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-財布-さいふ",
+   "kanji": "財布",
+   "lettura": "さいふ",
+   "romaji": "saifu",
+   "significato": "portafoglio",
+   "esempio": "財布にお金があります。（さいふに おかねが あります。） Nel portafoglio ci sono soldi.",
+   "nota": "財 = ricchezza; 布 = stoffa.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "casa",
+    "numeri"
+   ],
+   "gruppo": "Soldi e prezzi",
+   "composizione": "財（さい, ricchezza）+ 布（ふ, stoffa）= la stoffa della ricchezza: il portafoglio.",
+   "radicale": "財 — 貝 — conchiglia, soldi · 布 — 巾 — panno",
+   "tratti": "財 10 · 布 5",
+   "altri_esempi": "財布を忘れる（さいふを わすれる）dimenticare il portafoglio",
+   "jlpt": "N2",
+   "trucco": "財 è la ricchezza, 布 è la stoffa che la avvolge: il portafoglio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-お金-おかね",
+   "kanji": "お金",
+   "lettura": "おかね",
+   "romaji": "okane",
+   "significato": "soldi, denaro",
+   "esempio": "お金がありません。（おかねが ありません。） Non ho soldi.",
+   "nota": "金 da solo è oro/metallo; お金 è il denaro.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "numeri"
+   ],
+   "gruppo": "Soldi e prezzi",
+   "composizione": "",
+   "radicale": "金 — metallo, oro",
+   "tratti": "8",
+   "altri_esempi": "お金持ち（おかねもち）ricco — 小銭（こぜに）spiccioli, monete",
+   "jlpt": "N5",
+   "trucco": "金 è l'oro con il tetto sopra: i soldi che custodisci.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-値段-ねだん",
+   "kanji": "値段",
+   "lettura": "ねだん",
+   "romaji": "nedan",
+   "significato": "prezzo",
+   "esempio": "値段はいくらですか。（ねだんは いくらですか。） Quanto costa? Qual è il prezzo?",
+   "nota": "値 = valore; 段 = grado, livello.",
+   "lezione": "essenziali-v14",
+   "categorie": [
+    "numeri"
+   ],
+   "gruppo": "Soldi e prezzi",
+   "composizione": "値（ね, valore）+ 段（だん, livello）= il livello del valore: il prezzo.",
+   "radicale": "値 — 人 — persona · 段 — 殳 — colpire",
+   "tratti": "値 10 · 段 9",
+   "altri_esempi": "値段が高い（ねだんが たかい）il prezzo è alto — 値引き（ねびき）sconto",
+   "jlpt": "N3",
+   "trucco": "値 è il valore, 段 è il gradino: il prezzo è il gradino del valore.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-安全-あんぜん",
+   "kanji": "安全",
+   "lettura": "あんぜん",
+   "romaji": "anzen",
+   "significato": "sicuro; sicurezza",
+   "esempio": "ここは安全です。（ここは あんぜんです。） Qui è sicuro.",
+   "nota": "Aggettivo in -na: 安全な場所 = luogo sicuro.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "aggettivi",
+    "espressioni"
+   ],
+   "gruppo": "Qualità",
+   "composizione": "安（あん, tranquillo）+ 全（ぜん, completo）= tranquillità completa: la sicurezza.",
+   "radicale": "安 — 宀 — tetto · 全 — 入 — entrare",
+   "tratti": "安 6 · 全 6",
+   "altri_esempi": "安全運転（あんぜんうんてん）guida sicura — 交通安全（こうつうあんぜん）sicurezza stradale",
+   "jlpt": "N3",
+   "trucco": "安 è la pace sotto il tetto, 全 è completo: sicurezza totale.",
+   "simili": "安心（あんしん, tranquillità): 安全 è la sicurezza oggettiva, 安心 è sentirsi tranquilli."
+  },
+  {
+   "id": "elia-kanji-危険-きけん",
+   "kanji": "危険",
+   "lettura": "きけん",
+   "romaji": "kiken",
+   "significato": "pericolo; pericoloso",
+   "esempio": "ここは危険です。（ここは きけんです。） Qui è pericoloso.",
+   "nota": "Aggettivo in -na: 危険な場所 = luogo pericoloso. Contrario di 安全.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "aggettivi",
+    "espressioni"
+   ],
+   "gruppo": "Qualità",
+   "composizione": "危（き, pericoloso）+ 険（けん, ripido, rischioso）= il pericolo.",
+   "radicale": "危 — 卩 — sigillo · 険 — 阜 — collina",
+   "tratti": "危 6 · 険 11",
+   "altri_esempi": "危険物（きけんぶつ）materiale pericoloso",
+   "jlpt": "N3",
+   "trucco": "危 è in bilico sul bordo, 険 è la scarpata: il pericolo è stare sul precipizio.",
+   "simili": "安全（あんぜん, sicuro): il contrario esatto di 危険."
+  },
+  {
+   "id": "elia-kanji-若い-わかい",
+   "kanji": "若い",
+   "lettura": "わかい",
+   "romaji": "wakai",
+   "significato": "giovane",
+   "esempio": "彼は若いです。（かれは わかいです。） Lui è giovane.",
+   "nota": "Contrario: 年を取った (anziano) / 古い per le cose.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "aggettivi"
+   ],
+   "gruppo": "Qualità",
+   "composizione": "",
+   "radicale": "艸 — erba",
+   "tratti": "8",
+   "altri_esempi": "若者（わかもの）giovane, ragazzo — 若い人（わかい ひと）persona giovane",
+   "jlpt": "N3",
+   "trucco": "L'erba (艹) fresca in alto: giovane come l'erba nuova.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-有名-ゆうめい",
+   "kanji": "有名",
+   "lettura": "ゆうめい",
+   "romaji": "yuumei",
+   "significato": "famoso",
+   "esempio": "彼は有名です。（かれは ゆうめいです。） Lui è famoso.",
+   "nota": "Aggettivo in -na: 有名な人 = persona famosa.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "aggettivi"
+   ],
+   "gruppo": "Qualità",
+   "composizione": "有（ゆう, avere）+ 名（めい, nome）= avere un nome: essere famoso.",
+   "radicale": "有 — 月 — luna, carne · 名 — 口 — bocca",
+   "tratti": "有 6 · 名 6",
+   "altri_esempi": "有名人（ゆうめいじん）persona famosa, celebrità",
+   "jlpt": "N4",
+   "trucco": "有 è avere, 名 è il nome: chi ha un nome conosciuto è famoso.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-質問-しつもん",
+   "kanji": "質問",
+   "lettura": "しつもん",
+   "romaji": "shitsumon",
+   "significato": "domanda",
+   "esempio": "質問があります。（しつもんが あります。） Ho una domanda.",
+   "nota": "質問する = fare una domanda (carta successiva).",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "質（しつ, sostanza）+ 問（もん, chiedere）= chiedere della sostanza: la domanda.",
+   "radicale": "質 — 貝 — conchiglia, soldi · 問 — 口 — bocca",
+   "tratti": "質 15 · 問 11",
+   "altri_esempi": "質問に答える（しつもんに こたえる）rispondere a una domanda",
+   "jlpt": "N4",
+   "trucco": "問 è la bocca (口) alla porta che chiede: la domanda.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-質問する-しつもんする",
+   "kanji": "質問する",
+   "lettura": "しつもんする",
+   "romaji": "shitsumon suru",
+   "significato": "fare una domanda, chiedere",
+   "esempio": "先生に質問します。（せんせいに しつもんします。） Faccio una domanda all'insegnante.",
+   "nota": "Verbo in する: 質問します / 質問しました.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "verbi",
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "質問（しつもん, domanda）+ する（fare）= fare una domanda.",
+   "radicale": "質 — 貝 — conchiglia, soldi · 問 — 口 — bocca",
+   "tratti": "質 15 · 問 11",
+   "altri_esempi": "質問してください（しつもんして ください）fate pure domande",
+   "jlpt": "N4",
+   "trucco": "質問 + する: 'fare domanda', come tanti nomi che diventano verbi con する.",
+   "simili": "聞く（きく, chiedere/ascoltare): 質問する è porre una domanda precisa, 聞く è chiedere in generale."
+  },
+  {
+   "id": "elia-kanji-答え-こたえ",
+   "kanji": "答え",
+   "lettura": "こたえ",
+   "romaji": "kotae",
+   "significato": "risposta",
+   "esempio": "答えが分かりました。（こたえが わかりました。） Ho capito la risposta.",
+   "nota": "答える = rispondere.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "",
+   "radicale": "竹 — bambù",
+   "tratti": "12",
+   "altri_esempi": "答える（こたえる）rispondere — 答え合わせ（こたえあわせ）controllo delle risposte",
+   "jlpt": "N4",
+   "trucco": "Sopra il bambù (竹) della tavoletta, sotto l'unione (合): la risposta che si accorda con la domanda.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-問題-もんだい",
+   "kanji": "問題",
+   "lettura": "もんだい",
+   "romaji": "mondai",
+   "significato": "problema; domanda (di esame)",
+   "esempio": "問題が難しいです。（もんだいが むずかしいです。） Il problema è difficile.",
+   "nota": "Anche 'quesito': 試験の問題 = domande d'esame.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "問（もん, chiedere）+ 題（だい, tema）= il tema da chiedere: il problema, il quesito.",
+   "radicale": "問 — 口 — bocca · 題 — 頁 — testa, pagina",
+   "tratti": "問 11 · 題 18",
+   "altri_esempi": "問題ない（もんだいない）nessun problema — 社会問題（しゃかいもんだい）problema sociale",
+   "jlpt": "N4",
+   "trucco": "問 chiede, 題 è il tema: il problema è il tema che chiede una soluzione.",
+   "simili": "質問（しつもん, domanda): 問題 è il problema/quesito, 質問 è la domanda che fai a qualcuno."
+  },
+  {
+   "id": "elia-kanji-意味-いみ",
+   "kanji": "意味",
+   "lettura": "いみ",
+   "romaji": "imi",
+   "significato": "significato, senso",
+   "esempio": "この言葉の意味は何ですか。（この ことばの いみは なんですか。） Qual è il significato di questa parola?",
+   "nota": "意味する = significare.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "意（い, pensiero）+ 味（み, sapore）= il sapore del pensiero: il significato.",
+   "radicale": "意 — 心 — cuore · 味 — 口 — bocca",
+   "tratti": "意 13 · 味 8",
+   "altri_esempi": "意味が分かる（いみが わかる）capire il significato",
+   "jlpt": "N4",
+   "trucco": "意 è il pensiero, 味 è il sapore: il significato è il sapore di una parola.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-言葉-ことば",
+   "kanji": "言葉",
+   "lettura": "ことば",
+   "romaji": "kotoba",
+   "significato": "parola; lingua, linguaggio",
+   "esempio": "日本語の言葉を覚えます。（にほんごの ことばを おぼえます。） Imparo le parole giapponesi.",
+   "nota": "言 = dire; 葉 = foglia: le parole come foglie.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "言（こと, dire）+ 葉（ば, foglia）= le foglie del dire: le parole.",
+   "radicale": "言 — 言 — parola · 葉 — 艸 — erba",
+   "tratti": "言 7 · 葉 12",
+   "altri_esempi": "言葉遣い（ことばづかい）modo di parlare — 合言葉（あいことば）parola d'ordine",
+   "jlpt": "N3",
+   "trucco": "言 è dire, 葉 è la foglia: le parole sono le foglie dell'albero del linguaggio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-音-おと",
+   "kanji": "音",
+   "lettura": "おと",
+   "romaji": "oto",
+   "significato": "suono, rumore",
+   "esempio": "雨の音が聞こえます。（あめの おとが きこえます。） Si sente il suono della pioggia.",
+   "nota": "音楽 = musica ('suoni che divertono').",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "",
+   "radicale": "音 — suono",
+   "tratti": "9",
+   "altri_esempi": "音楽（おんがく）musica — 音量（おんりょう）volume del suono",
+   "jlpt": "N4",
+   "trucco": "Sopra c'è il segno del suono che esce dalla bocca (口): il suono.",
+   "simili": "声（こえ, voce): 音 è qualsiasi suono, 声 è la voce di una persona."
+  },
+  {
+   "id": "elia-kanji-光-ひかり",
+   "kanji": "光",
+   "lettura": "ひかり",
+   "romaji": "hikari",
+   "significato": "luce",
+   "esempio": "太陽の光が強いです。（たいようの ひかりが つよいです。） La luce del sole è forte.",
+   "nota": "光る = brillare, splendere.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "natura",
+    "espressioni"
+   ],
+   "gruppo": "Comunicazione e idee",
+   "composizione": "",
+   "radicale": "儿 — gambe, persona",
+   "tratti": "6",
+   "altri_esempi": "光る（ひかる）brillare — 日光（にっこう）luce del sole",
+   "jlpt": "N3",
+   "trucco": "In alto la fiamma che si allarga, sotto le gambe della luce che corre: la luce.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-力-ちから",
+   "kanji": "力",
+   "lettura": "ちから",
+   "romaji": "chikara",
+   "significato": "forza, potenza",
+   "esempio": "力が強いです。（ちからが つよいです。） La forza è grande / È forte.",
+   "nota": "On リョク: 努力 (sforzo), 体力 (forza fisica).",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Cuore e vita",
+   "composizione": "",
+   "radicale": "力 — forza",
+   "tratti": "2",
+   "altri_esempi": "努力（どりょく）sforzo, impegno — 体力（たいりょく）forza fisica — 力持ち（ちからもち）persona forte",
+   "jlpt": "N4",
+   "trucco": "Un braccio che si piega e spinge: la forza in due tratti.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-心-こころ",
+   "kanji": "心",
+   "lettura": "こころ",
+   "romaji": "kokoro",
+   "significato": "cuore, mente, animo",
+   "esempio": "心が温かいです。（こころが あたたかいです。） Ha un cuore caldo, gentile.",
+   "nota": "心臓 = cuore (organo); 心 è il cuore come animo.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "corpo",
+    "espressioni"
+   ],
+   "gruppo": "Cuore e vita",
+   "composizione": "",
+   "radicale": "心 — cuore",
+   "tratti": "4",
+   "altri_esempi": "安心（あんしん）tranquillità — 心配（しんぱい）preoccupazione — 中心（ちゅうしん）centro",
+   "jlpt": "N4",
+   "trucco": "Il disegno del cuore con le sue camere: il cuore e la mente insieme.",
+   "simili": "心臓（しんぞう, cuore-organo): 心 da solo è l'animo, i sentimenti."
+  },
+  {
+   "id": "elia-kanji-気持ち-きもち",
+   "kanji": "気持ち",
+   "lettura": "きもち",
+   "romaji": "kimochi",
+   "significato": "sentimento, sensazione, umore",
+   "esempio": "気持ちがいいです。（きもちが いいです。） Mi sento bene, è piacevole.",
+   "nota": "気持ちいい = piacevole; 気持ち悪い = sgradevole.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Cuore e vita",
+   "composizione": "気（き, spirito, aria）+ 持（もち, tenere）= ciò che tiene lo spirito: il sentimento.",
+   "radicale": "気 — 气 — vapore · 持 — 手 — mano",
+   "tratti": "気 6 · 持 9",
+   "altri_esempi": "気持ちいい（きもちいい）piacevole — 気持ち悪い（きもちわるい）sgradevole, disgustoso",
+   "jlpt": "N4",
+   "trucco": "気 è lo spirito, 持 è tenere in mano: il sentimento che tieni dentro.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-夢-ゆめ",
+   "kanji": "夢",
+   "lettura": "ゆめ",
+   "romaji": "yume",
+   "significato": "sogno",
+   "esempio": "昨日の夜、夢を見ました。（きのうの よる、ゆめを みました。） Ieri notte ho fatto un sogno.",
+   "nota": "夢を見る = sognare (letteralmente 'vedere un sogno').",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Cuore e vita",
+   "composizione": "",
+   "radicale": "夕 — sera",
+   "tratti": "13",
+   "altri_esempi": "夢中（むちゅう）assorto, preso da qualcosa — 夢を見る（ゆめを みる）sognare",
+   "jlpt": "N3",
+   "trucco": "Sopra l'erba della notte, sotto la sera (夕): il sogno che viene di sera.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-旅行-りょこう",
+   "kanji": "旅行",
+   "lettura": "りょこう",
+   "romaji": "ryokou",
+   "significato": "viaggio",
+   "esempio": "日本へ旅行します。（にほんへ りょこうします。） Viaggio in Giappone.",
+   "nota": "旅行する = viaggiare; 旅行者 = viaggiatore.",
+   "lezione": "essenziali2-v14",
+   "categorie": [
+    "luoghi",
+    "espressioni"
+   ],
+   "gruppo": "Cuore e vita",
+   "composizione": "旅（りょ, viaggio）+ 行（こう, andare）= andare in viaggio.",
+   "radicale": "旅 — 方 — bandiera · 行 — 行 — andare, strada",
+   "tratti": "旅 10 · 行 6",
+   "altri_esempi": "旅行者（りょこうしゃ）viaggiatore — 旅行会社（りょこうがいしゃ）agenzia di viaggi",
+   "jlpt": "N4",
+   "trucco": "旅 è il viaggio con la bandiera del gruppo, 行 è andare: il viaggio.",
+   "simili": ""
   }
  ]
 }
