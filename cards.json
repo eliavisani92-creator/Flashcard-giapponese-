@@ -1,6 +1,6 @@
 {
- "version": 10,
- "updated": "2026-12-13",
+ "version": 12,
+ "updated": "2026-12-14",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -5742,6 +5742,393 @@
    "altri_esempi": "雨の日 (あめのひ) giorno di pioggia — 大雨 (おおあめ) pioggia forte — 梅雨 (つゆ) stagione delle piogge",
    "jlpt": "N5",
    "trucco": "Una finestra con quattro gocce che cadono: la PIOGGIA vista da dentro casa.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-は-わ",
+   "kanji": "は",
+   "lettura": "わ",
+   "romaji": "wa",
+   "significato": "particella del tema: «quanto a…», ciò di cui si parla",
+   "esempio": "わたしはエリアです (watashi wa Eria desu) io sono Elia — 今日は寒いです (きょうはさむいです) oggi fa freddo",
+   "nota": "Si scrive は ma si legge わ (wa): è una delle tre particelle con lettura speciale, con を e へ",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "日本語は難しいです (にほんごはむずかしいです) il giapponese è difficile — 晩は家にいます (ばんはいえにいます) la sera sono a casa",
+   "jlpt": "N5",
+   "trucco": "は (wa) mette il cartello sul tema: «parliamo di QUESTO». Tutto il resto della frase dice qualcosa su di lui.",
+   "simili": "が (ga): は presenta il tema già noto, が introduce il soggetto nuovo o mette l'accento su chi/che cosa è."
+  },
+  {
+   "id": "elia-kanji-が-が",
+   "kanji": "が",
+   "lettura": "が",
+   "romaji": "ga",
+   "significato": "particella del soggetto, specie se nuovo; con 好き・得意・苦手",
+   "esempio": "日本語が好きです (にほんごがすきです) mi piace il giapponese — 雨が降ります (あめがふります) piove",
+   "nota": "Con 好き (すき), 得意 (とくい) e 苦手 (にがて) la cosa va sempre con が: 日本語が得意です",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "猫がいます (ねこがいます) c'è un gatto — 数学が苦手です (すうがくがにがてです) sono debole in matematica",
+   "jlpt": "N5",
+   "trucco": "が (ga) è il dito puntato: «è QUESTO che…». Nuova informazione, soggetto in primo piano.",
+   "simili": "は (wa): が accende il riflettore sul soggetto, は mette solo il cartello del tema."
+  },
+  {
+   "id": "elia-kanji-を-お",
+   "kanji": "を",
+   "lettura": "お",
+   "romaji": "wo",
+   "significato": "particella dell'oggetto: ciò su cui cade l'azione",
+   "esempio": "日本語を勉強します (にほんごをべんきょうします) studio giapponese — 本を読みます (ほんをよみます) leggo un libro",
+   "nota": "Si scrive を ma si legge お (o, traslitterato wo): esiste solo come particella, mai dentro una parola",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "水を飲みます (みずをのみます) bevo acqua — 音楽を聞きます (おんがくをききます) ascolto musica",
+   "jlpt": "N5",
+   "trucco": "を (wo) è la freccia dell'azione: il verbo colpisce l'oggetto che sta prima di を.",
+   "simili": "が (ga): を marca chi riceve l'azione, が chi la compie o di chi si parla come soggetto."
+  },
+  {
+   "id": "elia-kanji-に-に",
+   "kanji": "に",
+   "lettura": "に",
+   "romaji": "ni",
+   "significato": "momento preciso, destinazione, luogo dove si è",
+   "esempio": "晩に勉強します (ばんにべんきょうします) la sera studio — 学校に行きます (がっこうにいきます) vado a scuola — 家にいます (いえにいます) sono a casa",
+   "nota": "Con l'esistenza (います・あります) il luogo va con に, non con で: 家にいます, non 家でいます",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "七時に起きます (しちじにおきます) mi alzo alle sette — 机の上に本があります (つくえのうえにほんがあります) sul tavolo c'è un libro",
+   "jlpt": "N5",
+   "trucco": "に (ni) è il chiodo piantato in un punto: un'ora precisa, una destinazione, il posto dove qualcosa sta fermo.",
+   "simili": "で (de): に è il punto fermo (essere, arrivare, un'ora), で è il palcoscenico dove l'azione si svolge."
+  },
+  {
+   "id": "elia-kanji-で-で",
+   "kanji": "で",
+   "lettura": "で",
+   "romaji": "de",
+   "significato": "luogo dove si svolge l'azione; anche mezzo («con»)",
+   "esempio": "家で勉強します (いえでべんきょうします) studio a casa — バスで行きます (バスでいきます) vado in autobus",
+   "nota": "Stessa casa, due particelle: 家にいます (sono a casa, esistenza) contro 家で勉強します (studio a casa, azione)",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "図書館で本を読みます (としょかんでほんをよみます) leggo in biblioteca — 箸で食べます (はしでたべます) mangio con le bacchette",
+   "jlpt": "N5",
+   "trucco": "で (de) è il palcoscenico: dove l'azione succede, o lo strumento con cui succede.",
+   "simili": "に (ni): で è dove si FA qualcosa, に è dove qualcosa STA o dove si ARRIVA."
+  },
+  {
+   "id": "elia-kanji-へ-え",
+   "kanji": "へ",
+   "lettura": "え",
+   "romaji": "e",
+   "significato": "direzione: «verso»",
+   "esempio": "学校へ行きます (がっこうへいきます) vado verso scuola — 日本へ行きます (にほんへいきます) vado in Giappone",
+   "nota": "Si scrive へ ma si legge え (e). Con 行きます・来ます・帰ります è quasi intercambiabile con に: へ sottolinea la direzione, に la destinazione",
+   "lezione": "particelle",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Particelle",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "家へ帰ります (いえへかえります) torno a casa — 東京へ行きます (とうきょうへいきます) vado a Tokyo",
+   "jlpt": "N5",
+   "trucco": "へ (e) è la freccia sulla mappa: non il punto d'arrivo, ma la direzione in cui ti muovi.",
+   "simili": "に (ni): へ guarda la direzione del viaggio, に il punto esatto in cui arrivi."
+  },
+  {
+   "id": "elia-kanji-盆栽-ぼんさい",
+   "kanji": "盆栽",
+   "lettura": "ぼんさい",
+   "romaji": "bonsai",
+   "significato": "bonsai: pianta coltivata in un vassoio",
+   "esempio": "盆栽を買いました (ぼんさいをかいました) ho comprato un bonsai — 盆栽は小さい木です (ぼんさいはちいさいきです) il bonsai è un albero piccolo",
+   "nota": "盆 (bon) = vassoio, 栽 (sai) = coltivare: letteralmente «coltivare in un vassoio»",
+   "lezione": "natura",
+   "categorie": [
+    "natura",
+    "oggetti"
+   ],
+   "gruppo": "Natura",
+   "composizione": "盆 (ボン, vassoio) + 栽 (サイ, coltivare/piantare)",
+   "radicale": "皿 — piatto, vassoio",
+   "tratti": "9+10",
+   "altri_esempi": "盆栽展 (ぼんさいてん) mostra di bonsai — 盆踊り (ぼんおどり) danza del Bon",
+   "jlpt": "N1",
+   "trucco": "Un vassoio (盆) con una pianta coltivata dentro (栽): il BONSAI è un albero in miniatura sul vassoio.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-木-き",
+   "kanji": "木",
+   "lettura": "き",
+   "romaji": "ki",
+   "significato": "albero",
+   "esempio": "大きい木 (おおきいき) un grande albero — 木の下にいます (きのしたにいます) sono sotto l'albero",
+   "nota": "Catena chiesta da Elia: 木 (un albero) → 林 (due alberi, bosco) → 森 (tre alberi, foresta). Nei composti si legge モク/ボク: 木曜日 (もくようび, giovedì, carta che hai già)",
+   "lezione": "natura",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Natura",
+   "composizione": "",
+   "radicale": "木 — albero, legno",
+   "tratti": "4",
+   "altri_esempi": "木の下 (きのした) sotto l'albero — 植木 (うえき) pianta in vaso — 木村 (きむら) Kimura, cognome comune",
+   "jlpt": "N5",
+   "trucco": "Un tronco con i rami sopra e le radici sotto: un ALBERO. È il mattone della catena: 1 albero 木, 2 alberi 林, 3 alberi 森.",
+   "simili": "本 (ほん, libro): 木 con una linea in più in basso, le radici segnate. 大 (おおきい, grande): 木 senza la linea verticale centrale."
+  },
+  {
+   "id": "elia-kanji-林-はやし",
+   "kanji": "林",
+   "lettura": "はやし",
+   "romaji": "hayashi",
+   "significato": "bosco, boschetto",
+   "esempio": "林の中で遊びます (はやしのなかであそびます) gioco nel bosco — 小さい林 (ちいさいはやし) un piccolo bosco",
+   "nota": "Catena del legno: 木 (un albero) → 林 (木+木, due alberi affiancati = bosco) → 森 (tre alberi = foresta). Nei composti: 森林 (しんりん, foresta)",
+   "lezione": "natura",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Natura",
+   "composizione": "",
+   "radicale": "木 — albero, legno",
+   "tratti": "8",
+   "altri_esempi": "林道 (りんどう) sentiero nel bosco — 森林 (しんりん) foresta — 小林 (こばやし) Kobayashi, cognome comune",
+   "jlpt": "N2",
+   "trucco": "Due alberi (木+木) uno accanto all'altro: non è più un albero solo, è un BOSCO.",
+   "simili": "森 (もり, foresta): tre alberi invece di due. Contali: 2 = 林 bosco, 3 = 森 foresta."
+  },
+  {
+   "id": "elia-kanji-森-もり",
+   "kanji": "森",
+   "lettura": "もり",
+   "romaji": "mori",
+   "significato": "foresta",
+   "esempio": "森へ行きます (もりへいきます) vado nella foresta — 森は暗いです (もりはくらいです) la foresta è buia",
+   "nota": "Catena del legno: 木 (un albero) → 林 (due alberi = bosco) → 森 (木+木+木, tre alberi, uno sopra e due sotto = foresta). Nei composti: 森林 (しんりん, foresta)",
+   "lezione": "natura",
+   "categorie": [
+    "natura"
+   ],
+   "gruppo": "Natura",
+   "composizione": "",
+   "radicale": "木 — albero, legno",
+   "tratti": "12",
+   "altri_esempi": "森林 (しんりん) foresta — 森の中 (もりのなか) dentro la foresta — 青森 (あおもり) Aomori, città",
+   "jlpt": "N2",
+   "trucco": "Tre alberi (木+木+木) fitti fitti: la FORESTA vera. La catena è completa: 1, 2, 3 alberi.",
+   "simili": "林 (はやし, bosco): due alberi invece di tre. 森 è più grande e più fitta."
+  },
+  {
+   "id": "elia-kanji-犬-いぬ",
+   "kanji": "犬",
+   "lettura": "いぬ",
+   "romaji": "inu",
+   "significato": "cane",
+   "esempio": "犬がいます (いぬがいます) c'è un cane — 大きい犬 (おおきいいぬ) un cane grande",
+   "nota": "Per gli animali domestici si usa います: 犬がいます, 猫がいます. Nei composti: 犬小屋 (いぬごや, cuccia)",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "犬 — cane",
+   "tratti": "4",
+   "altri_esempi": "子犬 (こいぬ) cucciolo — 犬小屋 (いぬごや) cuccia — 番犬 (ばんけん) cane da guardia",
+   "jlpt": "N4",
+   "trucco": "大 (grande) con un puntino in alto a destra: il muso del CANE che spunta. Il punto è il naso.",
+   "simili": "大 (おおきい, grande): senza il puntino è «grande», col puntino è il cane. 太 (ふとい, grosso): puntino in basso."
+  },
+  {
+   "id": "elia-kanji-猫-ねこ",
+   "kanji": "猫",
+   "lettura": "ねこ",
+   "romaji": "neko",
+   "significato": "gatto",
+   "esempio": "猫がいます (ねこがいます) c'è un gatto — 猫は小さいです (ねこはちいさいです) il gatto è piccolo",
+   "nota": "Il gatto che saluta nei negozi è il 招き猫 (まねきねこ). Nei composti: 子猫 (こねこ, gattino)",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "犬 — cane (radicale degli animali a quattro zampe, 犭)",
+   "tratti": "11",
+   "altri_esempi": "子猫 (こねこ) gattino — 野良猫 (のらねこ) gatto randagio — 猫舌 (ねこじた) lingua da gatto, sensibile al caldo",
+   "jlpt": "N3",
+   "trucco": "A sinistra il radicale degli animali (犭), a destra 苗 (piantina): il GATTO che si nasconde tra le piante.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-鳥-とり",
+   "kanji": "鳥",
+   "lettura": "とり",
+   "romaji": "tori",
+   "significato": "uccello",
+   "esempio": "鳥がいます (とりがいます) c'è un uccello — 鳥の声 (とりのこえ) il verso dell'uccello",
+   "nota": "Anche «pollo» come carne: 鶏肉 (とりにく). Nei composti: 小鳥 (ことり, uccellino)",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "鳥 — uccello",
+   "tratti": "11",
+   "altri_esempi": "小鳥 (ことり) uccellino — 白鳥 (はくちょう) cigno — 鳥居 (とりい) torii, il portale rosso dei santuari",
+   "jlpt": "N4",
+   "trucco": "Occhio in alto, becco a sinistra, piume e zampe sotto: un UCCELLO di profilo appollaiato.",
+   "simili": "島 (しま, isola): 鳥 con 山 (montagna) sotto — un uccello fermo su un'isola."
+  },
+  {
+   "id": "elia-kanji-馬-うま",
+   "kanji": "馬",
+   "lettura": "うま",
+   "romaji": "uma",
+   "significato": "cavallo",
+   "esempio": "馬がいます (うまがいます) c'è un cavallo — 馬に乗ります (うまにのります) monto a cavallo",
+   "nota": "Nei composti: 競馬 (けいば, corse di cavalli). 馬鹿 (ばか, stupido) si scrive con 馬+鹿, ma è solo suono",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "馬 — cavallo",
+   "tratti": "10",
+   "altri_esempi": "競馬 (けいば) corse ippiche — 子馬 (こうま) puledro — 馬車 (ばしゃ) carrozza",
+   "jlpt": "N3",
+   "trucco": "Criniera in alto, corpo e quattro zampe in basso (i quattro puntini): il CAVALLO in piedi.",
+   "simili": "鳥 (とり, uccello): anche lui ha i puntini-zampe sotto, ma sopra c'è l'occhio e il becco."
+  },
+  {
+   "id": "elia-kanji-牛-うし",
+   "kanji": "牛",
+   "lettura": "うし",
+   "romaji": "ushi",
+   "significato": "mucca, bue",
+   "esempio": "牛がいます (うしがいます) c'è una mucca — 牛の肉 (うしのにく) carne di manzo",
+   "nota": "Il latte è 牛乳 (ぎゅうにゅう), parola da supermercato. Nei composti 牛 si legge ギュウ",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "牛 — bue, mucca",
+   "tratti": "4",
+   "altri_esempi": "牛肉 (ぎゅうにく) manzo — 牛乳 (ぎゅうにゅう) latte — 子牛 (こうし) vitello",
+   "jlpt": "N4",
+   "trucco": "Testa con due corna in alto e il muso sotto: la MUCCA vista di fronte.",
+   "simili": "午 (ご, mezzogiorno): 牛 senza il tratto che spunta in alto. 牛 ha le corna, 午 no."
+  },
+  {
+   "id": "elia-kanji-豚-ぶた",
+   "kanji": "豚",
+   "lettura": "ぶた",
+   "romaji": "buta",
+   "significato": "maiale",
+   "esempio": "豚がいます (ぶたがいます) c'è un maiale — 豚の肉 (ぶたのにく) carne di maiale",
+   "nota": "La carne di maiale è 豚肉 (ぶたにく). Il maialino salvadanaio è 豚の貯金箱 (ぶたのちょきんばこ)",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "豕 — maiale",
+   "tratti": "11",
+   "altri_esempi": "豚肉 (ぶたにく) maiale (carne) — 子豚 (こぶた) maialino — 豚骨 (とんこつ) brodo di ossa di maiale, del ramen",
+   "jlpt": "N1",
+   "trucco": "A sinistra il radicale del maiale (豕), a destra la luna (月): il MAIALE grasso e tondo come la luna piena.",
+   "simili": ""
+  },
+  {
+   "id": "elia-kanji-兎-うさぎ",
+   "kanji": "兎",
+   "lettura": "うさぎ",
+   "romaji": "usagi",
+   "significato": "coniglio",
+   "esempio": "兎がいます (うさぎがいます) c'è un coniglio — 白い兎 (しろいうさぎ) un coniglio bianco",
+   "nota": "Spesso si scrive in kana: うさぎ. I conigli si contano con 羽 (わ), come gli uccelli: una vecchia storia di monaci che li spacciavano per volatili",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "儿 — gambe, persona",
+   "tratti": "8",
+   "altri_esempi": "子兎 (こうさぎ) coniglietto — 野兎 (のうさぎ) lepre — 兎小屋 (うさぎごや) conigliera",
+   "jlpt": "",
+   "trucco": "Le due lunghe orecchie in alto e le zampette sotto: il CONIGLIO. Il puntino è la coda.",
+   "simili": "免 (めん, esenzione): quasi uguale ma senza il puntino-coda. 兎 col puntino è il coniglio."
+  },
+  {
+   "id": "elia-kanji-猿-さる",
+   "kanji": "猿",
+   "lettura": "さる",
+   "romaji": "saru",
+   "significato": "scimmia",
+   "esempio": "猿がいます (さるがいます) c'è una scimmia — 猿は木に登ります (さるはきにのぼります) la scimmia si arrampica sull'albero",
+   "nota": "Il proverbio 猿も木から落ちる (さるもきからおちる): anche le scimmie cadono dagli alberi, cioè chiunque può sbagliare",
+   "lezione": "animali",
+   "categorie": [
+    "animali",
+    "natura"
+   ],
+   "gruppo": "Animali",
+   "composizione": "",
+   "radicale": "犬 — cane (radicale degli animali a quattro zampe, 犭)",
+   "tratti": "13",
+   "altri_esempi": "子猿 (こざる) scimmietta — 猿山 (さるやま) montagna delle scimmie — 猿真似 (さるまね) imitazione pedissequa",
+   "jlpt": "N1",
+   "trucco": "Radicale degli animali (犭) a sinistra, a destra una figura che si arrampica: la SCIMMIA sull'albero.",
    "simili": ""
   }
  ]
