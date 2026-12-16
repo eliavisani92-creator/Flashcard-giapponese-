@@ -1,6 +1,6 @@
 {
- "version": 16,
- "updated": "2026-12-15",
+ "version": 17,
+ "updated": "2026-12-16",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -1500,7 +1500,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "見る",
+    "lettura": "みる",
+    "gruppo": 2,
+    "masu": "見ます",
+    "mashita": "見ました",
+    "masen": "見ません",
+    "masen_deshita": "見ませんでした",
+    "te": "見て",
+    "ta": "見た",
+    "nai": "見ない",
+    "potenziale": "見られる"
+   }
   },
   {
    "id": "elia-kanji-書く-かく",
@@ -1525,7 +1538,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "書く",
+    "lettura": "かく",
+    "gruppo": 1,
+    "masu": "書きます",
+    "mashita": "書きました",
+    "masen": "書きません",
+    "masen_deshita": "書きませんでした",
+    "te": "書いて",
+    "ta": "書いた",
+    "nai": "書かない",
+    "potenziale": "書ける"
+   }
   },
   {
    "id": "elia-kanji-買う-かう",
@@ -1550,7 +1576,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "買う",
+    "lettura": "かう",
+    "gruppo": 1,
+    "masu": "買います",
+    "mashita": "買いました",
+    "masen": "買いません",
+    "masen_deshita": "買いませんでした",
+    "te": "買って",
+    "ta": "買った",
+    "nai": "買わない",
+    "potenziale": "買える"
+   }
   },
   {
    "id": "elia-kanji-食べ物-たべもの",
@@ -1682,7 +1721,20 @@
    "jlpt": "N5",
    "trucco": "やる → やって: il る cade e arriva il piccolo っ, come in 持つ → 持って.",
    "simili": "",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "やる",
+    "lettura": "やる",
+    "gruppo": 1,
+    "masu": "やります",
+    "mashita": "やりました",
+    "masen": "やりません",
+    "masen_deshita": "やりませんでした",
+    "te": "やって",
+    "ta": "やった",
+    "nai": "やらない",
+    "potenziale": "やれる"
+   }
   },
   {
    "id": "elia-kanji-みたい-みたい",
@@ -2146,7 +2198,20 @@
    "jlpt": "N5",
    "trucco": "辶 (camminare) + 韋: camminare in un'altra direzione — diverso, e quindi sbagliato.",
    "simili": "同じ (おなじ, stesso): coppia di opposti, 違う diverso e sbagliato, 同じ uguale.",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "違う",
+    "lettura": "ちがう",
+    "gruppo": 1,
+    "masu": "違います",
+    "mashita": "違いました",
+    "masen": "違いません",
+    "masen_deshita": "違いませんでした",
+    "te": "違って",
+    "ta": "違った",
+    "nai": "違わない",
+    "potenziale": "違える"
+   }
   },
   {
    "id": "elia-kanji-商品-しょうひん",
@@ -9145,7 +9210,20 @@
    "jlpt": "N4",
    "trucco": "思 è un campo (田) sopra un cuore (心): i pensieri coltivati nel cuore, non solo nella testa.",
    "simili": "考える（かんがえる）= riflettere, ragionare su un problema; 思う è opinione o sentimento",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "思う",
+    "lettura": "おもう",
+    "gruppo": 1,
+    "masu": "思います",
+    "mashita": "思いました",
+    "masen": "思いません",
+    "masen_deshita": "思いませんでした",
+    "te": "思って",
+    "ta": "思った",
+    "nai": "思わない",
+    "potenziale": "思える"
+   }
   },
   {
    "id": "elia-kanji-知る-しる",
@@ -9167,7 +9245,20 @@
    "jlpt": "N4",
    "trucco": "知 è una freccia (矢) sopra una bocca (口): l'informazione ti colpisce e la sai, pronta da dire.",
    "simili": "分かる（わかる）= capire / essere chiaro; 知る è sapere un fatto o conoscere qualcuno",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "知る",
+    "lettura": "しる",
+    "gruppo": 1,
+    "masu": "知ります",
+    "mashita": "知りました",
+    "masen": "知りません",
+    "masen_deshita": "知りませんでした",
+    "te": "知って",
+    "ta": "知った",
+    "nai": "知らない",
+    "potenziale": "知れる"
+   }
   },
   {
    "id": "elia-kanji-分かる-わかる",
@@ -9189,7 +9280,20 @@
    "jlpt": "",
    "trucco": "分 vuol dire dividere: quando dividi una cosa nei suoi pezzi, finalmente la capisci.",
    "simili": "知る（しる）= sapere un fatto/conoscere; 分かる = capire come stanno le cose",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "分かる",
+    "lettura": "わかる",
+    "gruppo": 1,
+    "masu": "分かります",
+    "mashita": "分かりました",
+    "masen": "分かりません",
+    "masen_deshita": "分かりませんでした",
+    "te": "分かって",
+    "ta": "分かった",
+    "nai": "分からない",
+    "potenziale": "分かれる"
+   }
   },
   {
    "id": "elia-kanji-教える-おしえる",
@@ -9211,7 +9315,20 @@
    "jlpt": "N4",
    "trucco": "Chi insegna «spinge» piano la conoscenza nella testa dell'altro, finché resta: 教える è la mano che guida.",
    "simili": "習う（ならう）= imparare da qualcuno (il contrario); 学ぶ（まなぶ）= apprendere in generale; 勉強する（べんきょう する）= studiare",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "教える",
+    "lettura": "おしえる",
+    "gruppo": 2,
+    "masu": "教えます",
+    "mashita": "教えました",
+    "masen": "教えません",
+    "masen_deshita": "教えませんでした",
+    "te": "教えて",
+    "ta": "教えた",
+    "nai": "教えない",
+    "potenziale": "教えられる"
+   }
   },
   {
    "id": "elia-kanji-習う-ならう",
@@ -9233,7 +9350,20 @@
    "jlpt": "N4",
    "trucco": "習 ha le ali (羽) in alto: il pulcino impara a volare seguendo chi sa già farlo.",
    "simili": "教える（おしえる）= insegnare (il contrario); 覚える（おぼえる）= memorizzare; 学ぶ（まなぶ）= apprendere in generale",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "習う",
+    "lettura": "ならう",
+    "gruppo": 1,
+    "masu": "習います",
+    "mashita": "習いました",
+    "masen": "習いません",
+    "masen_deshita": "習いませんでした",
+    "te": "習って",
+    "ta": "習った",
+    "nai": "習わない",
+    "potenziale": "習える"
+   }
   },
   {
    "id": "elia-kanji-忘れる-わすれる",
@@ -9255,7 +9385,20 @@
    "jlpt": "N3",
    "trucco": "忘 è un cuore (心) sotto qualcosa che sparisce (亡): la cosa svanisce dal cuore e la dimentichi.",
    "simili": "覚える（おぼえる）= memorizzare/ricordare (il contrario); 思い出す（おもいだす）= ricordarsi all'improvviso",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "忘れる",
+    "lettura": "わすれる",
+    "gruppo": 2,
+    "masu": "忘れます",
+    "mashita": "忘れました",
+    "masen": "忘れません",
+    "masen_deshita": "忘れませんでした",
+    "te": "忘れて",
+    "ta": "忘れた",
+    "nai": "忘れない",
+    "potenziale": "忘れられる"
+   }
   },
   {
    "id": "elia-kanji-覚える-おぼえる",
@@ -9277,7 +9420,20 @@
    "jlpt": "N3",
    "trucco": "覚える è guardare una cosa finché resta impressa negli occhi: la rivedi e la sai a memoria.",
    "simili": "忘れる（わすれる）= dimenticare (il contrario); 習う（ならう）= imparare con lezioni/pratica, 覚える è fissare in memoria",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "覚える",
+    "lettura": "おぼえる",
+    "gruppo": 2,
+    "masu": "覚えます",
+    "mashita": "覚えました",
+    "masen": "覚えません",
+    "masen_deshita": "覚えませんでした",
+    "te": "覚えて",
+    "ta": "覚えた",
+    "nai": "覚えない",
+    "potenziale": "覚えられる"
+   }
   },
   {
    "id": "elia-kanji-答える-こたえる",
@@ -9299,7 +9455,20 @@
    "jlpt": "N4",
    "trucco": "答 ha 合 (unire) sotto: la risposta si unisce alla domanda come due pezzi di un puzzle.",
    "simili": "質問する（しつもん する）= fare una domanda (il contrario); 返事する（へんじ する）= rispondere/replicare a un messaggio o a una chiamata",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "答える",
+    "lettura": "こたえる",
+    "gruppo": 2,
+    "masu": "答えます",
+    "mashita": "答えました",
+    "masen": "答えません",
+    "masen_deshita": "答えませんでした",
+    "te": "答えて",
+    "ta": "答えた",
+    "nai": "答えない",
+    "potenziale": "答えられる"
+   }
   },
   {
    "id": "elia-kanji-頼む-たのむ",
@@ -9321,7 +9490,20 @@
    "jlpt": "N3",
    "trucco": "頼む è consegnare un fascio nelle mani di qualcuno fidandoti: «te lo affido, per favore».",
    "simili": "質問する（しつもん する）= chiedere un'informazione; お願いする（おねがい する）= chiedere un favore in modo più cortese",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "頼む",
+    "lettura": "たのむ",
+    "gruppo": 1,
+    "masu": "頼みます",
+    "mashita": "頼みました",
+    "masen": "頼みません",
+    "masen_deshita": "頼みませんでした",
+    "te": "頼んで",
+    "ta": "頼んだ",
+    "nai": "頼まない",
+    "potenziale": "頼める"
+   }
   },
   {
    "id": "elia-kanji-できる-できる",
@@ -9343,7 +9525,20 @@
    "jlpt": "",
    "trucco": "Dekiru è una porta che si apre: prima non potevi, ora «esce» la capacità e ce la fai.",
    "simili": "分かる（わかる）= capire; 上手（じょうず）= bravo in qualcosa (aggettivo, non verbo)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "できる",
+    "lettura": "できる",
+    "gruppo": 2,
+    "masu": "できます",
+    "mashita": "できました",
+    "masen": "できません",
+    "masen_deshita": "できませんでした",
+    "te": "できて",
+    "ta": "できた",
+    "nai": "できない",
+    "potenziale": "—"
+   }
   },
   {
    "id": "elia-kanji-なる-なる",
@@ -9365,7 +9560,20 @@
    "jlpt": "",
    "trucco": "Naru è una curva: la strada cambia direzione e tu diventi qualcosa di nuovo.",
    "simili": "する usato per rendere: 部屋をきれいにする（へやを きれいに する）= rendere la stanza pulita (sei tu a farlo, なる è il cambiamento da solo)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "なる",
+    "lettura": "なる",
+    "gruppo": 1,
+    "masu": "なります",
+    "mashita": "なりました",
+    "masen": "なりません",
+    "masen_deshita": "なりませんでした",
+    "te": "なって",
+    "ta": "なった",
+    "nai": "ならない",
+    "potenziale": "なれる"
+   }
   },
   {
    "id": "elia-kanji-ある-ある",
@@ -9387,7 +9595,20 @@
    "jlpt": "",
    "trucco": "Aru è un oggetto fermo sul tavolo: c'è, sta lì, non si muove da solo.",
    "simili": "いる = esserci per persone e animali; 持っている（もって いる）= avere/possedere qualcosa con sé",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "ある",
+    "lettura": "ある",
+    "gruppo": 1,
+    "masu": "あります",
+    "mashita": "ありました",
+    "masen": "ありません",
+    "masen_deshita": "ありませんでした",
+    "te": "あって",
+    "ta": "あった",
+    "nai": "ない",
+    "potenziale": "ありえる"
+   }
   },
   {
    "id": "elia-kanji-いる-いる",
@@ -9409,7 +9630,20 @@
    "jlpt": "",
    "trucco": "Iru inizia come una persona in piedi: «i» è qualcuno vivo che sta in un posto.",
    "simili": "ある = esserci per cose inanimate; 住む（すむ）= abitare/vivere in un luogo",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "いる",
+    "lettura": "いる",
+    "gruppo": 2,
+    "masu": "います",
+    "mashita": "いました",
+    "masen": "いません",
+    "masen_deshita": "いませんでした",
+    "te": "いて",
+    "ta": "いた",
+    "nai": "いない",
+    "potenziale": "いられる"
+   }
   },
   {
    "id": "elia-kanji-使う-つかう",
@@ -9431,7 +9665,20 @@
    "jlpt": "N4",
    "trucco": "使 ha una persona a sinistra: la mano che impugna uno strumento e lo mette al lavoro.",
    "simili": "作る（つくる）= creare/fare qualcosa di nuovo; 利用する（りよう する）= utilizzare (più formale)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "使う",
+    "lettura": "つかう",
+    "gruppo": 1,
+    "masu": "使います",
+    "mashita": "使いました",
+    "masen": "使いません",
+    "masen_deshita": "使いませんでした",
+    "te": "使って",
+    "ta": "使った",
+    "nai": "使わない",
+    "potenziale": "使える"
+   }
   },
   {
    "id": "elia-kanji-作る-つくる",
@@ -9453,7 +9700,20 @@
    "jlpt": "N4",
    "trucco": "Tsu-ku-ru: tre colpi delle mani che modellano l'argilla finché nasce l'oggetto.",
    "simili": "使う（つかう）= usare qualcosa che esiste già; できる = essere pronto/finito",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "作る",
+    "lettura": "つくる",
+    "gruppo": 1,
+    "masu": "作ります",
+    "mashita": "作りました",
+    "masen": "作りません",
+    "masen_deshita": "作りませんでした",
+    "te": "作って",
+    "ta": "作った",
+    "nai": "作らない",
+    "potenziale": "作れる"
+   }
   },
   {
    "id": "elia-kanji-会う-あう",
@@ -9477,7 +9737,20 @@
    "simili": "合う（あう）= adattarsi, combaciare, stare bene (stessa lettura, kanji diverso)",
    "muse": [
     "Verbi in -masu"
-   ]
+   ],
+   "verbo": {
+    "base": "会う",
+    "lettura": "あう",
+    "gruppo": 1,
+    "masu": "会います",
+    "mashita": "会いました",
+    "masen": "会いません",
+    "masen_deshita": "会いませんでした",
+    "te": "会って",
+    "ta": "会った",
+    "nai": "会わない",
+    "potenziale": "会える"
+   }
   },
   {
    "id": "elia-kanji-待つ-まつ",
@@ -9499,7 +9772,20 @@
    "jlpt": "N4",
    "trucco": "待 è un passo (彳) fermo davanti a un tempio (寺): stai lì ad aspettare che si apra.",
    "simili": "持つ（もつ）= avere/tenere in mano: kanji quasi uguale, 待 ha il passo 彳, 持 ha la mano 扌",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "待つ",
+    "lettura": "まつ",
+    "gruppo": 1,
+    "masu": "待ちます",
+    "mashita": "待ちました",
+    "masen": "待ちません",
+    "masen_deshita": "待ちませんでした",
+    "te": "待って",
+    "ta": "待った",
+    "nai": "待たない",
+    "potenziale": "待てる"
+   }
   },
   {
    "id": "elia-kanji-働く-はたらく",
@@ -9523,7 +9809,20 @@
    "simili": "仕事する（しごと する）= lavorare/fare il proprio lavoro; 動く（うごく）= muoversi",
    "muse": [
     "Verbi in -masu"
-   ]
+   ],
+   "verbo": {
+    "base": "働く",
+    "lettura": "はたらく",
+    "gruppo": 1,
+    "masu": "働きます",
+    "mashita": "働きました",
+    "masen": "働きません",
+    "masen_deshita": "働きませんでした",
+    "te": "働いて",
+    "ta": "働いた",
+    "nai": "働かない",
+    "potenziale": "働ける"
+   }
   },
   {
    "id": "elia-kanji-休む-やすむ",
@@ -9547,7 +9846,20 @@
    "simili": "寝る（ねる）= dormire/andare a letto; 休む è riposare senza necessariamente dormire",
    "muse": [
     "Verbi in -masu"
-   ]
+   ],
+   "verbo": {
+    "base": "休む",
+    "lettura": "やすむ",
+    "gruppo": 1,
+    "masu": "休みます",
+    "mashita": "休みました",
+    "masen": "休みません",
+    "masen_deshita": "休みませんでした",
+    "te": "休んで",
+    "ta": "休んだ",
+    "nai": "休まない",
+    "potenziale": "休める"
+   }
   },
   {
    "id": "elia-kanji-寝る-ねる",
@@ -9571,7 +9883,20 @@
    "simili": "起きる（おきる）= svegliarsi/alzarsi (il contrario); 眠る（ねむる）= dormire (più sul sonno in sé); 眠い（ねむい）= assonnato",
    "muse": [
     "Verbi in -masu"
-   ]
+   ],
+   "verbo": {
+    "base": "寝る",
+    "lettura": "ねる",
+    "gruppo": 2,
+    "masu": "寝ます",
+    "mashita": "寝ました",
+    "masen": "寝ません",
+    "masen_deshita": "寝ませんでした",
+    "te": "寝て",
+    "ta": "寝た",
+    "nai": "寝ない",
+    "potenziale": "寝られる"
+   }
   },
   {
    "id": "elia-kanji-起きる-おきる",
@@ -9595,7 +9920,20 @@
    "simili": "寝る（ねる）= andare a letto/dormire (il contrario); 起こす（おこす）= svegliare qualcuno (transitivo)",
    "muse": [
     "Verbi in -masu"
-   ]
+   ],
+   "verbo": {
+    "base": "起きる",
+    "lettura": "おきる",
+    "gruppo": 2,
+    "masu": "起きます",
+    "mashita": "起きました",
+    "masen": "起きません",
+    "masen_deshita": "起きませんでした",
+    "te": "起きて",
+    "ta": "起きた",
+    "nai": "起きない",
+    "potenziale": "起きられる"
+   }
   },
   {
    "id": "elia-kanji-始める-はじめる",
@@ -9617,7 +9955,20 @@
    "jlpt": "N4",
    "trucco": "始める è il primo passo sulla piattaforma: sei tu che dai il via, non succede da solo.",
    "simili": "終わる（おわる）= finire (intransitivo); 始まる（はじまる）= cominciare da solo (la lezione comincia)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "始める",
+    "lettura": "はじめる",
+    "gruppo": 2,
+    "masu": "始めます",
+    "mashita": "始めました",
+    "masen": "始めません",
+    "masen_deshita": "始めませんでした",
+    "te": "始めて",
+    "ta": "始めた",
+    "nai": "始めない",
+    "potenziale": "始められる"
+   }
   },
   {
    "id": "elia-kanji-終わる-おわる",
@@ -9639,7 +9990,20 @@
    "jlpt": "N4",
    "trucco": "終 è un filo (糸) che arriva all'inverno (冬): il filo della stagione è arrivato alla fine.",
    "simili": "始める（はじめる）= iniziare qualcosa; 終える（おえる）= portare a termine qualcosa (transitivo)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "終わる",
+    "lettura": "おわる",
+    "gruppo": 1,
+    "masu": "終わります",
+    "mashita": "終わりました",
+    "masen": "終わりません",
+    "masen_deshita": "終わりませんでした",
+    "te": "終わって",
+    "ta": "終わった",
+    "nai": "終わらない",
+    "potenziale": "終われる"
+   }
   },
   {
    "id": "elia-kanji-手伝う-てつだう",
@@ -9661,7 +10025,20 @@
    "jlpt": "N3",
    "trucco": "手伝う comincia con 手 (mano): presti la tua mano a qualcuno nel suo lavoro.",
    "simili": "助ける（たすける）= aiutare/salvare chi è in difficoltà; 手伝う è dare una mano in un'attività concreta",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "手伝う",
+    "lettura": "てつだう",
+    "gruppo": 1,
+    "masu": "手伝います",
+    "mashita": "手伝いました",
+    "masen": "手伝いません",
+    "masen_deshita": "手伝いませんでした",
+    "te": "手伝って",
+    "ta": "手伝った",
+    "nai": "手伝わない",
+    "potenziale": "手伝える"
+   }
   },
   {
    "id": "elia-kanji-帰る-かえる",
@@ -9683,7 +10060,20 @@
    "jlpt": "N4",
    "trucco": "Kaeru è una ruota che gira e torna al punto di partenza: casa.",
    "simili": "返す（かえす）= restituire/dare indietro (stessa radice sonora, kanji diverso)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "帰る",
+    "lettura": "かえる",
+    "gruppo": 1,
+    "masu": "帰ります",
+    "mashita": "帰りました",
+    "masen": "帰りません",
+    "masen_deshita": "帰りませんでした",
+    "te": "帰って",
+    "ta": "帰った",
+    "nai": "帰らない",
+    "potenziale": "帰れる"
+   }
   },
   {
    "id": "elia-kanji-歩く-あるく",
@@ -9705,7 +10095,20 @@
    "jlpt": "N4",
    "trucco": "歩 è fermarsi (止) più poco (少): piccoli passi, uno dopo l'altro, senza correre.",
    "simili": "走る（はしる）= correre; 散歩する（さんぽ する）= fare una passeggiata",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "歩く",
+    "lettura": "あるく",
+    "gruppo": 1,
+    "masu": "歩きます",
+    "mashita": "歩きました",
+    "masen": "歩きません",
+    "masen_deshita": "歩きませんでした",
+    "te": "歩いて",
+    "ta": "歩いた",
+    "nai": "歩かない",
+    "potenziale": "歩ける"
+   }
   },
   {
    "id": "elia-kanji-走る-はしる",
@@ -9727,7 +10130,20 @@
    "jlpt": "N4",
    "trucco": "走 è una persona con le gambe in movimento e la terra che scorre sotto: sta correndo.",
    "simili": "歩く（あるく）= camminare; 逃げる（にげる）= fuggire/scappare",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "走る",
+    "lettura": "はしる",
+    "gruppo": 1,
+    "masu": "走ります",
+    "mashita": "走りました",
+    "masen": "走りません",
+    "masen_deshita": "走りませんでした",
+    "te": "走って",
+    "ta": "走った",
+    "nai": "走らない",
+    "potenziale": "走れる"
+   }
   },
   {
    "id": "elia-kanji-乗る-のる",
@@ -9749,7 +10165,20 @@
    "jlpt": "N3",
    "trucco": "Noru è mettere i piedi sul mezzo e farsi portare: sali su e il veicolo fa il resto.",
    "simili": "降りる（おりる）= scendere da un mezzo (il contrario); 載る（のる）= essere caricato sopra qualcosa (stessa lettura)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "乗る",
+    "lettura": "のる",
+    "gruppo": 1,
+    "masu": "乗ります",
+    "mashita": "乗りました",
+    "masen": "乗りません",
+    "masen_deshita": "乗りませんでした",
+    "te": "乗って",
+    "ta": "乗った",
+    "nai": "乗らない",
+    "potenziale": "乗れる"
+   }
   },
   {
    "id": "elia-kanji-降りる-おりる",
@@ -9771,7 +10200,20 @@
    "jlpt": "N3",
    "trucco": "降 ha la collina a sinistra: scendi lungo il versante, passo dopo passo, fino in basso.",
    "simili": "乗る（のる）= salire su un mezzo (il contrario); 降る（ふる）= piovere/cadere dal cielo (stesso kanji, lettura diversa)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "降りる",
+    "lettura": "おりる",
+    "gruppo": 2,
+    "masu": "降ります",
+    "mashita": "降りました",
+    "masen": "降りません",
+    "masen_deshita": "降りませんでした",
+    "te": "降りて",
+    "ta": "降りた",
+    "nai": "降りない",
+    "potenziale": "降りられる"
+   }
   },
   {
    "id": "elia-kanji-開ける-あける",
@@ -9793,7 +10235,20 @@
    "jlpt": "N4",
    "trucco": "開 è una porta (門) con le ante che si spalancano: spingi e si apre.",
    "simili": "閉める（しめる）= chiudere (il contrario); 開く（あく）= aprirsi da solo; 開く（ひらく）= aprire (libro, ombrello, evento)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "開ける",
+    "lettura": "あける",
+    "gruppo": 2,
+    "masu": "開けます",
+    "mashita": "開けました",
+    "masen": "開けません",
+    "masen_deshita": "開けませんでした",
+    "te": "開けて",
+    "ta": "開けた",
+    "nai": "開けない",
+    "potenziale": "開けられる"
+   }
   },
   {
    "id": "elia-kanji-閉める-しめる",
@@ -9815,7 +10270,20 @@
    "jlpt": "N3",
    "trucco": "閉 è una porta (門) con la sbarra in mezzo: la chiudi e la blocchi.",
    "simili": "開ける（あける）= aprire (il contrario); 閉まる（しまる）= chiudersi da solo; 閉じる（とじる）= chiudere (occhi, libro)",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "閉める",
+    "lettura": "しめる",
+    "gruppo": 2,
+    "masu": "閉めます",
+    "mashita": "閉めました",
+    "masen": "閉めません",
+    "masen_deshita": "閉めませんでした",
+    "te": "閉めて",
+    "ta": "閉めた",
+    "nai": "閉めない",
+    "potenziale": "閉められる"
+   }
   },
   {
    "id": "elia-kanji-空-そら",
@@ -11583,7 +12051,20 @@
    "jlpt": "N4",
    "trucco": "質問 + する: 'fare domanda', come tanti nomi che diventano verbi con する.",
    "simili": "聞く（きく, chiedere/ascoltare): 質問する è porre una domanda precisa, 聞く è chiedere in generale.",
-   "muse": []
+   "muse": [],
+   "verbo": {
+    "base": "質問する",
+    "lettura": "しつもんする",
+    "gruppo": 3,
+    "masu": "質問します",
+    "mashita": "質問しました",
+    "masen": "質問しません",
+    "masen_deshita": "質問しませんでした",
+    "te": "質問して",
+    "ta": "質問した",
+    "nai": "質問しない",
+    "potenziale": "質問できる"
+   }
   },
   {
    "id": "elia-kanji-答え-こたえ",
@@ -11850,7 +12331,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "食べる",
+    "lettura": "たべる",
+    "gruppo": 2,
+    "masu": "食べます",
+    "mashita": "食べました",
+    "masen": "食べません",
+    "masen_deshita": "食べませんでした",
+    "te": "食べて",
+    "ta": "食べた",
+    "nai": "食べない",
+    "potenziale": "食べられる"
+   }
   },
   {
    "id": "elia-kanji-飲む-のむ",
@@ -11875,7 +12369,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "飲む",
+    "lettura": "のむ",
+    "gruppo": 1,
+    "masu": "飲みます",
+    "mashita": "飲みました",
+    "masen": "飲みません",
+    "masen_deshita": "飲みませんでした",
+    "te": "飲んで",
+    "ta": "飲んだ",
+    "nai": "飲まない",
+    "potenziale": "飲める"
+   }
   },
   {
    "id": "elia-kanji-行く-いく",
@@ -11900,7 +12407,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "行く",
+    "lettura": "いく",
+    "gruppo": 1,
+    "masu": "行きます",
+    "mashita": "行きました",
+    "masen": "行きません",
+    "masen_deshita": "行きませんでした",
+    "te": "行って",
+    "ta": "行った",
+    "nai": "行かない",
+    "potenziale": "行ける"
+   }
   },
   {
    "id": "elia-kanji-来る-くる",
@@ -11925,7 +12445,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "来る",
+    "lettura": "くる",
+    "gruppo": 3,
+    "masu": "来ます",
+    "mashita": "来ました",
+    "masen": "来ません",
+    "masen_deshita": "来ませんでした",
+    "te": "来て",
+    "ta": "来た",
+    "nai": "来ない",
+    "potenziale": "来られる"
+   }
   },
   {
    "id": "elia-kanji-読む-よむ",
@@ -11950,7 +12483,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "読む",
+    "lettura": "よむ",
+    "gruppo": 1,
+    "masu": "読みます",
+    "mashita": "読みました",
+    "masen": "読みません",
+    "masen_deshita": "読みませんでした",
+    "te": "読んで",
+    "ta": "読んだ",
+    "nai": "読まない",
+    "potenziale": "読める"
+   }
   },
   {
    "id": "elia-kanji-する-する",
@@ -11975,7 +12521,20 @@
    "muse": [
     "Verbi in -masu",
     "Forma in -te"
-   ]
+   ],
+   "verbo": {
+    "base": "する",
+    "lettura": "する",
+    "gruppo": 3,
+    "masu": "します",
+    "mashita": "しました",
+    "masen": "しません",
+    "masen_deshita": "しませんでした",
+    "te": "して",
+    "ta": "した",
+    "nai": "しない",
+    "potenziale": "できる"
+   }
   },
   {
    "id": "elia-kanji-です-です",
@@ -12072,6 +12631,2246 @@
    "muse": [
     "Desu e aggettivi"
    ]
+  },
+  {
+   "id": "elia-kanji-聞く-きく",
+   "kanji": "聞く",
+   "lettura": "きく",
+   "romaji": "kiku",
+   "significato": "ascoltare; chiedere (un'informazione)",
+   "esempio": "音楽を聞きます。（おんがくを ききます。） Ascolto musica.",
+   "nota": "Gruppo 1: 聞く → 聞きます. Oggetto con を: 音楽を聞く. «Chiedere» a qualcuno: 人に聞く. Il -te è 聞いて.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "耳 — orecchio",
+   "tratti": "14",
+   "altri_esempi": "話を聞く（はなしを きく）ascoltare un discorso — 道を聞く（みちを きく）chiedere la strada — 聞こえる（きこえる）si sente",
+   "jlpt": "N5",
+   "trucco": "聞 è un orecchio (耳) dentro una porta: tendi l'orecchio alla porta e ascolti, o chiedi chi c'è.",
+   "simili": "聞こえる（きこえる, si sente): 聞く è ascoltare/chiedere attivamente, 聞こえる è ciò che arriva all'orecchio.",
+   "muse": [],
+   "verbo": {
+    "base": "聞く",
+    "lettura": "きく",
+    "gruppo": 1,
+    "masu": "聞きます",
+    "mashita": "聞きました",
+    "masen": "聞きません",
+    "masen_deshita": "聞きませんでした",
+    "te": "聞いて",
+    "ta": "聞いた",
+    "nai": "聞かない",
+    "potenziale": "聞ける"
+   }
+  },
+  {
+   "id": "elia-kanji-話す-はなす",
+   "kanji": "話す",
+   "lettura": "はなす",
+   "romaji": "hanasu",
+   "significato": "parlare, dire",
+   "esempio": "日本語を話します。（にほんごを はなします。） Parlo giapponese.",
+   "nota": "Gruppo 1: 話す → 話します. Lingua con を o で: 日本語で話す = parlare in giapponese. Il nome è 話 (はなし, discorso/storia).",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "言 — parola",
+   "tratti": "13",
+   "altri_esempi": "友達と話す（ともだちと はなす）parlare con un amico — 電話で話す（でんわで はなす）parlare al telefono",
+   "jlpt": "N5",
+   "trucco": "話 ha 言 (parole) a sinistra: le parole che escono e diventano discorso.",
+   "simili": "言う（いう, dire): 話す è parlare/conversare, 言う è dire una cosa precisa.",
+   "muse": [],
+   "verbo": {
+    "base": "話す",
+    "lettura": "はなす",
+    "gruppo": 1,
+    "masu": "話します",
+    "mashita": "話しました",
+    "masen": "話しません",
+    "masen_deshita": "話しませんでした",
+    "te": "話して",
+    "ta": "話した",
+    "nai": "話さない",
+    "potenziale": "話せる"
+   }
+  },
+  {
+   "id": "elia-kanji-考える-かんがえる",
+   "kanji": "考える",
+   "lettura": "かんがえる",
+   "romaji": "kangaeru",
+   "significato": "pensare, riflettere, ragionare su",
+   "esempio": "よく考えてください。（よく かんがえて ください。） Pensaci bene, per favore.",
+   "nota": "Gruppo 2: 考える → 考えます. Ragionamento su un problema: 問題を考える. Diverso da 思う (opinione/sentimento).",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "老 — vecchio",
+   "tratti": "6",
+   "altri_esempi": "将来を考える（しょうらいを かんがえる）pensare al futuro — 考え方（かんがえかた）modo di pensare",
+   "jlpt": "N4",
+   "trucco": "考 è il vecchio (老) che si china a riflettere: pensare con calma, come un anziano saggio.",
+   "simili": "思う（おもう, pensare/credere): 考える è ragionare su un problema, 思う è opinione o sentimento.",
+   "muse": [],
+   "verbo": {
+    "base": "考える",
+    "lettura": "かんがえる",
+    "gruppo": 2,
+    "masu": "考えます",
+    "mashita": "考えました",
+    "masen": "考えません",
+    "masen_deshita": "考えませんでした",
+    "te": "考えて",
+    "ta": "考えた",
+    "nai": "考えない",
+    "potenziale": "考えられる"
+   }
+  },
+  {
+   "id": "elia-kanji-調べる-しらべる",
+   "kanji": "調べる",
+   "lettura": "しらべる",
+   "romaji": "shiraberu",
+   "significato": "controllare, verificare; cercare (un'informazione)",
+   "esempio": "言葉を調べます。（ことばを しらべます。） Cerco/controllo una parola.",
+   "nota": "Gruppo 2: 調べる → 調べます. 辞書で調べる = cercare sul dizionario; インターネットで調べる = cercare su internet.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "言 — parola",
+   "tratti": "15",
+   "altri_esempi": "時間を調べる（じかんを しらべる）controllare l'orario — 調べ物（しらべもの）ricerca da fare",
+   "jlpt": "N3",
+   "trucco": "調 è 言 (parole) con 周 (girare intorno): giri intorno alle parole finché le verifichi.",
+   "simili": "探す（さがす, cercare una cosa): 調べる cerca informazioni, 探す cerca oggetti o persone.",
+   "muse": [],
+   "verbo": {
+    "base": "調べる",
+    "lettura": "しらべる",
+    "gruppo": 2,
+    "masu": "調べます",
+    "mashita": "調べました",
+    "masen": "調べません",
+    "masen_deshita": "調べませんでした",
+    "te": "調べて",
+    "ta": "調べた",
+    "nai": "調べない",
+    "potenziale": "調べられる"
+   }
+  },
+  {
+   "id": "elia-kanji-探す-さがす",
+   "kanji": "探す",
+   "lettura": "さがす",
+   "romaji": "sagasu",
+   "significato": "cercare (una cosa, una persona, un lavoro)",
+   "esempio": "鍵を探しています。（かぎを さがして います。） Sto cercando le chiavi.",
+   "nota": "Gruppo 1: 探す → 探します. 探しています = sto cercando (ora). Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "11",
+   "altri_esempi": "仕事を探す（しごとを さがす）cercare lavoro — 探し物（さがしもの）cosa che si cerca",
+   "jlpt": "N3",
+   "trucco": "探 ha la mano (手) a sinistra: cerchi tastando con la mano, frugando ovunque.",
+   "simili": "見つける（みつける, trovare): 探す è cercare, 見つける è trovare, il risultato.",
+   "muse": [],
+   "verbo": {
+    "base": "探す",
+    "lettura": "さがす",
+    "gruppo": 1,
+    "masu": "探します",
+    "mashita": "探しました",
+    "masen": "探しません",
+    "masen_deshita": "探しませんでした",
+    "te": "探して",
+    "ta": "探した",
+    "nai": "探さない",
+    "potenziale": "探せる"
+   }
+  },
+  {
+   "id": "elia-kanji-見つける-みつける",
+   "kanji": "見つける",
+   "lettura": "みつける",
+   "romaji": "mitsukeru",
+   "significato": "trovare, scoprire",
+   "esempio": "鍵を見つけました。（かぎを みつけました。） Ho trovato le chiavi.",
+   "nota": "Gruppo 2: 見つける → 見つけます. 見 (vedere) + 付ける (attaccare): lo sguardo si attacca alla cosa e la trovi. Intransitivo: 見つかる = essere trovato.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "見 — vedere",
+   "tratti": "7",
+   "altri_esempi": "仕事を見つける（しごとを みつける）trovare lavoro — 見つかる（みつかる）essere trovato / trovarsi",
+   "jlpt": "N5",
+   "trucco": "Lo sguardo (見) si incolla (付ける) alla cosa cercata: trovata!",
+   "simili": "探す（さがす, cercare): 見つける è il momento in cui la ricerca riesce.",
+   "muse": [],
+   "verbo": {
+    "base": "見つける",
+    "lettura": "みつける",
+    "gruppo": 2,
+    "masu": "見つけます",
+    "mashita": "見つけました",
+    "masen": "見つけません",
+    "masen_deshita": "見つけませんでした",
+    "te": "見つけて",
+    "ta": "見つけた",
+    "nai": "見つけない",
+    "potenziale": "見つけられる"
+   }
+  },
+  {
+   "id": "elia-kanji-選ぶ-えらぶ",
+   "kanji": "選ぶ",
+   "lettura": "えらぶ",
+   "romaji": "erabu",
+   "significato": "scegliere, selezionare",
+   "esempio": "好きな色を選んでください。（すきな いろを えらんで ください。） Scegli il colore che ti piace.",
+   "nota": "Gruppo 1: 選ぶ → 選びます. Il -te sonorizza: 選んで. Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "15",
+   "altri_esempi": "本を選ぶ（ほんを えらぶ）scegliere un libro — 選択（せんたく）scelta, selezione",
+   "jlpt": "N3",
+   "trucco": "選 ha il cammino (辶) sotto: tra tante strade ne scegli una e la percorri.",
+   "simili": "決める（きめる, decidere): 選ぶ è scegliere tra opzioni, 決める è decidere/fissare.",
+   "muse": [],
+   "verbo": {
+    "base": "選ぶ",
+    "lettura": "えらぶ",
+    "gruppo": 1,
+    "masu": "選びます",
+    "mashita": "選びました",
+    "masen": "選びません",
+    "masen_deshita": "選びませんでした",
+    "te": "選んで",
+    "ta": "選んだ",
+    "nai": "選ばない",
+    "potenziale": "選べる"
+   }
+  },
+  {
+   "id": "elia-kanji-決める-きめる",
+   "kanji": "決める",
+   "lettura": "きめる",
+   "romaji": "kimeru",
+   "significato": "decidere, stabilire, fissare",
+   "esempio": "時間を決めましょう。（じかんを きめましょう。） Decidiamo l'orario.",
+   "nota": "Gruppo 2: 決める → 決めます. Oggetto con を: 日を決める = fissare il giorno. Intransitivo: 決まる = essere deciso.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "7",
+   "altri_esempi": "予定を決める（よていを きめる）decidere il programma — 決まる（きまる）essere deciso",
+   "jlpt": "N3",
+   "trucco": "決 ha l'acqua (水) a sinistra: come un argine che decide dove va il fiume, tu decidi la direzione.",
+   "simili": "選ぶ（えらぶ, scegliere): 決める fissa la decisione, 選ぶ seleziona tra le opzioni.",
+   "muse": [],
+   "verbo": {
+    "base": "決める",
+    "lettura": "きめる",
+    "gruppo": 2,
+    "masu": "決めます",
+    "mashita": "決めました",
+    "masen": "決めません",
+    "masen_deshita": "決めませんでした",
+    "te": "決めて",
+    "ta": "決めた",
+    "nai": "決めない",
+    "potenziale": "決められる"
+   }
+  },
+  {
+   "id": "elia-kanji-比べる-くらべる",
+   "kanji": "比べる",
+   "lettura": "くらべる",
+   "romaji": "kuraberu",
+   "significato": "confrontare, paragonare",
+   "esempio": "二つの値段を比べます。（ふたつの ねだんを くらべます。） Confronto i due prezzi.",
+   "nota": "Gruppo 2: 比べる → 比べます. Schema: AとBを比べる = confrontare A e B.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "比 — confrontare",
+   "tratti": "4",
+   "altri_esempi": "大きさを比べる（おおきさを くらべる）confrontare le dimensioni — 比べて（くらべて）in confronto a",
+   "jlpt": "N2",
+   "trucco": "比 sono due persone fianco a fianco: le metti vicine e le confronti.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "比べる",
+    "lettura": "くらべる",
+    "gruppo": 2,
+    "masu": "比べます",
+    "mashita": "比べました",
+    "masen": "比べません",
+    "masen_deshita": "比べませんでした",
+    "te": "比べて",
+    "ta": "比べた",
+    "nai": "比べない",
+    "potenziale": "比べられる"
+   }
+  },
+  {
+   "id": "elia-kanji-信じる-しんじる",
+   "kanji": "信じる",
+   "lettura": "しんじる",
+   "romaji": "shinjiru",
+   "significato": "credere (a qualcuno, in qualcosa), fidarsi",
+   "esempio": "友達を信じています。（ともだちを しんじて います。） Mi fido del mio amico / credo al mio amico.",
+   "nota": "Gruppo 2: 信じる → 信じます. 信じています = ci credo / mi fido (stato). Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "9",
+   "altri_esempi": "自分を信じる（じぶんを しんじる）credere in sé stessi — 信号（しんごう）semaforo",
+   "jlpt": "N3",
+   "trucco": "信 è una persona (人) accanto alle parole (言): la persona le cui parole sono vere, di cui ti fidi.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "信じる",
+    "lettura": "しんじる",
+    "gruppo": 2,
+    "masu": "信じます",
+    "mashita": "信じました",
+    "masen": "信じません",
+    "masen_deshita": "信じませんでした",
+    "te": "信じて",
+    "ta": "信じた",
+    "nai": "信じない",
+    "potenziale": "信じられる"
+   }
+  },
+  {
+   "id": "elia-kanji-説明する-せつめいする",
+   "kanji": "説明する",
+   "lettura": "せつめいする",
+   "romaji": "setsumei suru",
+   "significato": "spiegare",
+   "esempio": "文法を説明します。（ぶんぽうを せつめいします。） Spiego la grammatica.",
+   "nota": "Gruppo 3: 説明する → 説明します. Nome + する. Spiegare a qualcuno: 人に説明する.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "説（せつ, spiegare）+ 明（めい, chiaro）+ する（fare）= rendere chiaro spiegando.",
+   "radicale": "説 — 言 — parola · 明 — 日 — sole",
+   "tratti": "説 14 · 明 8",
+   "altri_esempi": "理由を説明する（りゆうを せつめいする）spiegare il motivo — 説明書（せつめいしょ）libretto di istruzioni",
+   "jlpt": "N3",
+   "trucco": "説 spiega, 明 è la luce (sole+luna): spiegare è accendere la luce su una cosa.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "説明する",
+    "lettura": "せつめいする",
+    "gruppo": 3,
+    "masu": "説明します",
+    "mashita": "説明しました",
+    "masen": "説明しません",
+    "masen_deshita": "説明しませんでした",
+    "te": "説明して",
+    "ta": "説明した",
+    "nai": "説明しない",
+    "potenziale": "説明できる"
+   }
+  },
+  {
+   "id": "elia-kanji-紹介する-しょうかいする",
+   "kanji": "紹介する",
+   "lettura": "しょうかいする",
+   "romaji": "shoukai suru",
+   "significato": "presentare (una persona), introdurre",
+   "esempio": "友達を紹介します。（ともだちを しょうかいします。） Ti presento un amico.",
+   "nota": "Gruppo 3: 紹介する → 紹介します. 自己紹介 = autopresentazione. Presentare A a B: BにAを紹介する.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "紹（しょう, introdurre）+ 介（かい, mediare）+ する（fare）= fare da ponte tra due persone.",
+   "radicale": "紹 — 糸 — filo · 介 — 人 — persona",
+   "tratti": "紹 11 · 介 4",
+   "altri_esempi": "自己紹介（じこしょうかい）autopresentazione — 友達に紹介する（ともだちに しょうかいする）presentare a un amico",
+   "jlpt": "N2",
+   "trucco": "介 è una persona in mezzo a due: chi presenta sta nel mezzo e unisce due persone.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "紹介する",
+    "lettura": "しょうかいする",
+    "gruppo": 3,
+    "masu": "紹介します",
+    "mashita": "紹介しました",
+    "masen": "紹介しません",
+    "masen_deshita": "紹介しませんでした",
+    "te": "紹介して",
+    "ta": "紹介した",
+    "nai": "紹介しない",
+    "potenziale": "紹介できる"
+   }
+  },
+  {
+   "id": "elia-kanji-電話する-でんわする",
+   "kanji": "電話する",
+   "lettura": "でんわする",
+   "romaji": "denwa suru",
+   "significato": "telefonare, chiamare al telefono",
+   "esempio": "友達に電話します。（ともだちに でんわします。） Telefono a un amico.",
+   "nota": "Gruppo 3: 電話する → 電話します. Chi riceve la chiamata prende に: 友達に電話する. 電話 da solo = telefono/chiamata.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "電（でん, elettricità）+ 話（わ, parlare）+ する（fare）= parlare con l'elettricità: telefonare.",
+   "radicale": "電 — 雨 — pioggia · 話 — 言 — parola",
+   "tratti": "電 13 · 話 13",
+   "altri_esempi": "電話をかける（でんわを かける）fare una telefonata — 電話番号（でんわばんごう）numero di telefono",
+   "jlpt": "N5",
+   "trucco": "電 è il fulmine (elettricità), 話 è parlare: parlare col fulmine, il telefono.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "電話する",
+    "lettura": "でんわする",
+    "gruppo": 3,
+    "masu": "電話します",
+    "mashita": "電話しました",
+    "masen": "電話しません",
+    "masen_deshita": "電話しませんでした",
+    "te": "電話して",
+    "ta": "電話した",
+    "nai": "電話しない",
+    "potenziale": "電話できる"
+   }
+  },
+  {
+   "id": "elia-kanji-約束する-やくそくする",
+   "kanji": "約束する",
+   "lettura": "やくそくする",
+   "romaji": "yakusoku suru",
+   "significato": "promettere; darsi appuntamento",
+   "esempio": "明日会う約束をしました。（あした あう やくそくを しました。） Ci siamo dati appuntamento per domani.",
+   "nota": "Gruppo 3: 約束する → 約束します. 約束 da solo = promessa/appuntamento. 約束を守る = mantenere la promessa.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "約（やく, promessa）+ 束（そく, legare in fascio）+ する（fare）= legare le parole: promettere.",
+   "radicale": "約 — 糸 — filo · 束 — 木 — albero",
+   "tratti": "約 9 · 束 7",
+   "altri_esempi": "約束を守る（やくそくを まもる）mantenere la promessa — 約束の時間（やくそくの じかん）ora dell'appuntamento",
+   "jlpt": "N3",
+   "trucco": "束 è un fascio legato: la promessa lega le parole come una corda.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "約束する",
+    "lettura": "やくそくする",
+    "gruppo": 3,
+    "masu": "約束します",
+    "mashita": "約束しました",
+    "masen": "約束しません",
+    "masen_deshita": "約束しませんでした",
+    "te": "約束して",
+    "ta": "約束した",
+    "nai": "約束しない",
+    "potenziale": "約束できる"
+   }
+  },
+  {
+   "id": "elia-kanji-遊ぶ-あそぶ",
+   "kanji": "遊ぶ",
+   "lettura": "あそぶ",
+   "romaji": "asobu",
+   "significato": "giocare, divertirsi, passare il tempo con gli amici",
+   "esempio": "公園で遊びます。（こうえんで あそびます。） Gioco / mi diverto al parco.",
+   "nota": "Gruppo 1: 遊ぶ → 遊びます. Con gli amici: 友達と遊ぶ. Il -te sonorizza: 遊んで.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "12",
+   "altri_esempi": "友達と遊ぶ（ともだちと あそぶ）divertirsi con gli amici — 遊び（あそび）gioco, divertimento",
+   "jlpt": "N3",
+   "trucco": "遊 ha il cammino (辶): andare in giro a divertirsi, senza meta fissa.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "遊ぶ",
+    "lettura": "あそぶ",
+    "gruppo": 1,
+    "masu": "遊びます",
+    "mashita": "遊びました",
+    "masen": "遊びません",
+    "masen_deshita": "遊びませんでした",
+    "te": "遊んで",
+    "ta": "遊んだ",
+    "nai": "遊ばない",
+    "potenziale": "遊べる"
+   }
+  },
+  {
+   "id": "elia-kanji-泳ぐ-およぐ",
+   "kanji": "泳ぐ",
+   "lettura": "およぐ",
+   "romaji": "oyogu",
+   "significato": "nuotare",
+   "esempio": "海で泳ぎます。（うみで およぎます。） Nuoto in mare.",
+   "nota": "Gruppo 1: 泳ぐ → 泳ぎます. Il -te sonorizza: 泳いで. Luogo con で.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "8",
+   "altri_esempi": "プールで泳ぐ（ぷーるで およぐ）nuotare in piscina — 水泳（すいえい）nuoto (sport)",
+   "jlpt": "N3",
+   "trucco": "泳 ha l'acqua (水) a sinistra: muoversi nell'acqua, nuotare.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "泳ぐ",
+    "lettura": "およぐ",
+    "gruppo": 1,
+    "masu": "泳ぎます",
+    "mashita": "泳ぎました",
+    "masen": "泳ぎません",
+    "masen_deshita": "泳ぎませんでした",
+    "te": "泳いで",
+    "ta": "泳いだ",
+    "nai": "泳がない",
+    "potenziale": "泳げる"
+   }
+  },
+  {
+   "id": "elia-kanji-笑う-わらう",
+   "kanji": "笑う",
+   "lettura": "わらう",
+   "romaji": "warau",
+   "significato": "ridere, sorridere",
+   "esempio": "友達が笑いました。（ともだちが わらいました。） Il mio amico ha riso.",
+   "nota": "Gruppo 1: 笑う → 笑います. 笑顔 = sorriso (faccia che ride). Il -te è 笑って.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "竹 — bambù",
+   "tratti": "10",
+   "altri_esempi": "笑顔（えがお）sorriso — 大きく笑う（おおきく わらう）ridere forte",
+   "jlpt": "N3",
+   "trucco": "笑 ha il bambù (竹) sopra: come le foglie di bambù che tremano, la faccia che ride trema di gioia.",
+   "simili": "泣く（なく, piangere): 笑う ride, 泣く piange, i due opposti della faccia.",
+   "muse": [],
+   "verbo": {
+    "base": "笑う",
+    "lettura": "わらう",
+    "gruppo": 1,
+    "masu": "笑います",
+    "mashita": "笑いました",
+    "masen": "笑いません",
+    "masen_deshita": "笑いませんでした",
+    "te": "笑って",
+    "ta": "笑った",
+    "nai": "笑わない",
+    "potenziale": "笑える"
+   }
+  },
+  {
+   "id": "elia-kanji-泣く-なく",
+   "kanji": "泣く",
+   "lettura": "なく",
+   "romaji": "naku",
+   "significato": "piangere",
+   "esempio": "赤ちゃんが泣いています。（あかちゃんが ないて います。） Il bambino sta piangendo.",
+   "nota": "Gruppo 1: 泣く → 泣きます. Anche per gli animali: 鳥が泣く = l'uccello canta/piange. Il -te è 泣いて.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "8",
+   "altri_esempi": "泣き止む（なきやむ）smettere di piangere — 涙（なみだ）lacrime",
+   "jlpt": "N1",
+   "trucco": "泣 ha l'acqua (水) a sinistra: l'acqua che esce dagli occhi, piangere.",
+   "simili": "笑う（わらう, ridere): 泣く piange, 笑う ride.",
+   "muse": [],
+   "verbo": {
+    "base": "泣く",
+    "lettura": "なく",
+    "gruppo": 1,
+    "masu": "泣きます",
+    "mashita": "泣きました",
+    "masen": "泣きません",
+    "masen_deshita": "泣きませんでした",
+    "te": "泣いて",
+    "ta": "泣いた",
+    "nai": "泣かない",
+    "potenziale": "泣ける"
+   }
+  },
+  {
+   "id": "elia-kanji-疲れる-つかれる",
+   "kanji": "疲れる",
+   "lettura": "つかれる",
+   "romaji": "tsukareru",
+   "significato": "stancarsi, essere stanco",
+   "esempio": "今日は疲れました。（きょうは つかれました。） Oggi sono stanco / mi sono stancato.",
+   "nota": "Gruppo 2: 疲れる → 疲れます. 疲れました = sono stanco (dopo lo sforzo). お疲れ様でした = grazie per il lavoro svolto.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "疒 — malattia",
+   "tratti": "10",
+   "altri_esempi": "疲れている（つかれて いる）essere stanco — お疲れ様（おつかれさま）grazie per l'impegno",
+   "jlpt": "N3",
+   "trucco": "疲 ha il radicale della malattia (疒): la stanchezza è come una piccola malattia del corpo.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "疲れる",
+    "lettura": "つかれる",
+    "gruppo": 2,
+    "masu": "疲れます",
+    "mashita": "疲れました",
+    "masen": "疲れません",
+    "masen_deshita": "疲れませんでした",
+    "te": "疲れて",
+    "ta": "疲れた",
+    "nai": "疲れない",
+    "potenziale": "疲れられる"
+   }
+  },
+  {
+   "id": "elia-kanji-洗う-あらう",
+   "kanji": "洗う",
+   "lettura": "あらう",
+   "romaji": "arau",
+   "significato": "lavare",
+   "esempio": "手を洗います。（てを あらいます。） Mi lavo le mani.",
+   "nota": "Gruppo 1: 洗う → 洗います. Oggetto con を: 皿を洗う = lavare i piatti. Il -te è 洗って.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "9",
+   "altri_esempi": "顔を洗う（かおを あらう）lavarsi la faccia — 洗濯（せんたく）bucato",
+   "jlpt": "N3",
+   "trucco": "洗 ha l'acqua (水) a sinistra: lavare è mettere nell'acqua e strofinare.",
+   "simili": "磨く（みがく, strofinare/lucidare): 洗う lava con l'acqua, 磨く strofina per lucidare o pulire i denti.",
+   "muse": [],
+   "verbo": {
+    "base": "洗う",
+    "lettura": "あらう",
+    "gruppo": 1,
+    "masu": "洗います",
+    "mashita": "洗いました",
+    "masen": "洗いません",
+    "masen_deshita": "洗いませんでした",
+    "te": "洗って",
+    "ta": "洗った",
+    "nai": "洗わない",
+    "potenziale": "洗える"
+   }
+  },
+  {
+   "id": "elia-kanji-磨く-みがく",
+   "kanji": "磨く",
+   "lettura": "みがく",
+   "romaji": "migaku",
+   "significato": "strofinare, lucidare; lavarsi (i denti)",
+   "esempio": "歯を磨きます。（はを みがきます。） Mi lavo i denti.",
+   "nota": "Gruppo 1: 磨く → 磨きます. 歯を磨く è l'espressione fissa per i denti. Il -te è 磨いて.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "石 — pietra",
+   "tratti": "16",
+   "altri_esempi": "靴を磨く（くつを みがく）lucidare le scarpe — 歯磨き（はみがき）dentifricio / lavarsi i denti",
+   "jlpt": "N2",
+   "trucco": "磨 ha la pietra (石) sotto: strofinare con la pietra finché brilla.",
+   "simili": "洗う（あらう, lavare): 磨く strofina/lucida, 洗う lava con acqua.",
+   "muse": [],
+   "verbo": {
+    "base": "磨く",
+    "lettura": "みがく",
+    "gruppo": 1,
+    "masu": "磨きます",
+    "mashita": "磨きました",
+    "masen": "磨きません",
+    "masen_deshita": "磨きませんでした",
+    "te": "磨いて",
+    "ta": "磨いた",
+    "nai": "磨かない",
+    "potenziale": "磨ける"
+   }
+  },
+  {
+   "id": "elia-kanji-掃除する-そうじする",
+   "kanji": "掃除する",
+   "lettura": "そうじする",
+   "romaji": "souji suru",
+   "significato": "pulire, fare le pulizie",
+   "esempio": "部屋を掃除します。（へやを そうじします。） Pulisco la stanza.",
+   "nota": "Gruppo 3: 掃除する → 掃除します. Nome + する. 掃除機 = aspirapolvere (la macchina che pulisce).",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "掃（そう, spazzare）+ 除（じ, rimuovere）+ する（fare）= spazzare via lo sporco.",
+   "radicale": "掃 — 手 — mano · 除 — 阜 — collina",
+   "tratti": "掃 11 · 除 10",
+   "altri_esempi": "掃除機（そうじき）aspirapolvere — 大掃除（おおそうじ）pulizie di fino",
+   "jlpt": "N2",
+   "trucco": "掃 è la mano (手) con la scopa, 除 rimuove: spazzare via tutto lo sporco.",
+   "simili": "洗濯する（せんたくする, fare il bucato): 掃除する pulisce stanze, 洗濯する lava i vestiti.",
+   "muse": [],
+   "verbo": {
+    "base": "掃除する",
+    "lettura": "そうじする",
+    "gruppo": 3,
+    "masu": "掃除します",
+    "mashita": "掃除しました",
+    "masen": "掃除しません",
+    "masen_deshita": "掃除しませんでした",
+    "te": "掃除して",
+    "ta": "掃除した",
+    "nai": "掃除しない",
+    "potenziale": "掃除できる"
+   }
+  },
+  {
+   "id": "elia-kanji-洗濯する-せんたくする",
+   "kanji": "洗濯する",
+   "lettura": "せんたくする",
+   "romaji": "sentaku suru",
+   "significato": "fare il bucato, lavare i vestiti",
+   "esempio": "服を洗濯します。（ふくを せんたくします。） Lavo i vestiti / faccio il bucato.",
+   "nota": "Gruppo 3: 洗濯する → 洗濯します. 洗濯機 = lavatrice. 洗濯物 = bucato da lavare/stendere.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "洗（せん, lavare）+ 濯（たく, risciacquare）+ する（fare）= lavare e risciacquare: il bucato.",
+   "radicale": "洗 — 水 — acqua · 濯 — 水 — acqua",
+   "tratti": "洗 9 · 濯 17",
+   "altri_esempi": "洗濯機（せんたくき）lavatrice — 洗濯物（せんたくもの）bucato",
+   "jlpt": "N2",
+   "trucco": "洗 e 濯 hanno entrambi l'acqua: acqua su acqua, il bucato.",
+   "simili": "掃除する（そうじする, pulire): 洗濯する è solo per i vestiti.",
+   "muse": [],
+   "verbo": {
+    "base": "洗濯する",
+    "lettura": "せんたくする",
+    "gruppo": 3,
+    "masu": "洗濯します",
+    "mashita": "洗濯しました",
+    "masen": "洗濯しません",
+    "masen_deshita": "洗濯しませんでした",
+    "te": "洗濯して",
+    "ta": "洗濯した",
+    "nai": "洗濯しない",
+    "potenziale": "洗濯できる"
+   }
+  },
+  {
+   "id": "elia-kanji-料理する-りょうりする",
+   "kanji": "料理する",
+   "lettura": "りょうりする",
+   "romaji": "ryouri suru",
+   "significato": "cucinare",
+   "esempio": "夕ごはんを料理します。（ゆうごはんを りょうりします。） Cucino la cena.",
+   "nota": "Gruppo 3: 料理する → 料理します. 料理 da solo = cucina/piatto. 料理ができる = saper cucinare.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "料（りょう, ingredienti）+ 理（り, ordine/logica）+ する（fare）= mettere in ordine gli ingredienti.",
+   "radicale": "料 — 斗 — mestolo · 理 — 王 — giada",
+   "tratti": "料 10 · 理 11",
+   "altri_esempi": "料理が上手（りょうりが じょうず）bravo a cucinare — 日本料理（にほんりょうり）cucina giapponese",
+   "jlpt": "N4",
+   "trucco": "理 ha la giada (王) a sinistra: cucinare è lavorare gli ingredienti come una pietra preziosa.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "料理する",
+    "lettura": "りょうりする",
+    "gruppo": 3,
+    "masu": "料理します",
+    "mashita": "料理しました",
+    "masen": "料理しません",
+    "masen_deshita": "料理しませんでした",
+    "te": "料理して",
+    "ta": "料理した",
+    "nai": "料理しない",
+    "potenziale": "料理できる"
+   }
+  },
+  {
+   "id": "elia-kanji-勉強する-べんきょうする",
+   "kanji": "勉強する",
+   "lettura": "べんきょうする",
+   "romaji": "benkyou suru",
+   "significato": "studiare",
+   "esempio": "毎日日本語を勉強します。（まいにち にほんごを べんきょうします。） Studio giapponese ogni giorno.",
+   "nota": "Gruppo 3: 勉強する → 勉強します. Oggetto con を: 日本語を勉強する. 勉強 da solo = studio.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "勉（べん, sforzo）+ 強（きょう, forte）+ する（fare）= sforzarsi per diventare forti: studiare.",
+   "radicale": "勉 — 力 — forza · 強 — 弓 — arco",
+   "tratti": "勉 10 · 強 11",
+   "altri_esempi": "勉強中（べんきょうちゅう）sto studiando / in studio — 一生懸命勉強する（いっしょうけんめい べんきょうする）studiare con tutto l'impegno",
+   "jlpt": "N4",
+   "trucco": "勉 ha la forza (力) sotto: studiare richiede forza e sforzo, 強 è forte.",
+   "simili": "習う（ならう, imparare da un insegnante): 勉強する è studiare (anche da soli), 習う è prendere lezioni.",
+   "muse": [],
+   "verbo": {
+    "base": "勉強する",
+    "lettura": "べんきょうする",
+    "gruppo": 3,
+    "masu": "勉強します",
+    "mashita": "勉強しました",
+    "masen": "勉強しません",
+    "masen_deshita": "勉強しませんでした",
+    "te": "勉強して",
+    "ta": "勉強した",
+    "nai": "勉強しない",
+    "potenziale": "勉強できる"
+   }
+  },
+  {
+   "id": "elia-kanji-練習する-れんしゅうする",
+   "kanji": "練習する",
+   "lettura": "れんしゅうする",
+   "romaji": "renshuu suru",
+   "significato": "esercitarsi, fare pratica, allenarsi",
+   "esempio": "ピアノを練習します。（ぴあのを れんしゅうします。） Mi esercito al pianoforte.",
+   "nota": "Gruppo 3: 練習する → 練習します. Oggetto con を. 練習 da solo = esercizio/pratica.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "練（れん, allenare）+ 習（しゅう, imparare）+ する（fare）= imparare allenandosi.",
+   "radicale": "練 — 糸 — filo · 習 — 羽 — piuma",
+   "tratti": "練 14 · 習 11",
+   "altri_esempi": "練習中（れんしゅうちゅう）in allenamento — 発音の練習（はつおんの れんしゅう）esercizio di pronuncia",
+   "jlpt": "N2",
+   "trucco": "習 ha le ali (羽): come il pulcino che prova e riprova a volare, la pratica.",
+   "simili": "勉強する（べんきょうする, studiare): 練習する è pratica ripetuta di un'abilità.",
+   "muse": [],
+   "verbo": {
+    "base": "練習する",
+    "lettura": "れんしゅうする",
+    "gruppo": 3,
+    "masu": "練習します",
+    "mashita": "練習しました",
+    "masen": "練習しません",
+    "masen_deshita": "練習しませんでした",
+    "te": "練習して",
+    "ta": "練習した",
+    "nai": "練習しない",
+    "potenziale": "練習できる"
+   }
+  },
+  {
+   "id": "elia-kanji-散歩する-さんぽする",
+   "kanji": "散歩する",
+   "lettura": "さんぽする",
+   "romaji": "sanpo suru",
+   "significato": "fare una passeggiata",
+   "esempio": "公園を散歩します。（こうえんを さんぽします。） Faccio una passeggiata al parco.",
+   "nota": "Gruppo 3: 散歩する → 散歩します. 散歩 da solo = passeggiata. Luogo attraversato con を: 公園を散歩する.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "散（さん, spargere）+ 歩（ぽ, camminare）+ する（fare）= camminare sparpagliando i pensieri.",
+   "radicale": "散 — 攵 — colpire · 歩 — 止 — fermarsi",
+   "tratti": "散 12 · 歩 8",
+   "altri_esempi": "散歩道（さんぽみち）sentiero per passeggiate — 犬の散歩（いぬの さんぽ）passeggiata col cane",
+   "jlpt": "N3",
+   "trucco": "歩 è fermarsi (止) e ripartire: il passo tranquillo della passeggiata.",
+   "simili": "歩く（あるく, camminare): 散歩する è passeggiare per piacere, 歩く è camminare in generale.",
+   "muse": [],
+   "verbo": {
+    "base": "散歩する",
+    "lettura": "さんぽする",
+    "gruppo": 3,
+    "masu": "散歩します",
+    "mashita": "散歩しました",
+    "masen": "散歩しません",
+    "masen_deshita": "散歩しませんでした",
+    "te": "散歩して",
+    "ta": "散歩した",
+    "nai": "散歩しない",
+    "potenziale": "散歩できる"
+   }
+  },
+  {
+   "id": "elia-kanji-買い物する-かいものする",
+   "kanji": "買い物する",
+   "lettura": "かいものする",
+   "romaji": "kaimono suru",
+   "significato": "fare la spesa, fare shopping",
+   "esempio": "スーパーで買い物します。（すーぱーで かいものします。） Faccio la spesa al supermercato.",
+   "nota": "Gruppo 3: 買い物する → 買い物します. 買い物 da solo = spesa/shopping (anche la cosa comprata).",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "買（かい, comprare）+ 物（もの, cosa）+ する（fare）= fare il comprare-cose: la spesa.",
+   "radicale": "買 — 貝 — conchiglia · 物 — 牛 — mucca",
+   "tratti": "買 12 · 物 8",
+   "altri_esempi": "買い物袋（かいものぶくろ）borsa della spesa — 買い物に行く（かいものに いく）andare a fare la spesa",
+   "jlpt": "N4",
+   "trucco": "買 ha la conchiglia (貝, antica moneta) sotto: comprare cose con le monete.",
+   "simili": "買う（かう, comprare): 買い物する è l'attività della spesa, 買う è comprare una cosa precisa.",
+   "muse": [],
+   "verbo": {
+    "base": "買い物する",
+    "lettura": "かいものする",
+    "gruppo": 3,
+    "masu": "買い物します",
+    "mashita": "買い物しました",
+    "masen": "買い物しません",
+    "masen_deshita": "買い物しませんでした",
+    "te": "買い物して",
+    "ta": "買い物した",
+    "nai": "買い物しない",
+    "potenziale": "買い物できる"
+   }
+  },
+  {
+   "id": "elia-kanji-予約する-よやくする",
+   "kanji": "予約する",
+   "lettura": "よやくする",
+   "romaji": "yoyaku suru",
+   "significato": "prenotare",
+   "esempio": "ホテルを予約しました。（ほてるを よやくしました。） Ho prenotato l'hotel.",
+   "nota": "Gruppo 3: 予約する → 予約します. 予約 da solo = prenotazione. 予約ができる = si può prenotare.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "予（よ, prima）+ 約（やく, promessa）+ する（fare）= promettere prima: prenotare.",
+   "radicale": "予 — 亅 — gancio · 約 — 糸 — filo",
+   "tratti": "予 4 · 約 9",
+   "altri_esempi": "予約席（よやくせき）posto prenotato — 予約なし（よやくなし）senza prenotazione",
+   "jlpt": "N3",
+   "trucco": "予 è prima, 約 è la promessa legata: la promessa fatta prima, la prenotazione.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "予約する",
+    "lettura": "よやくする",
+    "gruppo": 3,
+    "masu": "予約します",
+    "mashita": "予約しました",
+    "masen": "予約しません",
+    "masen_deshita": "予約しませんでした",
+    "te": "予約して",
+    "ta": "予約した",
+    "nai": "予約しない",
+    "potenziale": "予約できる"
+   }
+  },
+  {
+   "id": "elia-kanji-注文する-ちゅうもんする",
+   "kanji": "注文する",
+   "lettura": "ちゅうもんする",
+   "romaji": "chuumon suru",
+   "significato": "ordinare (al ristorante, un prodotto)",
+   "esempio": "ピザを注文しました。（ぴざを ちゅうもんしました。） Ho ordinato una pizza.",
+   "nota": "Gruppo 3: 注文する → 注文します. 注文 da solo = ordine/ordinazione. Al ristorante anche 頼む.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "注（ちゅう, versare/attenzione）+ 文（もん, scritto）+ する（fare）= mettere l'ordine per iscritto.",
+   "radicale": "注 — 水 — acqua · 文 — 文 — scrittura",
+   "tratti": "注 8 · 文 4",
+   "altri_esempi": "注文が多い（ちゅうもんが おおい）molte ordinazioni — ご注文は（ごちゅうもんは）che cosa ordina?",
+   "jlpt": "N4",
+   "trucco": "文 è lo scritto: l'ordine scritto sul foglio del cameriere.",
+   "simili": "頼む（たのむ, chiedere/ordinare): 注文する è ordinare formalmente, 頼む è chiedere in generale.",
+   "muse": [],
+   "verbo": {
+    "base": "注文する",
+    "lettura": "ちゅうもんする",
+    "gruppo": 3,
+    "masu": "注文します",
+    "mashita": "注文しました",
+    "masen": "注文しません",
+    "masen_deshita": "注文しませんでした",
+    "te": "注文して",
+    "ta": "注文した",
+    "nai": "注文しない",
+    "potenziale": "注文できる"
+   }
+  },
+  {
+   "id": "elia-kanji-準備する-じゅんびする",
+   "kanji": "準備する",
+   "lettura": "じゅんびする",
+   "romaji": "junbi suru",
+   "significato": "preparare, prepararsi",
+   "esempio": "旅行の準備をします。（りょこうの じゅんびを します。） Preparo le cose per il viaggio.",
+   "nota": "Gruppo 3: 準備する → 準備します. 準備 da solo = preparativi. 準備ができました = è tutto pronto.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "準（じゅん, livello/regola）+ 備（び, attrezzare）+ する（fare）= attrezzarsi secondo il piano.",
+   "radicale": "準 — 水 — acqua · 備 — 人 — persona",
+   "tratti": "準 13 · 備 12",
+   "altri_esempi": "準備中（じゅんびちゅう）in preparazione — 心の準備（こころの じゅんび）preparazione mentale",
+   "jlpt": "N2",
+   "trucco": "備 ha la persona (人) con l'attrezzatura: la persona pronta, equipaggiata.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "準備する",
+    "lettura": "じゅんびする",
+    "gruppo": 3,
+    "masu": "準備します",
+    "mashita": "準備しました",
+    "masen": "準備しません",
+    "masen_deshita": "準備しませんでした",
+    "te": "準備して",
+    "ta": "準備した",
+    "nai": "準備しない",
+    "potenziale": "準備できる"
+   }
+  },
+  {
+   "id": "elia-kanji-片付ける-かたづける",
+   "kanji": "片付ける",
+   "lettura": "かたづける",
+   "romaji": "katazukeru",
+   "significato": "mettere in ordine, riordinare, sistemare",
+   "esempio": "部屋を片付けます。（へやを かたづけます。） Riordino la stanza.",
+   "nota": "Gruppo 2: 片付ける → 片付けます. 片（metà/lato) + 付ける (attaccare): ogni cosa al suo lato. Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "片（かた, lato）+ 付（づ, attaccare）= attaccare ogni cosa al suo lato: riordinare.",
+   "radicale": "片 — 片 — metà · 付 — 人 — persona",
+   "tratti": "片 4 · 付 5",
+   "altri_esempi": "片付け（かたづけ）il riordino — 食器を片付ける（しょっきを かたづける）sparecchiare / sistemare i piatti",
+   "jlpt": "N2",
+   "trucco": "片 è metà di un tronco tagliato: mettere ogni metà al suo posto.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "片付ける",
+    "lettura": "かたづける",
+    "gruppo": 2,
+    "masu": "片付けます",
+    "mashita": "片付けました",
+    "masen": "片付けません",
+    "masen_deshita": "片付けませんでした",
+    "te": "片付けて",
+    "ta": "片付けた",
+    "nai": "片付けない",
+    "potenziale": "片付けられる"
+   }
+  },
+  {
+   "id": "elia-kanji-直す-なおす",
+   "kanji": "直す",
+   "lettura": "なおす",
+   "romaji": "naosu",
+   "significato": "aggiustare, riparare; correggere",
+   "esempio": "自転車を直しました。（じてんしゃを なおしました。） Ho aggiustato la bicicletta.",
+   "nota": "Gruppo 1: 直す → 直します. Anche correggere errori: 間違いを直す. Intransitivo: 直る = aggiustarsi/guarire.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "目 — occhio",
+   "tratti": "8",
+   "altri_esempi": "間違いを直す（まちがいを なおす）correggere un errore — 直る（なおる）aggiustarsi, guarire",
+   "jlpt": "N3",
+   "trucco": "直 ha l'occhio (目) sotto: guardi dritto il problema e lo raddrizzi, lo aggiusti.",
+   "simili": "直る（なおる, aggiustarsi/guarire): 直す è aggiustare attivamente, 直る è il risultato.",
+   "muse": [],
+   "verbo": {
+    "base": "直す",
+    "lettura": "なおす",
+    "gruppo": 1,
+    "masu": "直します",
+    "mashita": "直しました",
+    "masen": "直しません",
+    "masen_deshita": "直しませんでした",
+    "te": "直して",
+    "ta": "直した",
+    "nai": "直さない",
+    "potenziale": "直せる"
+   }
+  },
+  {
+   "id": "elia-kanji-助ける-たすける",
+   "kanji": "助ける",
+   "lettura": "たすける",
+   "romaji": "tasukeru",
+   "significato": "aiutare, salvare, soccorrere",
+   "esempio": "友達を助けました。（ともだちを たすけました。） Ho aiutato il mio amico.",
+   "nota": "Gruppo 2: 助ける → 助けます. 助けて！ = aiuto! Persona aiutata con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "力 — forza",
+   "tratti": "7",
+   "altri_esempi": "命を助ける（いのちを たすける）salvare una vita — 助け（たすけ）aiuto, soccorso",
+   "jlpt": "N3",
+   "trucco": "助 ha la forza (力) a destra: prestare la tua forza a chi ne ha bisogno.",
+   "simili": "手伝う（てつだう, dare una mano): 助ける è soccorrere/aiutare chi è in difficoltà, 手伝う è aiutare in un'attività.",
+   "muse": [],
+   "verbo": {
+    "base": "助ける",
+    "lettura": "たすける",
+    "gruppo": 2,
+    "masu": "助けます",
+    "mashita": "助けました",
+    "masen": "助けません",
+    "masen_deshita": "助けませんでした",
+    "te": "助けて",
+    "ta": "助けた",
+    "nai": "助けない",
+    "potenziale": "助けられる"
+   }
+  },
+  {
+   "id": "elia-kanji-着る-きる",
+   "kanji": "着る",
+   "lettura": "きる",
+   "romaji": "kiru",
+   "significato": "indossare, mettersi (vestiti sopra la vita)",
+   "esempio": "コートを着ます。（こーとを きます。） Indosso il cappotto.",
+   "nota": "Gruppo 2: 着る → 着ます. Per giacche, maglie, camicie. 着ている = sta indossando / porta addosso.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "羊 — pecora",
+   "tratti": "12",
+   "altri_esempi": "服を着る（ふくを きる）vestirsi — 着物（きもの）kimono, vestito",
+   "jlpt": "N4",
+   "trucco": "着 è arrivare (着く) e coprirsi: il vestito che arriva sul corpo.",
+   "simili": "脱ぐ（ぬぐ, togliersi): 着る mette i vestiti, 脱ぐ li toglie. 着く（つく, arrivare) si scrive uguale ma si legge tsuku.",
+   "muse": [],
+   "verbo": {
+    "base": "着る",
+    "lettura": "きる",
+    "gruppo": 2,
+    "masu": "着ます",
+    "mashita": "着ました",
+    "masen": "着ません",
+    "masen_deshita": "着ませんでした",
+    "te": "着て",
+    "ta": "着た",
+    "nai": "着ない",
+    "potenziale": "着られる"
+   }
+  },
+  {
+   "id": "elia-kanji-脱ぐ-ぬぐ",
+   "kanji": "脱ぐ",
+   "lettura": "ぬぐ",
+   "romaji": "nugu",
+   "significato": "togliersi (vestiti, scarpe)",
+   "esempio": "靴を脱いでください。（くつを ぬいで ください。） Togliti le scarpe, per favore.",
+   "nota": "Gruppo 1: 脱ぐ → 脱ぎます. Il -te sonorizza: 脱いで. In casa giapponese le scarpe si tolgono all'ingresso.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "肉 — carne",
+   "tratti": "11",
+   "altri_esempi": "コートを脱ぐ（こーとを ぬぐ）togliersi il cappotto — 脱衣所（だついじょ）spogliatoio",
+   "jlpt": "N1",
+   "trucco": "脱 ha la carne (肉) a sinistra: togliere ciò che copre il corpo, fino alla pelle.",
+   "simili": "着る（きる, indossare): 脱ぐ è il contrario esatto.",
+   "muse": [],
+   "verbo": {
+    "base": "脱ぐ",
+    "lettura": "ぬぐ",
+    "gruppo": 1,
+    "masu": "脱ぎます",
+    "mashita": "脱ぎました",
+    "masen": "脱ぎません",
+    "masen_deshita": "脱ぎませんでした",
+    "te": "脱いで",
+    "ta": "脱いだ",
+    "nai": "脱がない",
+    "potenziale": "脱げる"
+   }
+  },
+  {
+   "id": "elia-kanji-歌う-うたう",
+   "kanji": "歌う",
+   "lettura": "うたう",
+   "romaji": "utau",
+   "significato": "cantare",
+   "esempio": "歌を歌います。（うたを うたいます。） Canto una canzone.",
+   "nota": "Gruppo 1: 歌う → 歌います. 歌 da solo = canzone. Il -te è 歌って.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "欠 — mancare",
+   "tratti": "14",
+   "altri_esempi": "歌が上手（うたが じょうず）bravo a cantare — 歌手（かしゅ）cantante",
+   "jlpt": "N4",
+   "trucco": "歌 ha due bocche (口) a sinistra: bocche aperte che cantano insieme.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "歌う",
+    "lettura": "うたう",
+    "gruppo": 1,
+    "masu": "歌います",
+    "mashita": "歌いました",
+    "masen": "歌いません",
+    "masen_deshita": "歌いませんでした",
+    "te": "歌って",
+    "ta": "歌った",
+    "nai": "歌わない",
+    "potenziale": "歌える"
+   }
+  },
+  {
+   "id": "elia-kanji-払う-はらう",
+   "kanji": "払う",
+   "lettura": "はらう",
+   "romaji": "harau",
+   "significato": "pagare",
+   "esempio": "お金を払います。（おかねを はらいます。） Pago i soldi / pago.",
+   "nota": "Gruppo 1: 払う → 払います. Oggetto con を: 家賃を払う = pagare l'affitto. Il -te è 払って.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "5",
+   "altri_esempi": "カードで払う（かーどで はらう）pagare con la carta — 支払い（しはらい）pagamento",
+   "jlpt": "N3",
+   "trucco": "払 ha la mano (手) a sinistra: la mano che consegna i soldi e spazza via il debito.",
+   "simili": "",
+   "muse": [],
+   "verbo": {
+    "base": "払う",
+    "lettura": "はらう",
+    "gruppo": 1,
+    "masu": "払います",
+    "mashita": "払いました",
+    "masen": "払いません",
+    "masen_deshita": "払いませんでした",
+    "te": "払って",
+    "ta": "払った",
+    "nai": "払わない",
+    "potenziale": "払える"
+   }
+  },
+  {
+   "id": "elia-kanji-借りる-かりる",
+   "kanji": "借りる",
+   "lettura": "かりる",
+   "romaji": "kariru",
+   "significato": "prendere in prestito, noleggiare",
+   "esempio": "本を借ります。（ほんを かります。） Prendo in prestito un libro.",
+   "nota": "Gruppo 2: 借りる → 借ります. Da chi: 人に/人から借りる. Contrario: 貸す = prestare.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "人 — persona",
+   "tratti": "10",
+   "altri_esempi": "お金を借りる（おかねを かりる）prendere soldi in prestito — 借りた本（かりた ほん）libro preso in prestito",
+   "jlpt": "N4",
+   "trucco": "借 ha la persona (人) a sinistra: una persona che riceve temporaneamente la cosa di un'altra.",
+   "simili": "返す（かえす, restituire): 借りる prende in prestito, 返す restituisce.",
+   "muse": [],
+   "verbo": {
+    "base": "借りる",
+    "lettura": "かりる",
+    "gruppo": 2,
+    "masu": "借ります",
+    "mashita": "借りました",
+    "masen": "借りません",
+    "masen_deshita": "借りませんでした",
+    "te": "借りて",
+    "ta": "借りた",
+    "nai": "借りない",
+    "potenziale": "借りられる"
+   }
+  },
+  {
+   "id": "elia-kanji-返す-かえす",
+   "kanji": "返す",
+   "lettura": "かえす",
+   "romaji": "kaesu",
+   "significato": "restituire, rendere; rispondere (a un messaggio)",
+   "esempio": "本を返しました。（ほんを かえしました。） Ho restituito il libro.",
+   "nota": "Gruppo 1: 返す → 返します. A chi: 人に返す. 返事 = risposta/replica.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "7",
+   "altri_esempi": "お金を返す（おかねを かえす）restituire i soldi — 返事（へんじ）risposta, replica",
+   "jlpt": "N3",
+   "trucco": "返 ha il cammino (辶): la cosa ripercorre la strada indietro, torna al proprietario.",
+   "simili": "借りる（かりる, prendere in prestito): 返す chiude il prestito restituendo.",
+   "muse": [],
+   "verbo": {
+    "base": "返す",
+    "lettura": "かえす",
+    "gruppo": 1,
+    "masu": "返します",
+    "mashita": "返しました",
+    "masen": "返しません",
+    "masen_deshita": "返しませんでした",
+    "te": "返して",
+    "ta": "返した",
+    "nai": "返さない",
+    "potenziale": "返せる"
+   }
+  },
+  {
+   "id": "elia-kanji-売る-うる",
+   "kanji": "売る",
+   "lettura": "うる",
+   "romaji": "uru",
+   "significato": "vendere",
+   "esempio": "車を売りました。（くるまを うりました。） Ho venduto la macchina.",
+   "nota": "Gruppo 1: 売る → 売ります. 売り場 = reparto/area di vendita. Contrario: 買う = comprare.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "士 — studioso",
+   "tratti": "7",
+   "altri_esempi": "店で売る（みせで うる）vendere in negozio — 売り場（うりば）reparto vendite",
+   "jlpt": "N4",
+   "trucco": "売 ha il tetto del negozio sopra: sotto quel tetto si vende.",
+   "simili": "買う（かう, comprare): 売る vende, 買う compra, la stessa transazione vista dai due lati.",
+   "muse": [],
+   "verbo": {
+    "base": "売る",
+    "lettura": "うる",
+    "gruppo": 1,
+    "masu": "売ります",
+    "mashita": "売りました",
+    "masen": "売りません",
+    "masen_deshita": "売りませんでした",
+    "te": "売って",
+    "ta": "売った",
+    "nai": "売らない",
+    "potenziale": "売れる"
+   }
+  },
+  {
+   "id": "elia-kanji-持つ-もつ",
+   "kanji": "持つ",
+   "lettura": "もつ",
+   "romaji": "motsu",
+   "significato": "tenere in mano, portare, avere con sé",
+   "esempio": "かばんを持っています。（かばんを もって います。） Ho / tengo la borsa.",
+   "nota": "Gruppo 1: 持つ → 持ちます. 持っています = ho con me (stato). Il -te è 持って, già visto nella sua carta.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "9",
+   "altri_esempi": "荷物を持つ（にもつを もつ）portare i bagagli — 気持ち（きもち）sentimento",
+   "jlpt": "N4",
+   "trucco": "持 ha la mano (手) a sinistra: la mano che tiene e porta.",
+   "simili": "取る（とる, prendere): 持つ tiene/porta ciò che ha già in mano, 取る lo prende.",
+   "muse": [],
+   "verbo": {
+    "base": "持つ",
+    "lettura": "もつ",
+    "gruppo": 1,
+    "masu": "持ちます",
+    "mashita": "持ちました",
+    "masen": "持ちません",
+    "masen_deshita": "持ちませんでした",
+    "te": "持って",
+    "ta": "持った",
+    "nai": "持たない",
+    "potenziale": "持てる"
+   }
+  },
+  {
+   "id": "elia-kanji-取る-とる",
+   "kanji": "取る",
+   "lettura": "とる",
+   "romaji": "toru",
+   "significato": "prendere, afferrare; togliere",
+   "esempio": "本を取ります。（ほんを とります。） Prendo un libro.",
+   "nota": "Gruppo 1: 取る → 取ります. Attenzione: 写真を撮る (foto) si scrive 撮る, stessa lettura toru. 取る è prendere in mano.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "又 — mano",
+   "tratti": "8",
+   "altri_esempi": "本を取る（ほんを とる）prendere un libro — 年を取る（としを とる）invecchiare",
+   "jlpt": "N3",
+   "trucco": "取 è un orecchio (耳) afferrato da una mano (又): afferrare e prendere.",
+   "simili": "持つ（もつ, tenere): 取る prende, 持つ tiene dopo aver preso. 撮る（とる) è solo per foto e video.",
+   "muse": [],
+   "verbo": {
+    "base": "取る",
+    "lettura": "とる",
+    "gruppo": 1,
+    "masu": "取ります",
+    "mashita": "取りました",
+    "masen": "取りません",
+    "masen_deshita": "取りませんでした",
+    "te": "取って",
+    "ta": "取った",
+    "nai": "取らない",
+    "potenziale": "取れる"
+   }
+  },
+  {
+   "id": "elia-kanji-置く-おく",
+   "kanji": "置く",
+   "lettura": "おく",
+   "romaji": "oku",
+   "significato": "mettere, posare, lasciare (una cosa in un posto)",
+   "esempio": "本を机に置きます。（ほんを つくえに おきます。） Metto il libro sulla scrivania.",
+   "nota": "Gruppo 1: 置く → 置きます. Schema: 場所に物を置く. 〜ておく = fare in anticipo / lasciare così.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "网 — rete",
+   "tratti": "13",
+   "altri_esempi": "置き場所（おきばしょ）posto dove si mette una cosa — 置いておく（おいて おく）lasciare lì",
+   "jlpt": "N3",
+   "trucco": "置 ha la rete (网) sopra: posare la cosa e coprirla, lasciarla al suo posto.",
+   "simili": "入れる（いれる, mettere dentro): 置く posa sopra/in un posto, 入れる mette dentro un contenitore.",
+   "muse": [],
+   "verbo": {
+    "base": "置く",
+    "lettura": "おく",
+    "gruppo": 1,
+    "masu": "置きます",
+    "mashita": "置きました",
+    "masen": "置きません",
+    "masen_deshita": "置きませんでした",
+    "te": "置いて",
+    "ta": "置いた",
+    "nai": "置かない",
+    "potenziale": "置ける"
+   }
+  },
+  {
+   "id": "elia-kanji-消す-けす",
+   "kanji": "消す",
+   "lettura": "けす",
+   "romaji": "kesu",
+   "significato": "spegnere (luce, TV); cancellare",
+   "esempio": "電気を消してください。（でんきを けして ください。） Spegni la luce, per favore.",
+   "nota": "Gruppo 1: 消す → 消します. Intransitivo: 消える = spegnersi/scomparire. Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "10",
+   "altri_esempi": "テレビを消す（てれびを けす）spegnere la TV — 消しゴム（けしごむ）gomma da cancellare",
+   "jlpt": "N3",
+   "trucco": "消 ha l'acqua (水) a sinistra: l'acqua che spegne il fuoco e cancella.",
+   "simili": "付ける（つける, accendere/attaccare): 消す spegne, 電気を付ける accende la luce.",
+   "muse": [],
+   "verbo": {
+    "base": "消す",
+    "lettura": "けす",
+    "gruppo": 1,
+    "masu": "消します",
+    "mashita": "消しました",
+    "masen": "消しません",
+    "masen_deshita": "消しませんでした",
+    "te": "消して",
+    "ta": "消した",
+    "nai": "消さない",
+    "potenziale": "消せる"
+   }
+  },
+  {
+   "id": "elia-kanji-入れる-いれる",
+   "kanji": "入れる",
+   "lettura": "いれる",
+   "romaji": "ireru",
+   "significato": "mettere dentro, inserire; fare entrare",
+   "esempio": "かばんに本を入れます。（かばんに ほんを いれます。） Metto il libro nella borsa.",
+   "nota": "Gruppo 2: 入れる → 入れます. Schema: 場所に物を入れる. Contrario: 出す = tirare fuori.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "入 — entrare",
+   "tratti": "2",
+   "altri_esempi": "お茶を入れる（おちゃを いれる）preparare/versare il tè — 入れ物（いれもの）contenitore",
+   "jlpt": "N5",
+   "trucco": "入 è una freccia che entra: 入れる fa entrare la cosa dentro.",
+   "simili": "入る（はいる, entrare): 入れる mette dentro qualcosa, 入る entra da solo. 出す（だす) tira fuori.",
+   "muse": [],
+   "verbo": {
+    "base": "入れる",
+    "lettura": "いれる",
+    "gruppo": 2,
+    "masu": "入れます",
+    "mashita": "入れました",
+    "masen": "入れません",
+    "masen_deshita": "入れませんでした",
+    "te": "入れて",
+    "ta": "入れた",
+    "nai": "入れない",
+    "potenziale": "入れられる"
+   }
+  },
+  {
+   "id": "elia-kanji-入る-はいる",
+   "kanji": "入る",
+   "lettura": "はいる",
+   "romaji": "hairu",
+   "significato": "entrare",
+   "esempio": "部屋に入ります。（へやに はいります。） Entro nella stanza.",
+   "nota": "Gruppo 1: 入る → 入ります. TRAPPOLA: finisce in -iru ma è gruppo 1: 入ります / 入って / 入らない. Luogo con に.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "入 — entrare",
+   "tratti": "2",
+   "altri_esempi": "家に入る（いえに はいる）entrare in casa — 入口（いりぐち）ingresso",
+   "jlpt": "N5",
+   "trucco": "入 sono due tratti che si incrociano verso dentro: entrare. Ma il gruppo è 1, non 2!",
+   "simili": "入れる（いれる, mettere dentro, gruppo 2): 入る entra (gruppo 1), 入れる mette dentro. 出る（でる) è uscire.",
+   "muse": [],
+   "verbo": {
+    "base": "入る",
+    "lettura": "はいる",
+    "gruppo": 1,
+    "masu": "入ります",
+    "mashita": "入りました",
+    "masen": "入りません",
+    "masen_deshita": "入りませんでした",
+    "te": "入って",
+    "ta": "入った",
+    "nai": "入らない",
+    "potenziale": "入れる"
+   }
+  },
+  {
+   "id": "elia-kanji-出る-でる",
+   "kanji": "出る",
+   "lettura": "でる",
+   "romaji": "deru",
+   "significato": "uscire, partire; apparire",
+   "esempio": "家を出ます。（いえを でます。） Esco di casa.",
+   "nota": "Gruppo 2: 出る → 出ます. Luogo da cui si esce con を: 家を出る. 電車が出る = il treno parte.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "凵 — contenitore aperto",
+   "tratti": "5",
+   "altri_esempi": "出口（でぐち）uscita — 外に出る（そとに でる）uscire fuori",
+   "jlpt": "N5",
+   "trucco": "出 è una montagna che sporge da un contenitore: uscire fuori, emergere.",
+   "simili": "入る（はいる, entrare): 出る esce, 入る entra. 出す（だす) tira fuori qualcosa.",
+   "muse": [],
+   "verbo": {
+    "base": "出る",
+    "lettura": "でる",
+    "gruppo": 2,
+    "masu": "出ます",
+    "mashita": "出ました",
+    "masen": "出ません",
+    "masen_deshita": "出ませんでした",
+    "te": "出て",
+    "ta": "出た",
+    "nai": "出ない",
+    "potenziale": "出られる"
+   }
+  },
+  {
+   "id": "elia-kanji-座る-すわる",
+   "kanji": "座る",
+   "lettura": "すわる",
+   "romaji": "suwaru",
+   "significato": "sedersi",
+   "esempio": "椅子に座ってください。（いすに すわって ください。） Siediti sulla sedia, per favore.",
+   "nota": "Gruppo 1: 座る → 座ります. Posto con に: 椅子に座る. 座っています = è seduto.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "广 — tettoia",
+   "tratti": "10",
+   "altri_esempi": "座席（ざせき）posto a sedere — 正座（せいざ）sedersi in ginocchio alla giapponese",
+   "jlpt": "N3",
+   "trucco": "座 ha il tetto (广) sopra due persone sedute a terra: sedersi al coperto.",
+   "simili": "立つ（たつ, alzarsi/stare in piedi): 座る si siede, 立つ si alza.",
+   "muse": [],
+   "verbo": {
+    "base": "座る",
+    "lettura": "すわる",
+    "gruppo": 1,
+    "masu": "座ります",
+    "mashita": "座りました",
+    "masen": "座りません",
+    "masen_deshita": "座りませんでした",
+    "te": "座って",
+    "ta": "座った",
+    "nai": "座らない",
+    "potenziale": "座れる"
+   }
+  },
+  {
+   "id": "elia-kanji-立つ-たつ",
+   "kanji": "立つ",
+   "lettura": "たつ",
+   "romaji": "tatsu",
+   "significato": "alzarsi, stare in piedi",
+   "esempio": "ここに立ってください。（ここに たって ください。） Stai in piedi qui, per favore.",
+   "nota": "Gruppo 1: 立つ → 立ちます. 立っています = è in piedi. Il -te è 立って.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "立 — stare in piedi",
+   "tratti": "5",
+   "altri_esempi": "立ち上がる（たちあがる）alzarsi in piedi — 立場（たちば）posizione, punto di vista",
+   "jlpt": "N4",
+   "trucco": "立 è una persona con le gambe dritte sul suolo: stare in piedi.",
+   "simili": "座る（すわる, sedersi): 立つ è il contrario.",
+   "muse": [],
+   "verbo": {
+    "base": "立つ",
+    "lettura": "たつ",
+    "gruppo": 1,
+    "masu": "立ちます",
+    "mashita": "立ちました",
+    "masen": "立ちません",
+    "masen_deshita": "立ちませんでした",
+    "te": "立って",
+    "ta": "立った",
+    "nai": "立たない",
+    "potenziale": "立てる"
+   }
+  },
+  {
+   "id": "elia-kanji-止まる-とまる",
+   "kanji": "止まる",
+   "lettura": "とまる",
+   "romaji": "tomaru",
+   "significato": "fermarsi, fermo (intransitivo)",
+   "esempio": "バスが止まりました。（ばすが とまりました。） L'autobus si è fermato.",
+   "nota": "Gruppo 1: 止まる → 止まります. La cosa si ferma da sola: 車が止まる. Transitivo: 止める = fermare qualcosa.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "止 — fermarsi",
+   "tratti": "4",
+   "altri_esempi": "時計が止まる（とけいが とまる）l'orologio si ferma — 止まって（とまって）fermati!",
+   "jlpt": "N4",
+   "trucco": "止 è un piede fermo sul suolo: fermarsi.",
+   "simili": "止める（とめる, fermare qualcosa): 止まる si ferma da solo, 止める ferma un'altra cosa.",
+   "muse": [],
+   "verbo": {
+    "base": "止まる",
+    "lettura": "とまる",
+    "gruppo": 1,
+    "masu": "止まります",
+    "mashita": "止まりました",
+    "masen": "止まりません",
+    "masen_deshita": "止まりませんでした",
+    "te": "止まって",
+    "ta": "止まった",
+    "nai": "止まらない",
+    "potenziale": "止まれる"
+   }
+  },
+  {
+   "id": "elia-kanji-止める-とめる",
+   "kanji": "止める",
+   "lettura": "とめる",
+   "romaji": "tomeru",
+   "significato": "fermare (qualcosa), spegnere (il motore); parcheggiare",
+   "esempio": "車を止めました。（くるまを とめました。） Ho fermato / parcheggiato la macchina.",
+   "nota": "Gruppo 2: 止める → 止めます. Oggetto con を. Intransitivo: 止まる = fermarsi.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "止 — fermarsi",
+   "tratti": "4",
+   "altri_esempi": "エンジンを止める（えんじんを とめる）spegnere il motore — 車を止める（くるまを とめる）parcheggiare",
+   "jlpt": "N4",
+   "trucco": "止 è il piede fermo: 止める è il piede che ferma la cosa.",
+   "simili": "止まる（とまる, fermarsi): 止める ferma attivamente qualcosa.",
+   "muse": [],
+   "verbo": {
+    "base": "止める",
+    "lettura": "とめる",
+    "gruppo": 2,
+    "masu": "止めます",
+    "mashita": "止めました",
+    "masen": "止めません",
+    "masen_deshita": "止めませんでした",
+    "te": "止めて",
+    "ta": "止めた",
+    "nai": "止めない",
+    "potenziale": "止められる"
+   }
+  },
+  {
+   "id": "elia-kanji-急ぐ-いそぐ",
+   "kanji": "急ぐ",
+   "lettura": "いそぐ",
+   "romaji": "isogu",
+   "significato": "affrettarsi, sbrigarsi",
+   "esempio": "急いでください。（いそいで ください。） Sbrigati, per favore.",
+   "nota": "Gruppo 1: 急ぐ → 急ぎます. Il -te sonorizza: 急いで. 急いでいます = sono di fretta.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "心 — cuore",
+   "tratti": "9",
+   "altri_esempi": "急に（きゅうに）all'improvviso — 急行（きゅうこう）treno espresso",
+   "jlpt": "N4",
+   "trucco": "急 ha il cuore (心) sotto: il cuore che batte forte perché hai fretta.",
+   "simili": "遅れる（おくれる, essere in ritardo): 急ぐ si sbriga per non 遅れる.",
+   "muse": [],
+   "verbo": {
+    "base": "急ぐ",
+    "lettura": "いそぐ",
+    "gruppo": 1,
+    "masu": "急ぎます",
+    "mashita": "急ぎました",
+    "masen": "急ぎません",
+    "masen_deshita": "急ぎませんでした",
+    "te": "急いで",
+    "ta": "急いだ",
+    "nai": "急がない",
+    "potenziale": "急げる"
+   }
+  },
+  {
+   "id": "elia-kanji-遅れる-おくれる",
+   "kanji": "遅れる",
+   "lettura": "おくれる",
+   "romaji": "okureru",
+   "significato": "essere in ritardo, fare tardi",
+   "esempio": "電車が遅れています。（でんしゃが おくれて います。） Il treno è in ritardo.",
+   "nota": "Gruppo 2: 遅れる → 遅れます. 遅れています = è in ritardo (stato). Scuola/lavoro: 学校に遅れる.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "12",
+   "altri_esempi": "遅れてすみません（おくれて すみません）scusa per il ritardo — 遅い（おそい）lento / tardi",
+   "jlpt": "N3",
+   "trucco": "遅 ha il cammino (辶): camminare piano e arrivare tardi.",
+   "simili": "急ぐ（いそぐ, affrettarsi): 遅れる è già in ritardo, 急ぐ prova a recuperarlo.",
+   "muse": [],
+   "verbo": {
+    "base": "遅れる",
+    "lettura": "おくれる",
+    "gruppo": 2,
+    "masu": "遅れます",
+    "mashita": "遅れました",
+    "masen": "遅れません",
+    "masen_deshita": "遅れませんでした",
+    "te": "遅れて",
+    "ta": "遅れた",
+    "nai": "遅れない",
+    "potenziale": "遅れられる"
+   }
+  },
+  {
+   "id": "elia-kanji-着く-つく",
+   "kanji": "着く",
+   "lettura": "つく",
+   "romaji": "tsuku",
+   "significato": "arrivare (a destinazione)",
+   "esempio": "駅に着きました。（えきに つきました。） Sono arrivato alla stazione.",
+   "nota": "Gruppo 1: 着く → 着きます. Destinazione con に. Il -te è 着いて.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "羊 — pecora",
+   "tratti": "12",
+   "altri_esempi": "家に着く（いえに つく）arrivare a casa — 着物（きもの）kimono",
+   "jlpt": "N4",
+   "trucco": "着 è arrivare e attaccarsi al suolo: toccare terra a destinazione.",
+   "simili": "着る（きる, indossare): stesso kanji, lettura diversa: 着く tsuku arrivare, 着る kiru indossare.",
+   "muse": [],
+   "verbo": {
+    "base": "着く",
+    "lettura": "つく",
+    "gruppo": 1,
+    "masu": "着きます",
+    "mashita": "着きました",
+    "masen": "着きません",
+    "masen_deshita": "着きませんでした",
+    "te": "着いて",
+    "ta": "着いた",
+    "nai": "着かない",
+    "potenziale": "着ける"
+   }
+  },
+  {
+   "id": "elia-kanji-渡る-わたる",
+   "kanji": "渡る",
+   "lettura": "わたる",
+   "romaji": "wataru",
+   "significato": "attraversare (strada, ponte, fiume)",
+   "esempio": "道を渡ります。（みちを わたります。） Attraverso la strada.",
+   "nota": "Gruppo 1: 渡る → 渡ります. Cosa attraversata con を: 橋を渡る = attraversare il ponte.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "水 — acqua",
+   "tratti": "12",
+   "altri_esempi": "橋を渡る（はしを わたる）attraversare il ponte — 横断歩道を渡る（おうだんほどうを わたる）attraversare sulle strisce",
+   "jlpt": "N3",
+   "trucco": "渡 ha l'acqua (水) a sinistra: attraversare l'acqua, il fiume, la strada.",
+   "simili": "通る（とおる, passare attraverso): 渡る attraversa da una sponda all'altra, 通る passa lungo/attraverso.",
+   "muse": [],
+   "verbo": {
+    "base": "渡る",
+    "lettura": "わたる",
+    "gruppo": 1,
+    "masu": "渡ります",
+    "mashita": "渡りました",
+    "masen": "渡りません",
+    "masen_deshita": "渡りませんでした",
+    "te": "渡って",
+    "ta": "渡った",
+    "nai": "渡らない",
+    "potenziale": "渡れる"
+   }
+  },
+  {
+   "id": "elia-kanji-通る-とおる",
+   "kanji": "通る",
+   "lettura": "とおる",
+   "romaji": "tooru",
+   "significato": "passare (attraverso, davanti), transitare",
+   "esempio": "この道を通ります。（この みちを とおります。） Passo per questa strada.",
+   "nota": "Gruppo 1: 通る → 通ります. Luogo attraversato con を. 通り = strada/via.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "10",
+   "altri_esempi": "駅の前を通る（えきの まえを とおる）passare davanti alla stazione — 通り（とおり）strada, via",
+   "jlpt": "N4",
+   "trucco": "通 ha il cammino (辶): passare lungo la strada, transitare.",
+   "simili": "渡る（わたる, attraversare): 通る passa attraverso/lungo, 渡る attraversa da parte a parte.",
+   "muse": [],
+   "verbo": {
+    "base": "通る",
+    "lettura": "とおる",
+    "gruppo": 1,
+    "masu": "通ります",
+    "mashita": "通りました",
+    "masen": "通りません",
+    "masen_deshita": "通りませんでした",
+    "te": "通って",
+    "ta": "通った",
+    "nai": "通らない",
+    "potenziale": "通れる"
+   }
+  },
+  {
+   "id": "elia-kanji-迎える-むかえる",
+   "kanji": "迎える",
+   "lettura": "むかえる",
+   "romaji": "mukaeru",
+   "significato": "accogliere, andare a prendere (qualcuno)",
+   "esempio": "駅で友達を迎えます。（えきで ともだちを むかえます。） Vado a prendere / accolgo l'amico alla stazione.",
+   "nota": "Gruppo 2: 迎える → 迎えます. 迎えに行く = andare a prendere qualcuno.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "7",
+   "altri_esempi": "迎えに行く（むかえに いく）andare a prendere — 迎え（むかえ）accoglienza, chi viene a prenderti",
+   "jlpt": "N3",
+   "trucco": "迎 ha il cammino (辶): andare incontro a chi arriva per accoglierlo.",
+   "simili": "見送る（みおくる, salutare chi parte): 迎える accoglie chi arriva, 見送る accompagna chi parte.",
+   "muse": [],
+   "verbo": {
+    "base": "迎える",
+    "lettura": "むかえる",
+    "gruppo": 2,
+    "masu": "迎えます",
+    "mashita": "迎えました",
+    "masen": "迎えません",
+    "masen_deshita": "迎えませんでした",
+    "te": "迎えて",
+    "ta": "迎えた",
+    "nai": "迎えない",
+    "potenziale": "迎えられる"
+   }
+  },
+  {
+   "id": "elia-kanji-送る-おくる",
+   "kanji": "送る",
+   "lettura": "おくる",
+   "romaji": "okuru",
+   "significato": "inviare, spedire; accompagnare (qualcuno)",
+   "esempio": "メールを送りました。（めーるを おくりました。） Ho inviato una mail.",
+   "nota": "Gruppo 1: 送る → 送ります. A chi: 人に送る. 荷物を送る = spedire un pacco.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "9",
+   "altri_esempi": "荷物を送る（にもつを おくる）spedire un pacco — 送り先（おくりさき）destinatario",
+   "jlpt": "N4",
+   "trucco": "送 ha il cammino (辶): far partire la cosa lungo la strada verso il destinatario.",
+   "simili": "届ける（とどける, consegnare): 送る invia/spedisce, 届ける consegna a destinazione.",
+   "muse": [],
+   "verbo": {
+    "base": "送る",
+    "lettura": "おくる",
+    "gruppo": 1,
+    "masu": "送ります",
+    "mashita": "送りました",
+    "masen": "送りません",
+    "masen_deshita": "送りませんでした",
+    "te": "送って",
+    "ta": "送った",
+    "nai": "送らない",
+    "potenziale": "送れる"
+   }
+  },
+  {
+   "id": "elia-kanji-届ける-とどける",
+   "kanji": "届ける",
+   "lettura": "とどける",
+   "romaji": "todokeru",
+   "significato": "consegnare, recapitare",
+   "esempio": "荷物を届けました。（にもつを とどけました。） Ho consegnato il pacco.",
+   "nota": "Gruppo 2: 届ける → 届けます. Intransitivo: 届く = arrivare (il pacco arriva). A chi: 人に届ける.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "尸 — corpo",
+   "tratti": "8",
+   "altri_esempi": "届く（とどく）arrivare, essere consegnato — 届け先（とどけさき）indirizzo di consegna",
+   "jlpt": "N2",
+   "trucco": "届 è il corpo (尸) che si china a consegnare: portare fino alla porta.",
+   "simili": "送る（おくる, inviare): 届ける è la consegna finale, 送る è la spedizione.",
+   "muse": [],
+   "verbo": {
+    "base": "届ける",
+    "lettura": "とどける",
+    "gruppo": 2,
+    "masu": "届けます",
+    "mashita": "届けました",
+    "masen": "届けません",
+    "masen_deshita": "届けませんでした",
+    "te": "届けて",
+    "ta": "届けた",
+    "nai": "届けない",
+    "potenziale": "届けられる"
+   }
+  },
+  {
+   "id": "elia-kanji-運ぶ-はこぶ",
+   "kanji": "運ぶ",
+   "lettura": "はこぶ",
+   "romaji": "hakobu",
+   "significato": "trasportare, portare (cose pesanti o ingombranti)",
+   "esempio": "荷物を運びます。（にもつを はこびます。） Trasporto i bagagli.",
+   "nota": "Gruppo 1: 運ぶ → 運びます. Il -te sonorizza: 運んで. Oggetto con を.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "辶 — cammino",
+   "tratti": "12",
+   "altri_esempi": "荷物を運ぶ（にもつを はこぶ）trasportare i bagagli — 運ぶ人（はこぶ ひと）chi trasporta",
+   "jlpt": "N4",
+   "trucco": "運 ha il cammino (辶): portare le cose lungo la strada, trasportare.",
+   "simili": "持つ（もつ, tenere/portare): 運ぶ trasporta da un posto all'altro, 持つ tiene in mano.",
+   "muse": [],
+   "verbo": {
+    "base": "運ぶ",
+    "lettura": "はこぶ",
+    "gruppo": 1,
+    "masu": "運びます",
+    "mashita": "運びました",
+    "masen": "運びません",
+    "masen_deshita": "運びませんでした",
+    "te": "運んで",
+    "ta": "運んだ",
+    "nai": "運ばない",
+    "potenziale": "運べる"
+   }
+  },
+  {
+   "id": "elia-kanji-呼ぶ-よぶ",
+   "kanji": "呼ぶ",
+   "lettura": "よぶ",
+   "romaji": "yobu",
+   "significato": "chiamare (una persona), invitare",
+   "esempio": "タクシーを呼びました。（たくしーを よびました。） Ho chiamato un taxi.",
+   "nota": "Gruppo 1: 呼ぶ → 呼びます. Il -te sonorizza: 呼んで. 名前を呼ぶ = chiamare per nome.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "口 — bocca",
+   "tratti": "8",
+   "altri_esempi": "名前を呼ぶ（なまえを よぶ）chiamare per nome — 呼び出し（よびだし）chiamata, convocazione",
+   "jlpt": "N3",
+   "trucco": "呼 ha la bocca (口) a sinistra: la bocca che chiama a voce alta.",
+   "simili": "電話する（でんわする, telefonare): 呼ぶ chiama a voce o fa venire, 電話する è al telefono.",
+   "muse": [],
+   "verbo": {
+    "base": "呼ぶ",
+    "lettura": "よぶ",
+    "gruppo": 1,
+    "masu": "呼びます",
+    "mashita": "呼びました",
+    "masen": "呼びません",
+    "masen_deshita": "呼びませんでした",
+    "te": "呼んで",
+    "ta": "呼んだ",
+    "nai": "呼ばない",
+    "potenziale": "呼べる"
+   }
+  },
+  {
+   "id": "elia-kanji-引く-ひく",
+   "kanji": "引く",
+   "lettura": "ひく",
+   "romaji": "hiku",
+   "significato": "tirare, trascinare; cercare (sul dizionario)",
+   "esempio": "ドアを引いてください。（どあを ひいて ください。） Tira la porta, per favore.",
+   "nota": "Gruppo 1: 引く → 引きます. 辞書を引く = cercare sul dizionario. 風邪を引く = prendere il raffreddore.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "弓 — arco",
+   "tratti": "4",
+   "altri_esempi": "辞書を引く（じしょを ひく）cercare sul dizionario — 風邪を引く（かぜを ひく）prendere il raffreddore",
+   "jlpt": "N3",
+   "trucco": "引 è un arco (弓) con la corda tirata: tirare verso di sé.",
+   "simili": "押す（おす, spingere): 引く tira verso di te, 押す spinge via da te.",
+   "muse": [],
+   "verbo": {
+    "base": "引く",
+    "lettura": "ひく",
+    "gruppo": 1,
+    "masu": "引きます",
+    "mashita": "引きました",
+    "masen": "引きません",
+    "masen_deshita": "引きませんでした",
+    "te": "引いて",
+    "ta": "引いた",
+    "nai": "引かない",
+    "potenziale": "引ける"
+   }
+  },
+  {
+   "id": "elia-kanji-押す-おす",
+   "kanji": "押す",
+   "lettura": "おす",
+   "romaji": "osu",
+   "significato": "spingere, premere (un pulsante)",
+   "esempio": "ボタンを押してください。（ぼたんを おして ください。） Premi il pulsante, per favore.",
+   "nota": "Gruppo 1: 押す → 押します. Oggetto con を: ドアを押す = spingere la porta.",
+   "lezione": "verbi-v17",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "手 — mano",
+   "tratti": "8",
+   "altri_esempi": "ドアを押す（どあを おす）spingere la porta — 押し入れ（おしいれ）armadio a muro giapponese",
+   "jlpt": "N3",
+   "trucco": "押 ha la mano (手) a sinistra: la mano che spinge e preme.",
+   "simili": "引く（ひく, tirare): 押す spinge, 引く tira, i due versi della porta.",
+   "muse": [],
+   "verbo": {
+    "base": "押す",
+    "lettura": "おす",
+    "gruppo": 1,
+    "masu": "押します",
+    "mashita": "押しました",
+    "masen": "押しません",
+    "masen_deshita": "押しませんでした",
+    "te": "押して",
+    "ta": "押した",
+    "nai": "押さない",
+    "potenziale": "押せる"
+   }
   }
  ]
 }
