@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "updated": "2026-12-16",
  "cards": [
   {
@@ -14870,6 +14870,41 @@
     "ta": "押した",
     "nai": "押さない",
     "potenziale": "押せる"
+   }
+  },
+  {
+   "id": "elia-kanji-切る-きる",
+   "kanji": "切る",
+   "lettura": "きる",
+   "romaji": "kiru",
+   "significato": "tagliare",
+   "esempio": "はさみで紙を切ります。（はさみで かみを きります。） Taglio la carta con le forbici.",
+   "nota": "Gruppo 1 (trappola -iru: sembra gruppo 2, non lo è): 切る → 切ります. Il -te è 切って, il -nai è 切らない. Oggetto con を: 髪を切る = tagliarsi i capelli.",
+   "lezione": "verbi-v18",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "刀 — coltello",
+   "tratti": "4",
+   "altri_esempi": "髪を切る（かみを きる）tagliarsi i capelli — 切手（きって）francobollo — 大切（たいせつ）prezioso, importante",
+   "jlpt": "N4",
+   "trucco": "切 è 七 con il coltello (刀) a destra: la lama che taglia di netto.",
+   "simili": "着る（きる, indossare): stessa lettura きる, kanji e gruppo diversi — 切る tagliare è gruppo 1 (切ります/切って), 着る indossare è gruppo 2 (着ます/着て).",
+   "muse": [],
+   "verbo": {
+    "base": "切る",
+    "lettura": "きる",
+    "gruppo": 1,
+    "masu": "切ります",
+    "mashita": "切りました",
+    "masen": "切りません",
+    "masen_deshita": "切りませんでした",
+    "te": "切って",
+    "ta": "切った",
+    "nai": "切らない",
+    "potenziale": "切れる"
    }
   }
  ]
