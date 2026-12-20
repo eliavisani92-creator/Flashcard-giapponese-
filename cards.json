@@ -1,6 +1,6 @@
 {
- "version": 19,
- "updated": "2026-12-16",
+ "version": 20,
+ "updated": "2026-12-20",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -18225,6 +18225,28 @@
    "jlpt": "N2",
    "trucco": "今 ora + 後 dopo: tutto ciò che viene dopo adesso, d'ora in poi.",
    "simili": "これから è la versione parlata; 将来 (shourai) è il futuro lontano dei progetti di vita.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-一応-いちおう",
+   "kanji": "一応",
+   "lettura": "いちおう",
+   "romaji": "ichiou",
+   "significato": "per sicurezza, per ogni evenienza; in ogni caso",
+   "esempio": "一応傘を持っていきます。（いちおう かさを もって いきます。） Porto l'ombrello per sicurezza.",
+   "nota": "Avverbio utilissimo: fai qualcosa per precauzione, anche se forse non serve. 一応〜しておく = farlo intanto, per sicurezza. Può anche ammorbidire: 一応できました = in qualche modo / per ora è fatto. Pronuncia: ichiō, con la o lunga.",
+   "lezione": "parole-utili-v20",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "一 (いち, uno) + 応 (おう, rispondere/adattarsi) = rispondere intanto a ciò che potrebbe succedere: per sicurezza.",
+   "radicale": "一 — 一 (uno) · 応 — 心 (cuore)",
+   "tratti": "一 1 · 応 7",
+   "altri_esempi": "一応確認します（いちおう かくにん します）controllo per sicurezza — 一応聞いてみます（いちおう きいて みます）provo a chiedere, in ogni caso — 一応大丈夫です（いちおう だいじょうぶです）per ora / in linea di massima va bene",
+   "jlpt": "N3",
+   "trucco": "一応 è la cintura di sicurezza della frase: magari non serve, ma intanto la metti.",
+   "simili": "念のため（ねんのため）= per precauzione, più formale/esplicito; 一応 è più quotidiano e può anche voler dire «per ora, in qualche modo».",
    "muse": []
   }
  ]
