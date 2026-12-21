@@ -1,6 +1,6 @@
 {
- "version": 20,
- "updated": "2026-12-20",
+ "version": 21,
+ "updated": "2026-12-21",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -1721,20 +1721,7 @@
    "jlpt": "N5",
    "trucco": "やる → やって: il る cade e arriva il piccolo っ, come in 持つ → 持って.",
    "simili": "",
-   "muse": [],
-   "verbo": {
-    "base": "やる",
-    "lettura": "やる",
-    "gruppo": 1,
-    "masu": "やります",
-    "mashita": "やりました",
-    "masen": "やりません",
-    "masen_deshita": "やりませんでした",
-    "te": "やって",
-    "ta": "やった",
-    "nai": "やらない",
-    "potenziale": "やれる"
-   }
+   "muse": []
   },
   {
    "id": "elia-kanji-みたい-みたい",
@@ -15826,7 +15813,7 @@
    "altri_esempi": "家事をする（かじを する）fare le faccende — 仕事（しごと）lavoro — 食事（しょくじ）pasto",
    "jlpt": "N4",
    "trucco": "家 (casa) + 事 (faccende): le faccende della casa.",
-   "simili": "",
+   "simili": "火事（かじ）= incendio, stessa lettura di 家事 faccende: il contesto decide. E 掃除（そうじ）sono le pulizie, una parte delle 家事.",
    "muse": []
   },
   {
@@ -18247,6 +18234,375 @@
    "jlpt": "N3",
    "trucco": "一応 è la cintura di sicurezza della frase: magari non serve, ma intanto la metti.",
    "simili": "念のため（ねんのため）= per precauzione, più formale/esplicito; 一応 è più quotidiano e può anche voler dire «per ora, in qualche modo».",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-呼びたい-よびたい",
+   "kanji": "呼びたい",
+   "lettura": "よびたい",
+   "romaji": "yobitai",
+   "significato": "voglio chiamare / invitare (desiderio)",
+   "esempio": "友達を呼びたいです。（ともだちを よびたいです。） Voglio invitare un amico.",
+   "nota": "Forma desiderativa di 呼ぶ (よぶ, chiamare/invitare, gruppo 1): stelo 呼び + たい = voglio chiamare. 〜たい si attacca allo stelo in -masu e si comporta come aggettivo in -i: 呼びたくない non voglio chiamare, 呼びたかった volevo chiamare. La forma base 呼ぶ è già nel mazzo.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Pensare e comunicare",
+   "composizione": "",
+   "radicale": "呼 — 口 (bocca)",
+   "tratti": "8",
+   "altri_esempi": "呼ぶ（よぶ）chiamare, invitare — 名前を呼ぶ（なまえを よぶ）chiamare per nome — 呼びます（よびます）chiamo (cortese)",
+   "jlpt": "N4",
+   "trucco": "呼ぶ chiama con la bocca 口: 呼びたい è «voglio chiamare», desiderio con たい.",
+   "simili": "電話したい（でんわしたい）= voglio telefonare; 呼びたい è chiamare a voce o invitare qualcuno a venire.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-乗りたい-のりたい",
+   "kanji": "乗りたい",
+   "lettura": "のりたい",
+   "romaji": "noritai",
+   "significato": "voglio salire su / prendere (un mezzo)",
+   "esempio": "新幹線に乗りたいです。（しんかんせんに のりたいです。） Voglio prendere lo Shinkansen.",
+   "nota": "Attenzione, correzione: のりたい NON vuol dire «voler diventare». È la forma desiderativa di 乗る (のる, salire su un mezzo, gruppo 1): 乗り + たい = voglio salire/prendere. Il mezzo prende に: 電車に乗りたい. «Voler diventare» è なりたい, da なる. La forma base 乗る è già nel mazzo.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Movimento e azioni",
+   "composizione": "",
+   "radicale": "乗 — 丿 (tratto obliquo)",
+   "tratti": "9",
+   "altri_esempi": "乗る（のる）salire su un mezzo — 電車に乗る（でんしゃに のる）prendere il treno — 乗り換え（のりかえ）cambio (di treno)",
+   "jlpt": "N5",
+   "trucco": "乗りたい = voglio salire a bordo: 乗る è il mezzo, non il diventare.",
+   "simili": "なりたい（naritai, voglio diventare) suona simile ma è un altro verbo: 乗る salire ≠ なる diventare.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-なりたい-なりたい",
+   "kanji": "なりたい",
+   "lettura": "なりたい",
+   "romaji": "naritai",
+   "significato": "voglio diventare",
+   "esempio": "歌手になりたいです。（かしゅに なりたいです。） Voglio diventare cantante.",
+   "nota": "Forma desiderativa di なる (diventare, gruppo 1): なり + たい = voglio diventare. Si costruisce con に: 先生になりたい voglio diventare insegnante. Da non confondere con 乗りたい (のりたい, voglio salire su un mezzo). La forma base なる è già nel mazzo.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "なる diventare — 先生になる（せんせいに なる）diventare insegnante — 元気になる（げんきに なる）rimettersi in forma",
+   "jlpt": "N5",
+   "trucco": "なりたい: la に indica la meta, ciò che vuoi diventare.",
+   "simili": "乗りたい（noritai）= voglio prendere un mezzo; なりたい（naritai）= voglio diventare. Una vocale cambia tutto.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-やる-やる",
+   "kanji": "やる",
+   "lettura": "やる",
+   "romaji": "yaru",
+   "significato": "fare (informale, quotidiano)",
+   "esempio": "宿題をやります。（しゅくだいを やります。） Faccio i compiti.",
+   "nota": "Gruppo 1: やる → やります, forma in -te やって (già nel mazzo). È il «fare» informale e concreto di tutti i giorni; する è più neutro/formale e si attacca ai nomi (勉強する). やってみる = provare a fare; やってください = fallo, per favore.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "やって forma in -te — やってみる provare a fare — やります faccio (cortese)",
+   "jlpt": "N5",
+   "trucco": "やる è il fare con le mani: compiti, lavori, sport.",
+   "simili": "する è il fare neutro e forma i verbi dai nomi (掃除する); やる è più informale e concreto.",
+   "muse": [],
+   "verbo": {
+    "base": "やる",
+    "lettura": "やる",
+    "gruppo": 1,
+    "masu": "やります",
+    "mashita": "やりました",
+    "masen": "やりません",
+    "masen_deshita": "やりませんでした",
+    "te": "やって",
+    "ta": "やった",
+    "nai": "やらない",
+    "potenziale": "やれる"
+   }
+  },
+  {
+   "id": "elia-kanji-もらう-もらう",
+   "kanji": "もらう",
+   "lettura": "もらう",
+   "romaji": "morau",
+   "significato": "ricevere (da qualcuno)",
+   "esempio": "友達からプレゼントをもらいました。（ともだちから プレゼントを もらいました。） Ho ricevuto un regalo da un amico.",
+   "nota": "Gruppo 1: もらう → もらいます (carta a parte), forma in -te もらって. Chi dà si segna con から o に: 先生にもらう ricevere dall’insegnante. È il vertice «ricevere» del triangolo dare/ricevere: あげる dare (io→altri), くれる dare (altri→me), もらう ricevere (io ricevo). Con la forma in -te: 〜てもらう = farsi fare qualcosa.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "もらいます ricevo (cortese) — 手紙をもらう（てがみを もらう）ricevere una lettera — もらってください prendilo pure",
+   "jlpt": "N5",
+   "trucco": "もらう: la cosa viene verso di te, tu ricevi.",
+   "simili": "あげる（ageru）= dare verso fuori; もらう = ricevere verso di te. Stessa scena, direzione opposta.",
+   "muse": [],
+   "verbo": {
+    "base": "もらう",
+    "lettura": "もらう",
+    "gruppo": 1,
+    "masu": "もらいます",
+    "mashita": "もらいました",
+    "masen": "もらいません",
+    "masen_deshita": "もらいませんでした",
+    "te": "もらって",
+    "ta": "もらった",
+    "nai": "もらわない",
+    "potenziale": "もらえる"
+   }
+  },
+  {
+   "id": "elia-kanji-もらいます-もらいます",
+   "kanji": "もらいます",
+   "lettura": "もらいます",
+   "romaji": "moraimasu",
+   "significato": "ricevo (forma cortese di もらう)",
+   "esempio": "母からお金をもらいます。（ははから おかねを もらいます。） Ricevo soldi da mia madre.",
+   "nota": "Forma in -masu di もらう (ricevere, gruppo 1): もらう → もらい + ます. Passato: もらいました ho ricevuto. Chi dà con から/に. La forma base もらう è nel mazzo con le coniugazioni dell’allenatore.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "もらう ricevere (base) — もらいました ho ricevuto — もらいません non ricevo",
+   "jlpt": "N5",
+   "trucco": "もらいます: ricevo, detto in modo cortese.",
+   "simili": "あげます（agemasu）= do; もらいます = ricevo. Coppia da imparare insieme.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-あげる-あげる",
+   "kanji": "あげる",
+   "lettura": "あげる",
+   "romaji": "ageru",
+   "significato": "dare (a qualcuno, verso fuori)",
+   "esempio": "友達に本をあげました。（ともだちに ほんを あげました。） Ho dato un libro a un amico.",
+   "nota": "Gruppo 2: あげる → あげます (carta a parte), forma in -te あげて. Chi riceve si segna con に. È il «dare» da me verso gli altri: se qualcuno dà a me si usa くれる, se io ricevo もらう. Con la forma in -te: 〜てあげる = fare qualcosa per qualcuno. Attenzione: 上げる (あげる) con kanji è alzare/sollevare.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "あげます do (cortese) — プレゼントをあげる fare un regalo — 上げる（あげる）alzare",
+   "jlpt": "N5",
+   "trucco": "あげる spinge la cosa fuori, verso l’altro: dare.",
+   "simili": "もらう（morau）= ricevere; あげる = dare. E 上げる con kanji vuol dire alzare, stessa lettura.",
+   "muse": [],
+   "verbo": {
+    "base": "あげる",
+    "lettura": "あげる",
+    "gruppo": 2,
+    "masu": "あげます",
+    "mashita": "あげました",
+    "masen": "あげません",
+    "masen_deshita": "あげませんでした",
+    "te": "あげて",
+    "ta": "あげた",
+    "nai": "あげない",
+    "potenziale": "あげられる"
+   }
+  },
+  {
+   "id": "elia-kanji-あげます-あげます",
+   "kanji": "あげます",
+   "lettura": "あげます",
+   "romaji": "agemasu",
+   "significato": "do (forma cortese di あげる)",
+   "esempio": "妹にケーキをあげます。（いもうとに ケーキを あげます。） Do una torta a mia sorella.",
+   "nota": "Forma in -masu di あげる (dare, gruppo 2): あげる → あげ + ます. Passato: あげました ho dato. Chi riceve con に. La forma base あげる è nel mazzo con le coniugazioni dell’allenatore.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "verbi"
+   ],
+   "gruppo": "Vita quotidiana",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "あげる dare (base) — あげました ho dato — あげません non do",
+   "jlpt": "N5",
+   "trucco": "あげます: do, detto in modo cortese.",
+   "simili": "もらいます（moraimasu）= ricevo; あげます = do. Coppia da imparare insieme.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-初め-はじめ",
+   "kanji": "初め",
+   "lettura": "はじめ",
+   "romaji": "hajime",
+   "significato": "inizio, principio",
+   "esempio": "初めは難しかったです。（はじめは むずかしかったです。） All’inizio era difficile.",
+   "nota": "Nome: l’inizio, la prima parte. 初めに = all’inizio / per prima cosa; 初めから = fin dall’inizio. Famiglia: 始める iniziare (qualcosa), 始まる cominciare (da solo), 初めて per la prima volta, はじめまして piacere di conoscerti.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "",
+   "radicale": "初 — 刀 (coltello)",
+   "tratti": "7",
+   "altri_esempi": "初めに（はじめに）all’inizio, per prima cosa — 初めて（はじめて）per la prima volta — 始める（はじめる）iniziare",
+   "jlpt": "N4",
+   "trucco": "初め è il taglio iniziale 刀: il punto da cui tutto comincia.",
+   "simili": "始め（はじめ）con 始 è l’inizio di un’azione (仕事の始め); 初め è l’inizio/prima parte in generale.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-歯ブラシ-はブラシ",
+   "kanji": "歯ブラシ",
+   "lettura": "はブラシ",
+   "romaji": "haburashi",
+   "significato": "spazzolino da denti",
+   "esempio": "新しい歯ブラシを買いました。（あたらしい はブラシを かいました。） Ho comprato uno spazzolino nuovo.",
+   "nota": "歯 (は, dente) + ブラシ (brush, dall’inglese): lo spazzolino. 歯を磨く = lavarsi i denti (磨くみがく strofinare/lucidare). Il dentifricio è 歯磨き粉 (はみがきこ).",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Oggetti quotidiani",
+   "composizione": "",
+   "radicale": "歯 — 歯 (dente)",
+   "tratti": "歯 12",
+   "altri_esempi": "歯（は）dente — 歯医者（はいしゃ）dentista — 歯を磨く（はを みがく）lavarsi i denti",
+   "jlpt": "N4",
+   "trucco": "歯 dente + ブラシ spazzola: lo spazzolino si capisce da solo.",
+   "simili": "",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-歌手-かしゅ",
+   "kanji": "歌手",
+   "lettura": "かしゅ",
+   "romaji": "kashu",
+   "significato": "cantante",
+   "esempio": "彼女は有名な歌手です。（かのじょは ゆうめいな かしゅです。） Lei è una cantante famosa.",
+   "nota": "Correzione di lettura: si legge かしゅ (kashu), non かしゆ. 歌 (canzone/cantare) + 手 (mano, qui «persona che fa»): chi fa canzoni. Lo stesso 手 di 選手 (せんしゅ, atleta) e 運転手 (うんてんしゅ, autista).",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "Lavoro e ruoli",
+   "composizione": "歌 (か, canzone) + 手 (しゅ, mano/persona che fa) = la persona delle canzoni: cantante.",
+   "radicale": "歌 — 欠 (sbadiglio/bocca aperta) · 手 — 手 (mano)",
+   "tratti": "歌 14 · 手 4",
+   "altri_esempi": "歌（うた）canzone — 歌う（うたう）cantare — 選手（せんしゅ）atleta, giocatore",
+   "jlpt": "N4",
+   "trucco": "歌 canzone + 手 persona: il cantante. Lettura kashu, con しゅ piccolo.",
+   "simili": "",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-神父-しんぷ",
+   "kanji": "神父",
+   "lettura": "しんぷ",
+   "romaji": "shinpu",
+   "significato": "sacerdote, prete (cattolico)",
+   "esempio": "神父さんが結婚式をしました。（しんぷさんが けっこんしきを しました。） Il sacerdote ha celebrato la cerimonia di nozze.",
+   "nota": "神 (dio) + 父 (padre): il «padre» in senso religioso, il prete cattolico. Attenzione all’omofono: 新婦 (しんぷ, stessa lettura) è la sposa! Nelle nozze ci sono entrambi: 神父 il sacerdote e 新婦 la sposa; lo sposo è 新郎 (しんろう). Il monaco buddista è お坊さん, il sacerdote shintoista 神主 (かんぬし).",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "persone"
+   ],
+   "gruppo": "Lavoro e ruoli",
+   "composizione": "神 (しん, dio) + 父 (ぷ, padre) = padre di Dio: il sacerdote.",
+   "radicale": "神 — 示 (altare) · 父 — 父 (padre)",
+   "tratti": "神 9 · 父 4",
+   "altri_esempi": "神（かみ）dio, divinità — 教会（きょうかい）chiesa — 新婦（しんぷ）sposa (omofono!)",
+   "jlpt": "",
+   "trucco": "神 + 父 padre: il padre spirituale. Ma しんぷ è anche la sposa 新婦: contesto, contesto.",
+   "simili": "新婦（しんぷ）= la sposa, stessa lettura di 神父 il sacerdote: nelle nozze non confonderli.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-健康的-けんこうてき",
+   "kanji": "健康的",
+   "lettura": "けんこうてき",
+   "romaji": "kenkouteki",
+   "significato": "salutare, sano (stile di vita, cibo)",
+   "esempio": "健康的な食事を心がけています。（けんこうてきな しょくじを こころがけています。） Cerco di mangiare in modo salutare.",
+   "nota": "Aggettivo in -na: 健康 (salute) + 的 (suffisso «-ico/-ale»). Distinzione importante: 健康的 = salutare, che fa bene; 新鮮 (しんせん) = fresco, appena raccolto/preparato, non necessariamente salutare; 健康にいい = fa bene alla salute, l’espressione più quotidiana. Una cosa può essere 新鮮 ma non 健康的 (patatine appena fritte!) e viceversa.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "aggettivi"
+   ],
+   "gruppo": "Aspetto e qualità",
+   "composizione": "健康 (けんこう, salute) + 的 (てき, suffisso aggettivale) = relativo alla salute: salutare.",
+   "radicale": "健 — 人 (persona) · 康 — 广 (tetto) · 的 — 白 (bianco)",
+   "tratti": "健 11 · 康 11 · 的 8",
+   "altri_esempi": "健康（けんこう）salute — 健康にいい（けんこうに いい）fa bene alla salute — 新鮮（しんせん）fresco",
+   "jlpt": "N3",
+   "trucco": "健康 salute + 的: salutare. Il fresco 新鮮 è un’altra cosa.",
+   "simili": "新鮮（shinsen）= fresco; 健康的（kenkouteki）= salutare; 健康にいい = fa bene alla salute.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-新鮮-しんせん",
+   "kanji": "新鮮",
+   "lettura": "しんせん",
+   "romaji": "shinsen",
+   "significato": "fresco (cibo appena raccolto/preparato)",
+   "esempio": "新鮮な野菜を買いました。（しんせんな やさいを かいました。） Ho comprato verdure fresche.",
+   "nota": "Aggettivo in -na: 新 (nuovo) + 鮮 (fresco, vivo). È la freschezza del cibo appena raccolto, pescato o preparato: 新鮮な魚 pesce fresco, 新鮮な食べ物 cibo fresco. Non vuol dire «salutare»: per quello c’è 健康的 (けんこうてき) o 健康にいい (fa bene alla salute).",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "aggettivi"
+   ],
+   "gruppo": "Aspetto e qualità",
+   "composizione": "新 (しん, nuovo) + 鮮 (せん, fresco/vivo) = nuovo e vivo: fresco.",
+   "radicale": "新 — 斤 (ascia) · 鮮 — 魚 (pesce)",
+   "tratti": "新 13 · 鮮 17",
+   "altri_esempi": "新鮮な魚（しんせんな さかな）pesce fresco — 新しい（あたらしい）nuovo — 健康的（けんこうてき）salutare",
+   "jlpt": "N3",
+   "trucco": "鮮 ha il pesce 魚 dentro: fresco come il pesce appena pescato.",
+   "simili": "健康的（kenkouteki）= salutare; 新鮮 = fresco. Fresco non è automaticamente salutare.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-掃除-そうじ",
+   "kanji": "掃除",
+   "lettura": "そうじ",
+   "romaji": "souji",
+   "significato": "pulizie (di casa)",
+   "esempio": "週末に掃除をします。（しゅうまつに そうじを します。） Nel fine settimana faccio le pulizie.",
+   "nota": "Nome: le pulizie. 掃除する = fare le pulizie (già nel mazzo come verbo); 掃除機 = aspirapolvere. Nel gruppo delle faccende: 家事 (かじ) è l’insieme dei lavori di casa, 掃除 è solo il pulire, 洗濯 (せんたく) il bucato.",
+   "lezione": "duolingo-v21",
+   "categorie": [
+    "casa"
+   ],
+   "gruppo": "Lavori di casa",
+   "composizione": "掃 (そう, spazzare) + 除 (じ, rimuovere) = spazzare via: le pulizie.",
+   "radicale": "掃 — 手 (mano) · 除 — 阜 (collina/argine)",
+   "tratti": "掃 11 · 除 10",
+   "altri_esempi": "掃除する（そうじする）fare le pulizie — 掃除機（そうじき）aspirapolvere — 家事（かじ）faccende domestiche",
+   "jlpt": "N4",
+   "trucco": "掃除: spazza e rimuove, la casa torna pulita.",
+   "simili": "家事（kaji）= tutte le faccende; 掃除 = solo le pulizie. E attenzione: 火事（かじ, incendio) suona come 家事.",
    "muse": []
   }
  ]
