@@ -1,6 +1,6 @@
 {
- "version": 21,
- "updated": "2026-12-21",
+ "version": 22,
+ "updated": "2026-12-22",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -18603,6 +18603,28 @@
    "jlpt": "N4",
    "trucco": "掃除: spazza e rimuove, la casa torna pulita.",
    "simili": "家事（kaji）= tutte le faccende; 掃除 = solo le pulizie. E attenzione: 火事（かじ, incendio) suona come 家事.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-例えば-たとえば",
+   "kanji": "例えば",
+   "lettura": "たとえば",
+   "romaji": "tatoeba",
+   "significato": "per esempio, ad esempio",
+   "esempio": "例えば、りんごです。（たとえば、りんごです。） Per esempio, la mela.",
+   "nota": "Si usa a inizio frase, prima dell'esempio, proprio come il nostro «per esempio»: 例えば、果物が好きです。りんごを食べます。Per esempio mi piacciono i frutti: mangio le mele. Spesso seguito da virgola. La base è 例 (れい, esempio).",
+   "lezione": "parole-utili-v22",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "",
+   "radicale": "例 — 人 (persona)",
+   "tratti": "8",
+   "altri_esempi": "例（れい）esempio — 例文（れいぶん）frase d'esempio — 例外（れいがい）eccezione",
+   "jlpt": "N4",
+   "trucco": "例えば apre la frase e annuncia l'esempio: «per esempio...».",
+   "simili": "",
    "muse": []
   }
  ]
