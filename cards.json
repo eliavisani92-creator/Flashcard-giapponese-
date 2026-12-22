@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "updated": "2026-12-22",
  "cards": [
   {
@@ -18624,6 +18624,28 @@
    "altri_esempi": "例（れい）esempio — 例文（れいぶん）frase d'esempio — 例外（れいがい）eccezione",
    "jlpt": "N4",
    "trucco": "例えば apre la frase e annuncia l'esempio: «per esempio...».",
+   "simili": "",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-ぴったり-ぴったり",
+   "kanji": "ぴったり",
+   "lettura": "ぴったり",
+   "romaji": "pittari",
+   "significato": "perfetto, preciso, che calza a pennello; esattamente",
+   "esempio": "この勉強は私にぴったりです。（この べんきょうは わたしに ぴったりです。） Questo studio è perfetto per me, mi calza a pennello.",
+   "nota": "Onomatopea/avverbio: dice che qualcosa combacia alla perfezione, senza avanzo né mancanza. ぴったり合う (ぴったりあう) = calzare perfettamente (misura, taglia); 私にぴったり = perfetto per me; ぴったり3時 (ぴったりさんじ) = le 3 in punto, esattamente alle 3.",
+   "lezione": "parole-utili-v23",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ぴったり合う（ぴったり あう）calzare perfettamente — 私にぴったり（わたしに ぴったり）perfetto per me — ぴったり3時（ぴったり さんじ）le 3 in punto",
+   "jlpt": "N3",
+   "trucco": "Pittari: il pezzo entra nel suo incastro senza gioco, calza a pennello.",
    "simili": "",
    "muse": []
   }
