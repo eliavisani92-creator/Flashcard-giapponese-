@@ -1,6 +1,6 @@
 {
- "version": 23,
- "updated": "2026-12-22",
+ "version": 24,
+ "updated": "2026-12-24",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -2339,7 +2339,7 @@
    "romaji": "zehi",
    "significato": "assolutamente, mi raccomando",
    "esempio": "ぜひ来てください (ぜひきてください) vieni assolutamente — ぜひ食べてみて (ぜひたべてみて) provalo assolutamente",
-   "nota": "Rinforza un invito o una richiesta: mi raccomando, fallo",
+   "nota": "Rinforza un invito o una richiesta: mi raccomando, fallo. Attenzione alla lettura: ぜひ zehi, non ぜび zebi (ひ è senza i due trattini, び li ha)",
    "lezione": "extra",
    "categorie": [
     "espressioni"
@@ -18647,6 +18647,28 @@
    "jlpt": "N3",
    "trucco": "Pittari: il pezzo entra nel suo incastro senza gioco, calza a pennello.",
    "simili": "",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-けど-けど",
+   "kanji": "けど",
+   "lettura": "けど",
+   "romaji": "kedo",
+   "significato": "ma, però (collega due frasi)",
+   "esempio": "行きたいけど、時間がないです。（いきたいけど、じかんが ないです。） Vorrei andare, ma non ho tempo. — 難しいけど、楽しいです。（むずかしいけど、たのしいです。） È difficile, ma è divertente.",
+   "nota": "Connettivo «ma/però» che sta in mezzo alla frase, attaccato alla prima parte: Aけど、B = A, ma B. だけど (dakedo) è la stessa cosa, un po' più formale e usato anche a inizio frase: だけど、時間がない。Attenzione: non è だけと. Contrasto: だけ (dake) = solo/soltanto, limita (これだけ solo questo); けど/だけど = ma, oppone; でも (demo) = ma/però a inizio frase, da solo.",
+   "lezione": "parole-utili-v24",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "だけど（だけど）ma, però (più formale) — でも（でも）ma (inizio frase) — だけ（だけ）solo, soltanto",
+   "jlpt": "N5",
+   "trucco": "けど è la cerniera del «ma»: prima parte, けど, seconda parte che la contraddice.",
+   "simili": "だけ (dake, solo) limita: これだけ = solo questo. けど/だけど (ma) oppone due frasi. でも (demo, ma) sta a inizio frase da solo. Tre parole simili, tre lavori diversi.",
    "muse": []
   }
  ]
