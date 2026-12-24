@@ -1,5 +1,5 @@
 {
- "version": 24,
+ "version": 25,
  "updated": "2026-12-24",
  "cards": [
   {
@@ -18669,6 +18669,28 @@
    "jlpt": "N5",
    "trucco": "けど è la cerniera del «ma»: prima parte, けど, seconda parte che la contraddice.",
    "simili": "だけ (dake, solo) limita: これだけ = solo questo. けど/だけど (ma) oppone due frasi. でも (demo, ma) sta a inizio frase da solo. Tre parole simili, tre lavori diversi.",
+   "muse": []
+  },
+  {
+   "id": "elia-kanji-ほとんど-ほとんど",
+   "kanji": "ほとんど",
+   "lettura": "ほとんど",
+   "romaji": "hotondo",
+   "significato": "quasi, quasi tutto; per lo più",
+   "esempio": "ほとんど終わりました。（ほとんど おわりました。） Ho quasi finito. — ほとんど毎日（ほとんど まいにち）quasi ogni giorno",
+   "nota": "Avverbio: dice che manca pochissimo al tutto. ほとんど終わった = quasi finito; ほとんど全部 = quasi tutto; ほとんど〜ない = quasi mai / quasi niente. Non è «tutto»: resta sempre una piccola parte fuori.",
+   "lezione": "parole-utili-v25",
+   "categorie": [
+    "espressioni"
+   ],
+   "gruppo": "Parole utili",
+   "composizione": "",
+   "radicale": "",
+   "tratti": "",
+   "altri_esempi": "ほとんど全部（ほとんど ぜんぶ）quasi tutto — ほとんど毎日（ほとんど まいにち）quasi ogni giorno — ほとんど分かりません（ほとんど わかりません）non capisco quasi niente",
+   "jlpt": "N4",
+   "trucco": "ほとんど è il «quasi» che sfiora il tutto senza toccarlo: manca un soffio.",
+   "simili": "全部（ぜんぶ）= tutto, senza eccezioni; ほとんど = quasi tutto, una piccola parte resta fuori.",
    "muse": []
   }
  ]
