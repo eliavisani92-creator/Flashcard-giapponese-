@@ -1,6 +1,6 @@
 {
- "version": 25,
- "updated": "2026-12-24",
+ "version": 26,
+ "updated": "2026-12-25",
  "cards": [
   {
    "id": "elia-kanji-一-いち / ひとつ",
@@ -140,7 +140,7 @@
    "tratti": "4",
    "altri_esempi": "六月 (ろくがつ) giugno — 六時 (ろくじ) le sei — 六つ (むっつ) sei cose",
    "jlpt": "N5",
-   "trucco": "In alto un tetto (亠) sopra una persona (人): sei è il numero che 'sta sopra' gli altri della prima mano.",
+   "trucco": "In alto un tetto (亠) sopra 八: sei è il numero che 'sta sopra' gli altri della prima mano.",
    "simili": "",
    "muse": [
     "Numeri e tempo"
@@ -260,7 +260,7 @@
    "tratti": "6",
    "altri_esempi": "百円 (ひゃくえん) cento yen — 八百 (はっぴゃく) ottocento — 百万 (ひゃくまん) un milione",
    "jlpt": "N5",
-   "trucco": "Sopra c'è 白 (bianco): cento è 'un bianco' seguito da un tratto — pensa a un foglio bianco con scritto 100.",
+   "trucco": "Sopra 白 (bianco) c'è un tratto orizzontale 一: cento è 一 + 白 — pensa a un foglio bianco con scritto 100.",
    "simili": "",
    "muse": [
     "Numeri e tempo"
@@ -422,7 +422,7 @@
    "composizione": "",
    "radicale": "刀 — coltello",
    "tratti": "4",
-   "altri_esempi": "分かる (わかる) capire — 十分 (じゅっぷん) dieci minuti, abbastanza — 半分 (はんぶん) metà",
+   "altri_esempi": "分かる (わかる) capire — 十分 (じゅっぷん) dieci minuti — 十分 (じゅうぶん) abbastanza — 半分 (はんぶん) metà",
    "jlpt": "",
    "trucco": "八 (dividere) + 刀 (coltello): tagliare con il coltello in parti uguali — i minuti dividono l'ora.",
    "simili": "",
@@ -634,7 +634,7 @@
    "altri_esempi": "土地 (とち) terreno — 土曜日 (どようび) sabato — お土産 (おみやげ) souvenir",
    "jlpt": "N5",
    "trucco": "Un tratto orizzontale sopra uno verticale con base: un mucchio di terra con un bastoncino piantato.",
-   "simili": "士 (し, samurai): 土 ha il tratto orizzontale in alto più lungo, 士 ce l'ha più lungo in basso — la terra è larga sopra, il samurai è largo sotto.",
+   "simili": "士 (し, samurai): 土 ha il tratto orizzontale in basso più lungo, 士 ce l'ha più lungo in alto — la terra è larga sotto, il samurai è largo sopra.",
    "muse": []
   },
   {
@@ -879,7 +879,7 @@
    "tratti": "5",
    "altri_esempi": "お母さん (おかあさん) mamma — 母親 (ははおや) madre — 母国 (ぼこく) madrepatria",
    "jlpt": "N5",
-   "trucco": "Dentro c'è 子 (bambino) con due punti (i seni): la madre tiene il bambino al seno.",
+   "trucco": "Dentro ci sono due punti; il kanji non contiene 子: la madre tiene il bambino al seno.",
    "simili": "毎 (まい, ogni): uguale a 母 ma con un tratto in più in alto — la madre è una sola, 'ogni' ne ha uno in più.",
    "muse": []
   },
@@ -1031,7 +1031,7 @@
    "composizione": "大 — dai, grande + 学 — gaku, studiare → 'grande studio', l'università",
    "radicale": "大 — 大 (grande) · 学 — 子 (bambino)",
    "tratti": "大 3 · 学 8",
-   "altri_esempi": "大学院 (だいがくいん) corso di dottorato — 大学生 (だいがくせい) studente universitario — 大学受験 (だいがくじゅけん) esame di ammissione",
+   "altri_esempi": "大学院 (だいがくいん) scuola post-laurea, master e dottorato — 大学生 (だいがくせい) studente universitario — 大学受験 (だいがくじゅけん) esame di ammissione",
    "jlpt": "N5",
    "trucco": "大 (grande) + 学 (studiare): lo studio grande, quello dopo la scuola.",
    "simili": "",
@@ -1044,7 +1044,7 @@
    "romaji": "gakkou",
    "significato": "scuola",
    "esempio": "学校 (がっこう)",
-   "nota": "がく + こう → がっこう: il く cade",
+   "nota": "がく + こう → がっこう: く diventa il piccolo っ, con raddoppiamento della consonante successiva",
    "lezione": "lezione-6",
    "categorie": [
     "luoghi"
@@ -1099,7 +1099,7 @@
    "tratti": "14",
    "altri_esempi": "駅前 (えきまえ) davanti alla stazione — 東京駅 (とうきょうえき) stazione di Tokyo — 駅員 (えきいん) impiegato della stazione",
    "jlpt": "N4",
-   "trucco": "A destra c'è 馬 (cavallo): un tempo la stazione era la posta dei cavalli.",
+   "trucco": "A sinistra c'è 馬 (cavallo): un tempo la stazione era la posta dei cavalli.",
    "simili": "",
    "muse": []
   },
@@ -1210,7 +1210,7 @@
    "altri_esempi": "本屋 (ほんや) libreria — 日本語 (にほんご) lingua giapponese — 本当 (ほんとう) davvero",
    "jlpt": "N5",
    "trucco": "È 木 (albero) con un trattino in basso: la radice dell'albero — il libro nasce dalla radice, dall'origine.",
-   "simili": "木 (もく, albero): 本 è 木 con un trattino in più in basso — l'albero è intero, il libro è la sua radice.",
+   "simili": "木 (き, albero; もく nei composti): 本 è 木 con un trattino in più in basso — l'albero è intero, il libro è la sua radice.",
    "muse": []
   },
   {
@@ -1341,7 +1341,7 @@
    "tratti": "11",
    "altri_esempi": "魚屋 (さかなや) pescheria — 焼き魚 (やきざかな) pesce alla griglia — お魚 (おさかな) pesce",
    "jlpt": "N4",
-   "trucco": "Si vede il pesce intero: testa a sinistra, corpo con le pinne, coda a destra.",
+   "trucco": "Si vede il pesce intero: testa in alto, corpo al centro, coda in basso.",
    "simili": "",
    "muse": []
   },
@@ -1363,7 +1363,7 @@
    "tratti": "9",
    "altri_esempi": "お茶 (おちゃ) tè — 緑茶 (りょくちゃ) tè verde — 紅茶 (こうちゃ) tè nero",
    "jlpt": "N4",
-   "trucco": "In alto 艸 (erba): il tè è fatto di foglie, un'erba da bere. Sopra c'è anche 人 (persona) e 木 (albero): la persona sotto l'albero che beve il tè.",
+   "trucco": "In alto 艸 (erba): il tè è fatto di foglie, un'erba da bere. Sopra c'è anche 人 (persona) e 木 (albero): sotto 艸 c'è 人 sopra 木: la persona sta sopra l'albero.",
    "simili": "",
    "muse": []
   },
@@ -1407,7 +1407,7 @@
    "tratti": "7",
    "altri_esempi": "電車 (でんしゃ) treno — 自転車 (じてんしゃ) bicicletta — 自動車 (じどうしゃ) automobile",
    "jlpt": "N5",
-   "trucco": "Un carro visto dall'alto: due ruote (i due tratti verticali) e il carico al centro.",
+   "trucco": "Un carro visto dall'alto: un tratto verticale centrale attraversa il carro e il carico al centro.",
    "simili": "",
    "muse": []
   },
@@ -1451,7 +1451,7 @@
    "tratti": "6",
    "altri_esempi": "机の上 (つくえのうえ) sopra la scrivania — 勉強机 (べんきょうづくえ) scrivania da studio — 机に向かう (つくえにむかう) mettersi alla scrivania",
    "jlpt": "N2",
-   "trucco": "木 (legno) + 幾 (quasi): un tavolo di legno — la scrivania è fatta di legno.",
+   "trucco": "木 (legno) + 几 (tavolino): un tavolo di legno — la scrivania è fatta di legno.",
    "simili": "",
    "muse": []
   },
@@ -1598,7 +1598,7 @@
    "romaji": "tabemono",
    "significato": "cibo",
    "esempio": "食べ物 (たべもの)",
-   "nota": "Verbo + 物 = cosa da [verbo]",
+   "nota": "Radice del verbo in -masu + 物 = cosa da mangiare/bere",
    "lezione": "lezione-7",
    "categorie": [
     "cibo"
@@ -1609,7 +1609,7 @@
    "tratti": "食 9 · 物 8",
    "altri_esempi": "食べ放題 (たべほうだい) mangiare a volontà — 食べ過ぎ (たべすぎ) mangiare troppo",
    "jlpt": "N4",
-   "trucco": "食 (mangiare) + 物 (cosa): la cosa da mangiare. Il trucco è la regola: verbo + 物 = la cosa da [verbo].",
+   "trucco": "食 (mangiare) + 物 (cosa): la cosa da mangiare. Il trucco è la regola: radice del verbo in -masu + 物 = la cosa da mangiare.",
    "simili": "飲み物 (のみもの, bevanda) · 買い物 (かいもの, spesa): stessa struttura, cambia solo il verbo — mangiare, bere, comprare.",
    "muse": []
   },
@@ -1620,7 +1620,7 @@
    "romaji": "nomimono",
    "significato": "bevanda",
    "esempio": "飲み物 (のみもの)",
-   "nota": "Verbo + 物 = cosa da [verbo]",
+   "nota": "Radice del verbo in -masu + 物",
    "lezione": "lezione-7",
    "categorie": [
     "cibo"
@@ -1642,7 +1642,7 @@
    "romaji": "kaimono",
    "significato": "spesa",
    "esempio": "買い物 (かいもの)",
-   "nota": "Verbo + 物 = cosa da [verbo]",
+   "nota": "Radice del verbo in -masu + 物",
    "lezione": "lezione-7",
    "categorie": [
     "casa"
@@ -2137,7 +2137,7 @@
    "composizione": "",
    "radicale": "人 — persona",
    "tratti": "7",
-   "altri_esempi": "何か (なにか) qualcosa — 誰も (だれも) nessuno — 何でも (なんでも) qualsiasi cosa",
+   "altri_esempi": "何か (なにか) qualcosa — 誰も〜ない (だれも〜ない) nessuno — 誰もが (だれもが) tutti — 何でも (なんでも) qualsiasi cosa",
    "jlpt": "N5",
    "trucco": "何 (che cosa) + も: anche che cosa... e poi la negazione cancella tutto: niente.",
    "simili": "何か (なにか, qualcosa): 何か è 'qualcosa' in frase positiva, 何も〜ない è 'niente' in frase negativa.",
@@ -2502,7 +2502,7 @@
    "composizione": "都 — to, capitale + 市 — shi, città → 'città capitale', la città",
    "radicale": "都 — 邑 (città) · 市 — 巾 (tessuto)",
    "tratti": "都 11 · 市 5",
-   "altri_esempi": "東京都 (とうきょうと) la metropoli di Tokyo — 京都 (きょうと) Kyoto — 市内 (しない) centro città",
+   "altri_esempi": "東京都 (とうきょうと) la metropoli di Tokyo — 京都 (きょうと) Kyoto — 市内 (しない) in città, entro i confini cittadini",
    "jlpt": "N3",
    "trucco": "都 (capitale) + 市 (città): la città con la capitale dentro, la grande città. 東京 e 京都 contengono entrambe 都.",
    "simili": "",
@@ -2521,7 +2521,7 @@
     "tempo"
    ],
    "gruppo": "Giorni e parti del giorno",
-   "composizione": "今 — ima, ora + 日 — hi, giorno → 'il giorno di ora', oggi (lettura speciale きょう)",
+   "composizione": "今 — ima, ora + 日 — nichi, giorno → 'il giorno di ora', oggi (lettura speciale きょう)",
    "radicale": "今 — 人 (persona) · 日 — 日 (sole)",
    "tratti": "今 4 · 日 4",
    "altri_esempi": "今朝 (けさ) stamattina — 今晩 (こんばん) stasera — 今日中 (きょうじゅう) entro oggi",
@@ -2545,7 +2545,7 @@
     "tempo"
    ],
    "gruppo": "Giorni e parti del giorno",
-   "composizione": "明 — mei, chiaro + 日 — hi, giorno → 'il giorno luminoso che viene', domani",
+   "composizione": "明 — mei, chiaro + 日 — jitsu, giorno → 'il giorno luminoso che viene', domani",
    "radicale": "明 — 日 (sole) · 日 — 日 (sole)",
    "tratti": "明 8 · 日 4",
    "altri_esempi": "明後日 (あさって) dopodomani — 明日中 (あしたじゅう) entro domani — 明るい (あかるい) luminoso",
@@ -2677,7 +2677,7 @@
    "romaji": "heijitsu",
    "significato": "giorno feriale",
    "esempio": "平日は仕事です (へいじつはしごとです) nei giorni feriali lavoro",
-   "nota": "I giorni normali di lavoro e scuola, dal lunedì al venerdì",
+   "nota": "I giorni non festivi, normalmente dal lunedì al venerdì, esclusi i festivi",
    "lezione": "periodi",
    "categorie": [
     "tempo"
@@ -3046,7 +3046,7 @@
    "tratti": "去 5 · 年 6",
    "altri_esempi": "昨年 (さくねん) l'anno scorso (formale) — 一昨年 (おととし) due anni fa — 去る (さる) andarsene",
    "jlpt": "N5",
-   "trucco": "去 è andarsene: l'anno che se n'è andato è l'anno scorso. Attenzione: non si dice 先年.",
+   "trucco": "去 è andarsene: l'anno che se n'è andato è l'anno scorso. Attenzione: per l anno scorso non si usa 先年 (せんねん), parola formale per anni passati.",
    "simili": "先週 (せんしゅう) e 先月 (せんげつ) usano 先 per il passato; solo l'anno usa 去: 去年.",
    "muse": []
   },
@@ -3213,7 +3213,7 @@
    "romaji": "ichinichijuu",
    "significato": "tutto il giorno",
    "esempio": "一日中勉強しました (いちにちじゅうべんきょうしました) ho studiato tutto il giorno",
-   "nota": "中 (じゅう) dopo un periodo = per tutto il periodo: 一日中, 一年中 (いちねんじゅう, tutto l'anno)",
+   "nota": "中 (じゅう) può indicare tutto il periodo (一日中, 一年中) oppure entro la fine (今日中 entro oggi)",
    "lezione": "periodi",
    "categorie": [
     "tempo"
@@ -3545,7 +3545,7 @@
    "lettura": "はる",
    "romaji": "haru",
    "significato": "primavera",
-   "esempio": "春は暖かい (はるはあたたかい) in primavera fa caldo — 春休み (はるやすみ) vacanze di primavera",
+   "esempio": "春は暖かい (はるはあたたかい) in primavera è mite — 春休み (はるやすみ) vacanze di primavera",
    "nota": "La stagione dei ciliegi: 桜 (さくら) fiorisce in primavera",
    "lezione": "periodi",
    "categorie": [
@@ -3638,7 +3638,7 @@
    "romaji": "getsuyoubi",
    "significato": "lunedì",
    "esempio": "月曜日に仕事が始まります (げつようびにしごとがはじまります) lunedì ricomincia il lavoro",
-   "nota": "Elemento + 曜日: 月 (luna) + 曜日 = giorno della Luna. La settimana giapponese parte dalla Luna e finisce col Sole",
+   "nota": "Elemento + 曜日: 月 (luna) + 曜日 = giorno della Luna. Nell elenco da lunedì a domenica si va dalla Luna al Sole",
    "lezione": "periodi",
    "categorie": [
     "tempo"
@@ -3770,7 +3770,7 @@
    "romaji": "nichiyoubi",
    "significato": "domenica",
    "esempio": "日曜日は休みです (にちようびはやすみです) domenica sono libero",
-   "nota": "日 = sole: il giorno del Sole, come in inglese Sunday. La settimana finisce col Sole",
+   "nota": "日 = sole: il giorno del Sole, come in inglese Sunday. Nell elenco da lunedì a domenica si finisce col Sole",
    "lezione": "periodi",
    "categorie": [
     "tempo"
@@ -3893,7 +3893,7 @@
    "tratti": "昨 9 · 夜 8",
    "altri_esempi": "昨日 (きのう) ieri — 今夜 (こんや) stanotte — 一昨夜 (いっさくや) l'altra sera",
    "jlpt": "N4",
-   "trucco": "昨 è già ieri da solo: con 夜 diventa ieri sera, ma la lettura ゆうべ va imparata a memoria.",
+   "trucco": "昨 è il kanji di ieri in 昨日 e 昨夜, ma da solo non si usa come parola: con 夜 diventa ieri sera, ma la lettura ゆうべ va imparata a memoria.",
    "simili": "今夜 (こんや, stanotte): 昨夜 guarda indietro, 今夜 è la notte che viene.",
    "muse": []
   },
@@ -3902,8 +3902,8 @@
    "kanji": "真夜中",
    "lettura": "まよなか",
    "romaji": "mayonaka",
-   "significato": "mezzanotte, cuore della notte",
-   "esempio": "真夜中に起きました (まよなかにおきました) mi sono svegliato a mezzanotte",
+   "significato": "cuore della notte, notte fonda (non necessariamente le 00:00)",
+   "esempio": "真夜中に起きました (まよなかにおきました) mi sono svegliato in piena notte",
    "nota": "真 (vero) + 夜中 (cuore della notte): la notte più profonda, intorno a mezzanotte",
    "lezione": "periodi",
    "categorie": [
@@ -3947,7 +3947,7 @@
    "lettura": "ひるま",
    "romaji": "hiruma",
    "significato": "durante il giorno, di giorno",
-   "esempio": "昼間は暖かい (ひるまはあたたかい) di giorno fa caldo — 昼間働きます (ひるまはたらきます) lavoro di giorno",
+   "esempio": "昼間は暖かい (ひるまはあたたかい) di giorno è mite — 昼間働きます (ひるまはたらきます) lavoro di giorno",
    "nota": "昼 (giorno) + 間 (intervallo): le ore di luce, contrapposte alla notte",
    "lezione": "periodi",
    "categorie": [
@@ -4167,7 +4167,7 @@
    "lettura": "みみ",
    "romaji": "mimi",
    "significato": "orecchio",
-   "esempio": "耳が痛い (みみがいたい) mi fa male l'orecchio — 耳が聞こえない (みみがきこえない) non sentire bene",
+   "esempio": "耳が痛い (みみがいたい) mi fa male l'orecchio — 耳が聞こえにくい (みみがきこえにくい) non sentire bene",
    "nota": "耳が遠い (みみがとおい) = essere duro d'orecchio",
    "lezione": "corpo",
    "categorie": [
@@ -4177,7 +4177,7 @@
    "composizione": "",
    "radicale": "耳 — orecchio",
    "tratti": "6",
-   "altri_esempi": "耳鼻科 (じびか) otorino — 耳元 (みみもと) vicino all'orecchio — 耳栓 (みみせん) tappi per le orecchie",
+   "altri_esempi": "耳鼻科 (じびか) otorinolaringoiatria (reparto); il medico è 耳鼻科医 — 耳元 (みみもと) vicino all'orecchio — 耳栓 (みみせん) tappi per le orecchie",
    "jlpt": "N5",
    "trucco": "Tre linee orizzontali chiuse in un riquadro: i padiglioni e le pieghe dell'orecchio.",
    "simili": "",
@@ -4727,7 +4727,7 @@
    "composizione": "",
    "radicale": "肉 — carne",
    "tratti": "7",
-   "altri_esempi": "肘掛け (ひじかけ) bracciolo — 肘鉄 (ひじてつ) gomitata — 肘枕 (ひじまくら) testa appoggiata sul gomito",
+   "altri_esempi": "肘掛け (ひじかけ) bracciolo — 肘鉄 (ひじてつ) rifiuto secco, due di picche — 肘枕 (ひじまくら) testa appoggiata sul gomito",
    "jlpt": "N2",
    "trucco": "肉 (carne) + 寸 (misura): il gomito è la giuntura a metà braccio, la misura del braccio.",
    "simili": "",
@@ -4827,7 +4827,7 @@
    "lettura": "ほね",
    "romaji": "hone",
    "significato": "osso",
-   "esempio": "骨を折る (ほねをおる) rompersi un osso — 骨が丈夫 (ほねがじょうぶ) avere ossa robuste",
+   "esempio": "骨が折れました (ほねがおれました) mi si è rotto un osso — 骨が丈夫 (ほねがじょうぶ) avere ossa robuste",
    "nota": "骨を折る è anche \"darsi da fare, faticare\" in senso figurato",
    "lezione": "corpo",
    "categorie": [
@@ -4881,7 +4881,7 @@
    "composizione": "皮 — hi, pelle + 膚 — fu, pelle → \"la pelle\" (due kanji, stesso significato)",
    "radicale": "皮 — 皮 (pelle) · 膚 — 肉 (carne)",
    "tratti": "皮 5 · 膚 15",
-   "altri_esempi": "肌 (はだ) pelle, carnagione — 皮 (かわ) pelle, cuoio, buccia — 皮膚科 (ひふか) dermatologo",
+   "altri_esempi": "肌 (はだ) pelle, carnagione — 皮 (かわ) pelle, cuoio, buccia — 皮膚科 (ひふか) dermatologia (reparto); dermatologo = 皮膚科医",
    "jlpt": "N2",
    "trucco": "Due kanji che significano entrambi pelle: la pelle è così importante che la dicono due volte.",
    "simili": "肌 (はだ, carnagione): 皮膚 è la pelle dal medico, 肌 è quella che si vede.",
@@ -4894,7 +4894,7 @@
    "romaji": "ase",
    "significato": "sudore",
    "esempio": "汗をかく (あせをかく) sudare — 汗が出る (あせがでる) uscire il sudore",
-   "nota": "Sudare si dice 汗をかく, letteralmente \"indossare il sudore\"",
+   "nota": "Sudare si dice 汗をかく: espressione fissa per sudare",
    "lezione": "corpo",
    "categorie": [
     "corpo"
@@ -5179,7 +5179,7 @@
    "lettura": "ごしゅじん",
    "romaji": "goshujin",
    "significato": "marito (degli altri)",
-   "esempio": "ご主人はお仕事は何ですか (ごしゅじんはおしごとはなんですか) che lavoro fa tuo marito?",
+   "esempio": "ご主人のお仕事は何ですか (ごしゅじんはおしごとはなんですか) che lavoro fa tuo marito?",
    "nota": "Forma rispettosa per il marito degli altri; del proprio si dice 夫 (おっと) o 主人 (しゅじん) senza ご",
    "lezione": "parenti",
    "categorie": [
@@ -5223,7 +5223,7 @@
    "lettura": "おじさん",
    "romaji": "ojisan",
    "significato": "zio (degli altri); signore di mezza età",
-   "esempio": "おじさんは優しいです (おじさんはやさしいです) mio zio è gentile — あのおじさん (あのおじさん) quel signore",
+   "esempio": "おじさんは優しいです (おじさんはやさしいです) tuo zio è gentile — あのおじさん (あのおじさん) quel signore",
    "nota": "Per lo zio degli altri e per chiamare il proprio; anche per un signore di mezza età in generale. Del proprio, parlandone, 叔父 (おじ) senza さん",
    "lezione": "parenti",
    "categorie": [
@@ -5245,7 +5245,7 @@
    "lettura": "おばさん",
    "romaji": "obasan",
    "significato": "zia (degli altri); signora di mezza età",
-   "esempio": "おばさんは料理が上手です (おばさんはりょうりがじょうずです) mia zia cucina bene — あのおばさん (あのおばさん) quella signora",
+   "esempio": "おばさんは料理が上手です (おばさんはりょうりがじょうずです) tua zia cucina bene — あのおばさん (あのおばさん) quella signora",
    "nota": "Per la zia degli altri e per chiamare la propria; anche per una signora di mezza età in generale. Della propria, parlandone, 叔母 (おば) senza さん",
    "lezione": "parenti",
    "categorie": [
@@ -5585,7 +5585,7 @@
    "composizione": "",
    "radicale": "一 — uno",
    "tratti": "3",
-   "altri_esempi": "上着 (うわぎ) giacca — 上げる (あげる) alzare, dare — 以上 (いじょう) più di, almeno",
+   "altri_esempi": "上着 (うわぎ) giacca — 上げる (あげる) alzare, dare — 以上 (いじょう) da … in su, … compreso",
    "jlpt": "N5",
    "trucco": "Una linea di base con un tratto che sale sopra: la cosa sta SOPRA la linea.",
    "simili": "下 (した, sotto): in 上 il tratto corto sta sopra la linea, in 下 sta sotto.",
@@ -5640,7 +5640,7 @@
    "kanji": "円",
    "lettura": "えん / まるい",
    "romaji": "en / marui",
-   "significato": "yen; cerchio, rotondo",
+   "significato": "yen; cerchio",
    "esempio": "千円です (せんえんです) sono mille yen — 丸い円 (まるいえん) un cerchio rotondo",
    "nota": "えん è la moneta giapponese, sempre dopo un numero (百円, 千円)",
    "lezione": "jlpt-n5",
@@ -5651,7 +5651,7 @@
    "composizione": "",
    "radicale": "冂 — recinto aperto",
    "tratti": "4",
-   "altri_esempi": "百円 (ひゃくえん) cento yen — 円い (まるい) rotondo — 一万円 (いちまんえん) diecimila yen",
+   "altri_esempi": "百円 (ひゃくえん) cento yen — 丸い (まるい) rotondo (grafia normale per rotondo) — 一万円 (いちまんえん) diecimila yen",
    "jlpt": "N5",
    "trucco": "Un recinto quasi chiuso, come una moneta vista di fronte: lo yen è rotondo.",
    "simili": "",
@@ -5709,7 +5709,7 @@
    "lettura": "みなみ / なん",
    "romaji": "minami / nan",
    "significato": "sud",
-   "esempio": "南は暖かいです (みなみはあたたかいです) il sud è caldo — 南口 (みなみぐち) uscita sud",
+   "esempio": "南は暖かいです (みなみはあたたかいです) il sud è mite — 南口 (みなみぐち) uscita sud",
    "nota": "みなみ da solo; なん nei composti",
    "lezione": "jlpt-n5",
    "categorie": [
@@ -6009,7 +6009,7 @@
    "tratti": "6",
    "altri_esempi": "行く (いく) andare — 旅行 (りょこう) viaggio — 銀行 (ぎんこう) banca",
    "jlpt": "N5",
-   "trucco": "Un incrocio di strade visto dall'alto: si ANDA per la strada.",
+   "trucco": "Un incrocio di strade visto dall'alto: si va per la strada.",
    "simili": "",
    "muse": []
   },
@@ -6154,7 +6154,7 @@
    "romaji": "ga",
    "significato": "particella del soggetto, specie se nuovo; con 好き・得意・苦手",
    "esempio": "日本語が好きです (にほんごがすきです) mi piace il giapponese — 雨が降ります (あめがふります) piove",
-   "nota": "Con 好き (すき), 得意 (とくい) e 苦手 (にがて) la cosa va sempre con が: 日本語が得意です",
+   "nota": "Con 好き (すき), 得意 (とくい) e 苦手 (にがて) la cosa va normalmente con が (は per tema/contrasto): 日本語が得意です",
    "lezione": "particelle",
    "categorie": [
     "espressioni"
@@ -6282,8 +6282,8 @@
    ],
    "gruppo": "Paesaggio e piante",
    "composizione": "盆 (ボン, vassoio) + 栽 (サイ, coltivare/piantare)",
-   "radicale": "皿 — piatto, vassoio",
-   "tratti": "9+10",
+   "radicale": "盆 — 皿 — piatto, vassoio · 栽 — 木 — albero, legno",
+   "tratti": "盆 9 · 栽 10",
    "altri_esempi": "盆栽展 (ぼんさいてん) mostra di bonsai — 盆踊り (ぼんおどり) danza del Bon",
    "jlpt": "N1",
    "trucco": "Un vassoio (盆) con una pianta coltivata dentro (栽): il BONSAI è un albero in miniatura sul vassoio.",
@@ -6451,7 +6451,7 @@
    "romaji": "ushi",
    "significato": "mucca, bue",
    "esempio": "牛がいます (うしがいます) c'è una mucca — 牛の肉 (うしのにく) carne di manzo",
-   "nota": "Il latte è 牛乳 (ぎゅうにゅう), parola da supermercato. Nei composti 牛 si legge ギュウ",
+   "nota": "Il latte è 牛乳 (ぎゅうにゅう), parola da supermercato. In molti composti on 牛 si legge ギュウ; in altri resta うし (子牛 こうし)",
    "lezione": "animali",
    "categorie": [
     "natura"
@@ -6484,7 +6484,7 @@
    "tratti": "11",
    "altri_esempi": "豚肉 (ぶたにく) maiale (carne) — 子豚 (こぶた) maialino — 豚骨 (とんこつ) brodo di ossa di maiale, del ramen",
    "jlpt": "N1",
-   "trucco": "A sinistra il radicale del maiale (豕), a destra la luna (月): il MAIALE grasso e tondo come la luna piena.",
+   "trucco": "A sinistra la carne/luna (月), a destra il maiale (豕): il MAIALE grasso e tondo come la luna piena.",
    "simili": "",
    "muse": []
   },
@@ -6550,7 +6550,7 @@
    "tratti": "14",
    "altri_esempi": "静かに (しずかに) in silenzio — 静けさ (しずけさ) quiete — 静止 (せいし) fermo, immobile",
    "jlpt": "N3",
-   "trucco": "青 (blu) sopra 争 (contesa): la contesa si spegne sotto il blu e tutto tace, è 静か.",
+   "trucco": "青 (blu) a sinistra di 争 (contesa): la contesa si spegne sotto il blu e tutto tace, è 静か.",
    "simili": "うるさい (rumoroso): opposto per i suoni; にぎやか (animato): opposto per i luoghi pieni di vita.",
    "muse": [
     "Desu e aggettivi"
@@ -7831,7 +7831,7 @@
    "tratti": "16",
    "altri_esempi": "歩道橋 (ほどうきょう) cavalcavia pedonale — 鉄橋 (てっきょう) ponte di ferro — 吊り橋 (つりばし) ponte sospeso",
    "jlpt": "N2",
-   "trucco": "Legno (木) a sinistra e 高 (alto) a destra: una struttura alta sopra il fiume, un tempo di legno — il PONTE.",
+   "trucco": "Legno (木) a sinistra e 喬 (alto, キョウ) a destra: una struttura alta sopra il fiume, un tempo di legno — il PONTE.",
    "simili": "箸 (はし, bacchette) e 端 (はし, bordo): stessa pronuncia はし, kanji diversi. 橋 è quello col legno 木.",
    "muse": []
   },
@@ -7908,7 +7908,7 @@
    "romaji": "byouin",
    "significato": "ospedale",
    "esempio": "病院に行きます (びょういんにいきます) vado in ospedale — 病院はあそこです (びょういんはあそこです) l'ospedale è laggiù",
-   "nota": "院 è un suffisso per istituti ed edifici importanti: 大学院 (scuola di specializzazione), 寺院 (tempio). 病気 (びょうき) è la malattia.",
+   "nota": "院 è un suffisso per istituti ed edifici importanti: 大学院 (scuola post-laurea: magistrale/dottorato), 寺院 (tempio). 病気 (びょうき) è la malattia.",
    "lezione": "luoghi",
    "categorie": [
     "luoghi"
@@ -7964,7 +7964,7 @@
    "altri_esempi": "郵便 (ゆうびん) posta — 郵便番号 (ゆうびんばんごう) codice postale — テレビ局 (てれびきょく) emittente televisiva",
    "jlpt": "N2",
    "trucco": "郵 contiene la città (邑, a destra): le lettere viaggiano di città in città e si fermano nell'ufficio 局 — la POSTA.",
-   "simili": "便 (びん/べん, servizio/comodo) vs 使う (つかう, usare): molto simili, 使 ha la persona 亻 a sinistra.",
+   "simili": "便 (びん/べん, servizio/comodo) vs 使う (つかう, usare): molto simili, entrambi hanno 亻 a sinistra; cambia la destra (更 in 便, 吏 in 使).",
    "muse": []
   },
   {
@@ -8096,7 +8096,7 @@
    "altri_esempi": "動物園 (どうぶつえん) zoo — 幼稚園 (ようちえん) scuola materna — 庭園 (ていえん) giardino curato",
    "jlpt": "N3",
    "trucco": "園 è un recinto con piante e terra dentro: il recinto verde aperto a tutti 公 è il PARCO.",
-   "simili": "園 (えん, giardino) vs 遠い (とおい, lontano): 遠 ha in più il radicale del movimento 辶 in basso a sinistra.",
+   "simili": "園 (えん, giardino) vs 遠い (とおい, lontano): 園 chiude 袁 nel recinto 囗, 遠 ha 辶 in basso a sinistra e niente recinto.",
    "muse": []
   },
   {
@@ -8370,7 +8370,7 @@
    "romaji": "ie / uchi",
    "significato": "casa",
    "esempio": "家に帰ります (いえにかえります) torno a casa — 私の家 (わたしのいえ) casa mia",
-   "nota": "いえ è la casa come edificio/abitazione, うち è casa propria, 'da me/noi' (うちの犬, il nostro cane). Lettura on カ in 家族 (famiglia), ケ in 作家 (scrittore, さっか).",
+   "nota": "いえ è la casa come edificio/abitazione, うち è casa propria, 'da me/noi' (うちの犬, il nostro cane). Lettura on カ in 家族 (famiglia), カ in 作家 (scrittore, さっか); ケ in 家来 (けらい).",
    "lezione": "casa",
    "categorie": [
     "casa"
@@ -8821,7 +8821,7 @@
    "tratti": "",
    "altri_esempi": "冷房 (れいぼう) aria condizionata, raffrescamento — 暖房 (だんぼう) riscaldamento — エアコンのリモコン (えあこんのりもこん) telecomando del climatizzatore",
    "jlpt": "",
-   "trucco": "Eakon è air con(ditioner) tagliato: il clima di casa in tre sillabe.",
+   "trucco": "Eakon è air con(ditioner) tagliato: il clima di casa in quattro kana, e-a-ko-n.",
    "simili": "",
    "muse": []
   },
@@ -10005,7 +10005,7 @@
     "verbi"
    ],
    "gruppo": "Vita quotidiana",
-   "composizione": "手（て）= mano + 伝（つた）= trasmettere, passare: passare la propria mano ad aiutare qualcuno",
+   "composizione": "手（て）= mano + 伝 = trasmettere/passare; lettura speciale dell insieme てつだう: passare la propria mano ad aiutare qualcuno",
    "radicale": "手 — 手 — mano · 伝 — 人 — persona",
    "tratti": "手 4 · 伝 6",
    "altri_esempi": "友達を手伝う（ともだちを てつだう）= aiutare un amico; 引っ越しを手伝う（ひっこしを てつだう）= aiutare nel trasloco; 手伝ってください（てつだって ください）= dammi una mano, per favore",
@@ -10301,7 +10301,7 @@
    "romaji": "kumo",
    "significato": "nuvola",
    "esempio": "空に雲があります。（そらに くもが あります。） Ci sono nuvole in cielo.",
-   "nota": "On ウン: 曇り (nuvoloso) ha lo stesso kanji con 日 sopra.",
+   "nota": "On ウン: 雲海 (うんかい, mare di nuvole). 曇り (くもり) contiene 雲 sotto 日.",
    "lezione": "natura-v14",
    "categorie": [
     "natura"
@@ -10313,7 +10313,7 @@
    "altri_esempi": "曇り（くもり）nuvoloso — 雲行き（くもゆき）andamento del cielo, delle cose",
    "jlpt": "N2",
    "trucco": "Sopra la pioggia (雨) si addensano i vapori: la nuvola che porta la pioggia.",
-   "simili": "曇（くもり, nuvoloso): è 雲 con il sole 日 sopra; 雲 da sola è la nuvola.",
+   "simili": "曇り（くもり, nuvoloso): è 雲 con il sole 日 sopra; 雲 da sola è la nuvola.",
    "muse": []
   },
   {
@@ -10323,7 +10323,7 @@
    "romaji": "yuki",
    "significato": "neve",
    "esempio": "雪が降っています。（ゆきが ふっています。） Sta nevicando.",
-   "nota": "On セツ: 雪国 (paese della neve).",
+   "nota": "On セツ: 降雪 (こうせつ, caduta di neve). 雪国 si legge ゆきぐに.",
    "lezione": "natura-v14",
    "categorie": [
     "natura"
@@ -10466,7 +10466,7 @@
    "tratti": "9",
    "altri_esempi": "虹色（にじいろ）colori dell'arcobaleno",
    "jlpt": "N1",
-   "trucco": "A destra 工, l'arco di lavoro nel cielo: un ponte colorato dopo la pioggia.",
+   "trucco": "A destra 工 (lavoro/costruzione) come un ponte nel cielo: un ponte colorato dopo la pioggia.",
    "simili": "",
    "muse": []
   },
@@ -10477,7 +10477,7 @@
    "romaji": "kiri",
    "significato": "nebbia",
    "esempio": "朝、霧が出ています。（あさ、きりが でています。） La mattina c'è nebbia.",
-   "nota": "On ム: 霧雨 (pioggerella).",
+   "nota": "On ム: 濃霧 (のうむ, nebbia fitta). 霧雨 si legge きりさめ.",
    "lezione": "natura-v14",
    "categorie": [
     "natura"
@@ -10565,7 +10565,7 @@
    "romaji": "ha",
    "significato": "foglia",
    "esempio": "木の葉が落ちます。（きの はが おちます。） Cadono le foglie dell'albero.",
-   "nota": "Anche 葉っぱ (はっぱ), più colloquiale. On ヨウ: 言葉 (parola).",
+   "nota": "Anche 葉っぱ (はっぱ), più colloquiale. On ヨウ: 紅葉 (こうよう, foglie autunnali). 言葉 si legge ことば.",
    "lezione": "natura-v14",
    "categorie": [
     "natura"
@@ -10609,7 +10609,7 @@
    "romaji": "suna",
    "significato": "sabbia",
    "esempio": "海の砂は白いです。（うみの すなは しろいです。） La sabbia del mare è bianca.",
-   "nota": "On サ: 砂糖 (zucchero, 'dolce come sabbia').",
+   "nota": "On サ: 砂糖 (zucchero, 'zucchero granulare come sabbia').",
    "lezione": "natura-v14",
    "categorie": [
     "natura"
@@ -11144,8 +11144,8 @@
    ],
    "gruppo": "Negozi ed edifici",
    "composizione": "本（ほん, libro）+ 屋（や, negozio）= il negozio dei libri.",
-   "radicale": "本 — 木 — albero, legno",
-   "tratti": "5",
+   "radicale": "本 — 木 — albero, legno · 屋 — 尸 — corpo",
+   "tratti": "本 5 · 屋 9",
    "altri_esempi": "本棚（ほんだな）scaffale per libri — 古本屋（ふるほんや）libreria di libri usati",
    "jlpt": "N4",
    "trucco": "本 (libro) + 屋 (negozio): il negozio dei libri.",
@@ -11382,7 +11382,7 @@
    "romaji": "zubon",
    "significato": "pantaloni",
    "esempio": "ズボンをはきます。（ずぼんを はきます。） Indosso i pantaloni.",
-   "nota": "Dal francese 'jupon'. Anche パンツ (pants).",
+   "nota": "Dal francese 'jupon'. Attenzione: パンツ da solo di solito significa mutande; per i pantaloni ズボン è sicuro.",
    "lezione": "essenziali-v14",
    "categorie": [
     "casa"
@@ -11470,7 +11470,7 @@
    "romaji": "megane",
    "significato": "occhiali",
    "esempio": "眼鏡をかけます。（めがねを かけます。） Metto gli occhiali.",
-   "nota": "Lettura irregolare: 眼 (me, occhio) + 鏡 (gane da kagami, specchio).",
+   "nota": "Lettura irregolare: 眼 (me, occhio) + 鏡 (lettura speciale めがね, storicamente da 目金; がね non deriva da かがみ).",
    "lezione": "essenziali-v14",
    "categorie": [
     "casa"
@@ -11657,7 +11657,7 @@
    "tratti": "鉛 13 · 筆 12",
    "altri_esempi": "鉛筆削り（えんぴつけずり）temperamatite — 色鉛筆（いろえんぴつ）matite colorate",
    "jlpt": "N1",
-   "trucco": "鉛 è il piombo (grafite), 筆 è il pennello: la matita scrive come un pennello di piombo.",
+   "trucco": "鉛 è il piombo, nome storico: la mina moderna è grafite, 筆 è il pennello: la matita scrive come un pennello di piombo.",
    "simili": "",
    "muse": []
   },
@@ -11869,7 +11869,7 @@
    "romaji": "okane",
    "significato": "soldi, denaro",
    "esempio": "お金がありません。（おかねが ありません。） Non ho soldi.",
-   "nota": "金 da solo è oro/metallo; お金 è il denaro.",
+   "nota": "金 (きん) è oro/metallo; 金 (かね) può essere denaro; お金 è la forma comune per soldi.",
    "lezione": "essenziali-v14",
    "categorie": [
     "numeri"
@@ -12159,7 +12159,7 @@
    "tratti": "9",
    "altri_esempi": "音楽（おんがく）musica — 音量（おんりょう）volume del suono",
    "jlpt": "N4",
-   "trucco": "Sopra c'è il segno del suono che esce dalla bocca (口): il suono.",
+   "trucco": "Sopra c'è il segno del suono, sotto 日 (sole): il suono.",
    "simili": "声（こえ, voce): 音 è qualsiasi suono, 声 è la voce di una persona.",
    "muse": []
   },
@@ -12614,7 +12614,7 @@
    "altri_esempi": "大人（おとな）adulto — 大学（だいがく）università — 大切（たいせつ）prezioso",
    "jlpt": "N5",
    "trucco": "大 e' una persona a braccia e gambe aperte che occupa spazio: grande. On ダイ/タイ nei composti.",
-   "simili": "小（ちいさい, piccolo): 大きい e' grande, 小さい e' piccolo.",
+   "simili": "小さい（ちいさい, piccolo): 大きい e' grande, 小さい e' piccolo.",
    "muse": [
     "Desu e aggettivi"
    ]
@@ -12808,8 +12808,8 @@
    ],
    "gruppo": "Pensare e comunicare",
    "composizione": "",
-   "radicale": "見 — vedere",
-   "tratti": "7",
+   "radicale": "見 — 見 — vedere · 付 — 人 — persona",
+   "tratti": "見 7 · 付 5",
    "altri_esempi": "仕事を見つける（しごとを みつける）trovare lavoro — 見つかる（みつかる）essere trovato / trovarsi",
    "jlpt": "N5",
    "trucco": "Lo sguardo (見) si incolla (付ける) alla cosa cercata: trovata!",
@@ -13221,7 +13221,7 @@
    "romaji": "naku",
    "significato": "piangere",
    "esempio": "赤ちゃんが泣いています。（あかちゃんが ないて います。） Il bambino sta piangendo.",
-   "nota": "Gruppo 1: 泣く → 泣きます. Anche per gli animali: 鳥が泣く = l'uccello canta/piange. Il -te è 泣いて.",
+   "nota": "Gruppo 1: 泣く → 泣きます. Per il verso degli animali si usa 鳴く: 鳥が鳴く = l uccello canta. 泣く è piangere. Il -te è 泣いて.",
    "lezione": "verbi-v17",
    "categorie": [
     "verbi"
@@ -15245,7 +15245,7 @@
    ],
    "gruppo": "Emozioni e vita quotidiana",
    "composizione": "大 — だい, grande + 丈 — じょう, misura, altezza + 夫 — ぶ, uomo → 'uomo grande e solido', a posto",
-   "radicale": "大 — 一 (uno) · 丈 — 一 (uno) · 夫 — 大 (grande)",
+   "radicale": "大 — 大 (grande) · 丈 — 一 (uno) · 夫 — 大 (grande)",
    "tratti": "大 3 · 丈 3 · 夫 4",
    "altri_esempi": "大丈夫ですか（だいじょうぶですか）stai bene? / va bene? — 大丈夫な人（だいじょうぶな ひと）persona affidabile — 丈夫（じょうぶ）robusto, resistente",
    "jlpt": "N5",
@@ -15368,7 +15368,7 @@
    "kanji": "少し",
    "lettura": "すこし",
    "romaji": "sukoshi",
-   "significato": "un po', poco (quantità misurabile)",
+   "significato": "un po, poco (quantità misurabile)",
    "esempio": "水を少しください。（みずを すこし ください。） Un po' d'acqua, per favore.",
    "nota": "Piccola quantità reale e precisa: tempo, grado, quantità. Intuizione giusta negli appunti: 少し è più preciso/misurabile di ちょっと, che è colloquiale e attenua.",
    "lezione": "appunti-p1",
@@ -15381,7 +15381,7 @@
    "tratti": "4",
    "altri_esempi": "少し待ってください（すこし まって ください）aspetti un momento — 少ない（すくない）poco, scarso (aggettivo) — 少年（しょうねん）ragazzo",
    "jlpt": "N5",
-   "trucco": "少 è 小 (piccolo) con un tratto in meno: ancora più piccolo, un po'.",
+   "trucco": "少 è 小 (piccolo) con un tratto in più: un po, poco, un po'.",
    "simili": "ちょっと（chotto, un po'): 少し misura una piccola quantità, ちょっと attenua e ammorbidisce (ちょっと待って, aspetta un attimo).",
    "muse": []
   },
@@ -15471,7 +15471,7 @@
    "romaji": "takusan",
    "significato": "molto, tanti, in grande quantità",
    "esempio": "人がたくさんいます。（ひとが たくさん います。） C'è molta gente.",
-   "nota": "Avverbio di quantità: sta dopo il nome con が/を (本をたくさん読む, leggo molti libri) o prima del verbo. Non si attacca al nome con の come un aggettivo.",
+   "nota": "Avverbio di quantità: sta dopo il nome con が/を (本をたくさん読む, leggo molti libri) o prima del verbo. Può anche precedere il nome con の: たくさんの人 (molta gente).",
    "lezione": "appunti-p1",
    "categorie": [
     "espressioni"
@@ -15480,7 +15480,7 @@
    "composizione": "",
    "radicale": "",
    "tratti": "",
-   "altri_esempi": "たくさん食べる（たくさん たべる）mangiare molto — たくさんの人（たくさんの ひと）molta gente — たくさんありがとう（たくさん ありがとう）grazie mille (colloquiale)",
+   "altri_esempi": "たくさん食べる（たくさん たべる）mangiare molto — たくさんの人（たくさんの ひと）molta gente — どうもありがとう（どうも ありがとう）grazie mille",
    "jlpt": "N5",
    "trucco": "たくさん suona come una pila che cresce: tanti, in grande quantità.",
    "simili": "多い（おおい, numeroso): 多い è aggettivo (人が多い), たくさん è avverbio (人がたくさんいる).",
@@ -15603,7 +15603,7 @@
    "romaji": "betsu no",
    "significato": "altro, diverso (un altro)",
    "esempio": "別の本をください。（べつの ほんを ください。） Un altro libro, per favore.",
-   "nota": "別 (separato, diverso) + の + nome: 別の人 (un'altra persona). Da solo, 別に = particolarmente / a parte (negli appunti 'altro' è giusto, ma serve il の prima del nome).",
+   "nota": "別 (separato, diverso) + の + nome: 別の人 (un'altra persona). 別に + negazione = non particolarmente; da solo può valere a parte (negli appunti 'altro' è giusto, ma serve il の prima del nome).",
    "lezione": "appunti-p1",
    "categorie": [
     "espressioni"
@@ -15612,7 +15612,7 @@
    "composizione": "",
    "radicale": "別 — 刂 (coltello)",
    "tratti": "7",
-   "altri_esempi": "別の人（べつの ひと）un'altra persona — 別に（べつに）particolarmente; a parte — 別れる（わかれる）separarsi",
+   "altri_esempi": "別の人（べつの ひと）un'altra persona — 別に（べつに）non particolarmente (con negazione); a parte — 別れる（わかれる）separarsi",
    "jlpt": "N4",
    "trucco": "別 ha il coltello 刂 che taglia e separa: un altro, separato da questo.",
    "simili": "ほかの（hoka no, altro): ほかの è 'gli altri/altro in più', 別の è 'uno diverso'.",
@@ -15823,16 +15823,16 @@
    "romaji": "taihen",
    "significato": "pesante, difficile, impegnativo; molto (rafforzativo)",
    "esempio": "仕事が大変です。（しごとが たいへんです。） Il lavoro è pesante.",
-   "nota": "Aggettivo in -na: 大変な仕事 (lavoro impegnativo). 大変ですね = 'dev'essere dura, eh' (solidarietà). Come avverbio, 大変ありがとう = grazie mille (formale).",
+   "nota": "Aggettivo in -na: 大変な仕事 (lavoro impegnativo). 大変ですね = 'dev'essere dura, eh' (solidarietà). Come avverbio, 大変ありがとうございます = grazie mille (formale).",
    "lezione": "appunti-p1",
    "categorie": [
     "aggettivi"
    ],
    "gruppo": "Emozioni e vita quotidiana",
    "composizione": "大 — たい, grande + 変 — へん, cambiamento, strano → 'grande cambiamento/sconvolgimento', pesante",
-   "radicale": "大 — 一 (uno) · 変 — 夂 (passo, andare)",
+   "radicale": "大 — 大 (grande) · 変 — 夂 (passo, andare)",
    "tratti": "大 3 · 変 9",
-   "altri_esempi": "大変ですね（たいへんですね）dev'essere dura, eh — 大変な仕事（たいへんな しごと）lavoro impegnativo — 大変ありがとう（たいへん ありがとう）grazie mille (formale)",
+   "altri_esempi": "大変ですね（たいへんですね）dev'essere dura, eh — 大変な仕事（たいへんな しごと）lavoro impegnativo — 大変ありがとうございます（たいへん ありがとうございます）grazie mille (formale)",
    "jlpt": "N5",
    "trucco": "大 (grande) + 変 (sconvolgimento): un grande sconvolgimento, è pesante.",
    "simili": "へん（hen, strano): 変 da solo in へん è 'strano', in 大変 è 'pesante/impegnativo'.",
@@ -16340,7 +16340,7 @@
    "tratti": "",
    "altri_esempi": "いつですか（いつですか）quando è? — いつも（いつも）sempre — いつから（いつから）da quando?",
    "jlpt": "N5",
-   "trucco": "いつ chiede il momento: quando? Con か qualche volta, con でも sempre/qualsiasi momento.",
+   "trucco": "いつ chiede il momento: quando? Con か qualche volta, con でも in qualsiasi momento; sempre abituale è いつも.",
    "simili": "",
    "muse": []
   },
@@ -16791,7 +16791,7 @@
    "romaji": "hikui",
    "significato": "basso (altezza, livello)",
    "esempio": "この机は低いです。（この つくえは ひくいです。） Questa scrivania è bassa.",
-   "nota": "Aggettivo in -i: 低い山 (montagna bassa), 声が低い (voce bassa). Negli appunti hiku era la forma avverbiale 低く; l'aggettivo è ひくい. Contrario: 高い.",
+   "nota": "Aggettivo in -i: 低い山 (montagna bassa), 声が低い (voce bassa). Negli appunti hiku era incompleto: aggettivo 低い (ひくい), avverbiale 低く (ひくく). Contrario: 高い.",
    "lezione": "appunti-p1",
    "categorie": [
     "aggettivi"
@@ -17127,7 +17127,7 @@
     "persone"
    ],
    "gruppo": "Persone in generale",
-   "composizione": "大 (お, grande) + 人 (とな, persona) = la persona grande: l'adulto. Lettura irregolare, da imparare a memoria.",
+   "composizione": "大 (grande) + 人 (persona) = persona grande: adulto. Lettura speciale dell'intera parola おとな, non scomponibile in お + とな.",
    "radicale": "大 — 大 (grande) · 人 — 人 (persona)",
    "tratti": "大 3 · 人 2",
    "altri_esempi": "大人しい (おとなしい) tranquillo, docile — 子ども (こども) bambino — 大人向け (おとなむけ) per adulti",
@@ -17341,7 +17341,7 @@
    "romaji": "yuka",
    "significato": "pavimento",
    "esempio": "床に座ります (ゆかにすわります) mi siedo sul pavimento",
-   "nota": "Il pavimento della stanza. Attenzione: letto è ベッド o 布団 (ふとん); 床の間 (とこのま) è l'alcova decorativa. In composti si legge しょう: 床屋 (とこや) barbiere.",
+   "nota": "Il pavimento della stanza. Attenzione: letto è ベッド o 布団 (ふとん); 床の間 (とこのま) è l'alcova decorativa. In alcuni composti しょう (病床 びょうしょう); in 床屋 (とこや) si legge とこ.",
    "lezione": "appunti-p2",
    "categorie": [
     "casa"
@@ -17429,7 +17429,7 @@
    "romaji": "makura",
    "significato": "cuscino",
    "esempio": "枕が高いです (まくらがたかいです) il cuscino è alto",
-   "nota": "Il cuscino del letto. 枕元 (まくらもと) è la zona vicino alla testa nel letto. In composti si legge ちん: 枕詞 (まくらことば) parola introduttiva fissa nella poesia classica.",
+   "nota": "Il cuscino del letto. 枕元 (まくらもと) è la zona vicino alla testa nel letto. 枕詞 si legge まくらことば: parola introduttiva fissa nella poesia classica.",
    "lezione": "appunti-p2",
    "categorie": [
     "casa"
@@ -17671,7 +17671,7 @@
    "romaji": "rouka",
    "significato": "corridoio",
    "esempio": "廊下を歩きます (ろうかをあるきます) cammino nel corridoio",
-   "nota": "Il corridoio di casa, scuola o ufficio. 廊下側 (ろうか側) è il posto lato corridoio (in treno/aereo).",
+   "nota": "Il corridoio di casa, scuola o ufficio. 廊下側 (ろうかがわ) è il posto lato corridoio (in treno/aereo).",
    "lezione": "appunti-p2",
    "categorie": [
     "casa"
@@ -17788,7 +17788,7 @@
    ],
    "gruppo": "Stazione e trasporti",
    "composizione": "終 (しゅう, fine) + 点 (てん, punto) = il punto finale: il capolinea.",
-   "radicale": "終 — 糸 (filo) · 点 — 黒 (nero)",
+   "radicale": "終 — 糸 (filo) · 点 — 灬 (fuoco, quattro puntini)",
    "tratti": "終 11 · 点 9",
    "altri_esempi": "始発 (しはつ) prima partenza, capolinea di partenza — 終わる (おわる) finire — 点 (てん) punto",
    "jlpt": "N3",
@@ -18523,7 +18523,7 @@
    "lettura": "しんぷ",
    "romaji": "shinpu",
    "significato": "sacerdote, prete (cattolico)",
-   "esempio": "神父さんが結婚式をしました。（しんぷさんが けっこんしきを しました。） Il sacerdote ha celebrato la cerimonia di nozze.",
+   "esempio": "神父さんが結婚式を司式しました。（しんぷさんが けっこんしきを ししきしました。） Il sacerdote ha celebrato la cerimonia di nozze.",
    "nota": "神 (dio) + 父 (padre): il «padre» in senso religioso, il prete cattolico. Attenzione all’omofono: 新婦 (しんぷ, stessa lettura) è la sposa! Nelle nozze ci sono entrambi: 神父 il sacerdote e 新婦 la sposa; lo sposo è 新郎 (しんろう). Il monaco buddista è お坊さん, il sacerdote shintoista 神主 (かんぬし).",
    "lezione": "duolingo-v21",
    "categorie": [
@@ -18611,8 +18611,8 @@
    "lettura": "たとえば",
    "romaji": "tatoeba",
    "significato": "per esempio, ad esempio",
-   "esempio": "例えば、りんごです。（たとえば、りんごです。） Per esempio, la mela.",
-   "nota": "Si usa a inizio frase, prima dell'esempio, proprio come il nostro «per esempio»: 例えば、果物が好きです。りんごを食べます。Per esempio mi piacciono i frutti: mangio le mele. Spesso seguito da virgola. La base è 例 (れい, esempio).",
+   "esempio": "果物が好きです。例えば、りんごをよく食べます。（くだものが すきです。たとえば、りんごを よく たべます。） Mi piace la frutta. Per esempio, mangio spesso le mele.",
+   "nota": "Si usa a inizio frase, prima dell'esempio, proprio come il nostro «per esempio»: 果物が好きです。例えば、りんごをよく食べます。Mi piace la frutta: per esempio, mangio spesso le mele. Spesso seguito da virgola. La base è 例 (れい, esempio).",
    "lezione": "parole-utili-v22",
    "categorie": [
     "espressioni"
@@ -18656,7 +18656,7 @@
    "romaji": "kedo",
    "significato": "ma, però (collega due frasi)",
    "esempio": "行きたいけど、時間がないです。（いきたいけど、じかんが ないです。） Vorrei andare, ma non ho tempo. — 難しいけど、楽しいです。（むずかしいけど、たのしいです。） È difficile, ma è divertente.",
-   "nota": "Connettivo «ma/però» che sta in mezzo alla frase, attaccato alla prima parte: Aけど、B = A, ma B. だけど (dakedo) è la stessa cosa, un po' più formale e usato anche a inizio frase: だけど、時間がない。Attenzione: non è だけと. Contrasto: だけ (dake) = solo/soltanto, limita (これだけ solo questo); けど/だけど = ma, oppone; でも (demo) = ma/però a inizio frase, da solo.",
+   "nota": "Connettivo «ma/però» che sta in mezzo alla frase, attaccato alla prima parte: Aけど、B = A, ma B. だけど (dakedo) è anch esso colloquiale, usato anche a inizio frase; formale: ですが / しかし: だけど、時間がない。Attenzione: non è だけと. Contrasto: だけ (dake) = solo/soltanto, limita (これだけ solo questo); けど/だけど = ma, oppone; でも (demo) = ma/però a inizio frase, da solo.",
    "lezione": "parole-utili-v24",
    "categorie": [
     "espressioni"
@@ -18665,7 +18665,7 @@
    "composizione": "",
    "radicale": "",
    "tratti": "",
-   "altri_esempi": "だけど（だけど）ma, però (più formale) — でも（でも）ma (inizio frase) — だけ（だけ）solo, soltanto",
+   "altri_esempi": "だけど（だけど）ma, però (colloquiale, anche a inizio frase) — でも（でも）ma (inizio frase) — だけ（だけ）solo, soltanto",
    "jlpt": "N5",
    "trucco": "けど è la cerniera del «ma»: prima parte, けど, seconda parte che la contraddice.",
    "simili": "だけ (dake, solo) limita: これだけ = solo questo. けど/だけど (ma) oppone due frasi. でも (demo, ma) sta a inizio frase da solo. Tre parole simili, tre lavori diversi.",
